@@ -1,24 +1,26 @@
-# Konteks Skripsi
-- Judul (ID): KLASIFIKASI KONDISI SEL CD4 PADA INFEKSI HIV BERDASARKAN CITRA IMAGING FLOW CYTOMETRY MENGGUNAKAN MACHINE LEARNING
-- Judul (EN): CLASSIFICATION OF CD4 T CELL CONDITIONS IN HIV INFECTION BASED ON IMAGING FLOW CYTOMETRY IMAGES USING MACHINE LEARNING
-- Status proposal: DISETUJUI di Simaster UGM (Pengajuan Tugas Akhir ke-1). Tahap berikutnya: bimbingan.
+# Konteks Skripsi (diperbarui 30 Nov 2026)
+- Judul naskah (ID): Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan *Machine Learning*
+- Judul naskah (EN): Classification of CD4 T Cell Conditions in HIV Infection Based on Optical Microscopy Images Using Machine Learning
+- Judul SIMASTER masih judul lama (*… Citra Imaging Flow Cytometry …*) sampai surat ganti judul ditandatangani pembimbing (WO-06).
 - Bidang: Instrumentasi (Implementasi Kecerdasan Buatan) & Multifisika (Implementasi Sistem Optika)
-- Keywords: Sel T CD4, Infeksi HIV, Imaging Flow Cytometry, Machine Learning, Analisis Bio-Optik, Morfometri Sel, Explainable AI
-- Ringkasan (dari deskripsi proposal): klasifikasi kondisi sel T CD4 (sehat, terinfeksi, lisis) dari citra imaging flow cytometry multi-kanal, memakai fitur bio-optik dan morfometri sel, dengan validasi Explainable AI (mis. Grad-CAM).
-- Masalah (arah B5, belum rumusan resmi): klasifikasi sel T CD4 terinfeksi vs tidak terinfeksi HIV berbasis citra (fitur bio-optik dan morfometri inti).
-- Metode / model: ekstraksi fitur fisik/bio-optik (morfometri inti, intensitas Lamin B1, titik kapsid HIV) + ML klasik (LogReg, Random Forest; SVM direncanakan); validasi training/validation/testing dengan k-fold (biasa dan berkelompok per figure untuk mencegah kebocoran). Wajib menguasai rumus & arti fisis tiap fitur.
-- Dataset: **data citra saja** (B5, 6 Nov 2026). Utama: **heiDATA (Ananth et al. 2024)** — citra mikroskopi fluoresens 3D sel T CD4 terpapar HIV-1 (+Vpx / −Vpx / Mock). CyTOF ditinggalkan; Essig (citra IFC tanpa infeksi) belum diputuskan.
-- Judul SIMASTER: boleh diganti (B5); rumusan baru dan prosedurnya belum ditetapkan.
-- Metrik: Accuracy, Balanced Accuracy, Precision, Recall, F1-Score, ROC-AUC (dengan K-Fold Cross-Validation).
+- Kata kunci: sel T CD4, infeksi HIV, mikroskopi optik, fitur fisis citra, machine learning, validasi berkelompok
+- Desain akhir (B7, 26 Nov): **kerangka bertingkat 3 model**, setiap model dilatih dan diuji di datasetnya sendiri:
+  Model A hidup/mati (Essig, IFC *brightfield*, 19 fitur) → Model B terinfeksi/tidak (heiDATA, titik kapsid, 2 fitur utama) →
+  Model C aktif/laten/ditekan (Illinois, lintasan GFP, 9 fitur). Rantai utuh belum dapat diuji (tidak ada dataset dengan semua label).
+- Metode: fitur fisis yang dapat ditafsirkan + ML klasik (regresi logistik, *random forest*, SVM); validasi bersarang per kelompok
+  (percobaan/donor/*plate*) + pembanding *k-fold* per sel; uji permutasi label; CI *bootstrap*. Bukan *deep learning* (aturan 18).
+- Metrik utama: *balanced accuracy* dan ROC AUC (target ≥ 0,80); pendukung: MCC, sensitivitas, spesifisitas per kelas.
+- Hasil final (run Colab `20261130-0059-d6d0b24`, diulang identik `20261130-0727-05a877f`): `results/final/README.md`.
 - Mahasiswa: Rahul Ghulam Hidayatulloh — NIM 23/519760/TK/57266
-- Dosen pembimbing: Nopriadi, S.T., M.Sc. | preferensi: mengizinkan penggunaan AI di semua tahapan (lihat aturan 15)
-- Dosen pembimbing pendamping: belum ada / belum dipastikan (sementara `-` di thesis/data_skripsi.tex) — konfirmasi ke Pak Nopriadi
-- Naskah: **draf di Google Docs per bab** (Drive `Project-Skripsi/naskah/`) → **final di LaTeX** (`thesis/`, memakai template resmi DTNTF: `skripsidtntf.cls` + BibTeX `skripsi.bst`; salinan asli di `thesis/template-kampus/`). Konversi per bab setelah disetujui dosen; konvensi di docs/PANDUAN-GDOCS.md
-- Panduan kampus: docs/PANDUAN-KAMPUS.md (ringkasan Panduan Pelaksanaan Skripsi TF UGM 2026: aturan AI, timeline 16 minggu, bimbingan, tata tulis, ujian, penilaian)
-- Deadline: akhir semester ini, sekitar Desember 2026 (tanggal pasti: [ISI NANTI])
-- GitHub: https://github.com/raaahl15/Project-Skripsi (private). Folder lokal di laptop utama: `D:\rahul\Project Skripsi\skripsi-ml\`
-- Google Drive: folder `Project-Skripsi/`; folder `naskah/` dibagikan ke Pak Nopriadi (nopriadi@ugm.ac.id, akses komentar)
-
+- Dosen pembimbing: Nopriadi, S.T., M.Sc. | mengizinkan penggunaan AI di semua tahapan (aturan 15). Pembimbing pendamping: tidak ada (`-`).
+- Naskah: **LaTeX** di `thesis/` (template resmi DTNTF `skripsidtntf.cls` + `skripsi.bst`; salinan asli `thesis/template-kampus/`).
+  Sejak 30 Nov 2026 Bab I–V, Intisari, Abstract, Lampiran A–B sudah di LaTeX; tab Google Docs dibekukan (hanya arsip).
+  Compile manual: pdflatex → bibtex → makeindex (nomencl) → pdflatex ×2 (`latexmk` butuh Perl yang tidak terpasang).
+- Panduan kampus: docs/PANDUAN-KAMPUS.md. Jadwal resmi: docs/JADWAL-UJIAN-2026.md (draf PDF 9 Des, hardcopy 11 Des, ujian 21–23 Des 2026;
+  syarat ≥ 12 catatan bimbingan SIMASTER dinilai pembimbing).
+- GitHub: https://github.com/raaahl15/Project-Skripsi (**publik** sejak 8 Nov 2026). Folder lokal: `D:\rahul\Project Skripsi\skripsi-ml\`
+- Pengolahan data dan ML final hanya di Google Colab + Drive + GitHub (bukan di laptop); laptop untuk kode, naskah, gambar, compile.
+- Google Drive: folder `Project-Skripsi/`; folder `naskah/` dibagikan ke Pak Nopriadi (akses komentar) — jangan taruh berkas pribadi di sana.
 # Aturan Kerja (berlaku untuk semua agent)
 1. Awal sesi: baca docs/STATUS.md dan docs/REVISI.md.
 2. Akhir sesi: update docs/STATUS.md, lalu commit.
@@ -26,11 +28,11 @@
 4. Jangan ubah data mentah. Semua eksperimen reproducible (seed tetap, config di configs/).
 5. Setiap eksperimen: config disimpan di configs/, hasil di results/.
 6. Angka di naskah HARUS berasal dari file di results/. Jangan mengetik angka dari ingatan.
-7. Jangan mengarang sitasi. Referensi hanya boleh yang ada di refs.bib dan sudah diverifikasi pengguna.
+7. Jangan mengarang sitasi. Referensi kandidat (metadata/DOI terverifikasi) ada di refs-kandidat.bib; pindah ke refs.bib setelah dibaca pengguna.
 8. Jangan commit data besar, checkpoint, atau rahasia.
 9. Jika tidak yakin, tanya pengguna; jangan berasumsi.
 10. Pengguna harus bisa memahami dan membela semua isi: jelaskan alasan di balik setiap keputusan teknis penting.
-11. Naskah: bab yang belum dikonversi → edit di Google Docs (link di bawah). Bab yang sudah dikonversi → edit di thesis/*.tex; pastikan tidak merusak kompilasi (CI GitHub Actions membangun PDF).
+11. Naskah: semua bab sudah dikonversi (30 Nov 2026) → edit hanya di thesis/*.tex; pastikan tetap ter-compile tanpa error.
 12. Di Google Docs ikuti konvensi docs/PANDUAN-GDOCS.md (Heading bawaan, sitasi `[@kunci]`, persamaan `$...$`, sumber angka dari results/).
 13. **Akhir setiap sesi: tambahkan entri di docs/RIWAYAT-PENGERJAAN.md** (entri terbaru di atas).
 14. **Setiap perubahan sistem** (struktur, alur kerja, alat, lokasi file): perbarui MASTER-SKRIPSI-SETUP.md dan catat di bagian 10-nya.
@@ -67,7 +69,7 @@
 - Folder utama: [Project-Skripsi](https://drive.google.com/drive/folders/1L5EdiZuWsGFqOQ64QzMGHmxBUs63yKJ6)
 - Naskah (Google Docs): [naskah/](https://drive.google.com/drive/folders/1B0gIkugJe1yVZWEBZaS62jG9fA5LRTU7)
   - [Naskah Skripsi - Rahul Ghulam Hidayatulloh](https://docs.google.com/document/d/1p69-U7fzbd2Ydz3FTPpsLzeso2VxKKuop7Wu87yZU_c/edit)
-    — **satu Google Doc, 6 tab** (sejak 25 Nov 2026). Tab ID untuk API (`tabId`):
+    — **satu Google Doc, 7 tab** (sejak 25 Nov 2026; **dibekukan 30 Nov 2026**, naskah aktif di LaTeX). Tab ID untuk API (`tabId`):
     Bab I `t.0` · Bab II `t.52i0hsyuxxgi` · Bab III `t.8pos2clou1fl` · Bab IV `t.w77pao7iakxk` · Bab V `t.ihlxybk2s3x1` ·
     Lampiran `t.e5fgmrsho4q9` (sejak 28 Nov) · Skripsi Final `t.mo26i9azzwm5` | status 28 Nov: Bab I LaTeX + Docs; Bab II–III draf
     paragraf; Bab IV kerangka; Bab V kerangka lama; Lampiran A draf. Format: lihat docs/PANDUAN-GDOCS.md §Format.

@@ -1,4 +1,4 @@
-﻿# Jadwal Resmi Ujian Skripsi — Periode Gasal 2026/2027
+# Jadwal Resmi Ujian Skripsi — Periode Gasal 2026/2027
 Sumber: Pengumuman DTNTF No. 1761711/UN1/FTK.2/DTNTF/PK.03.02/2026 (17 Nov 2026, Ketua Departemen), dikirim pengguna 26 Nov 2026.
 
 ## Timeline
@@ -25,7 +25,11 @@ Waktu ujian: presentasi **15 menit**, tanya jawab **40 menit**, penilaian 5 meni
 | B1 | (10 Nov) | Draf Bab 1 | tercatat |
 | B2 | (26 Nov) | Draf Bab 2 | tercatat |
 | B7 | 26 Nov | Kelas & alur penelitian | tercatat |
-| B3 | 9 Sep | Penyesuaian judul & ekstraksi fitur | dimasukkan **Senin 30 Nov** |
-| B8 | **Senin 30 Nov** | Bimbingan B8 (pipeline bertingkat, results/b8, draf Bab II) | dijadwalkan; dicatat hari itu |
+| B3 | 9 Sep | Penyesuaian judul & ekstraksi fitur | isian siap, **belum dimasukkan** (status 30 Nov) |
+| B8 | (usulan Selasa 1 Des) | Hasil ML final + draf skripsi lengkap; desain, judul, Intisari | **diundur dari 30 Nov**, belum terjadwal |
+| B9 | (usulan Rabu 2 Des) | Revisi Bab I–II | belum terjadwal |
+| B10 | (usulan Jumat 4 Des) | Revisi Bab III + Lampiran | belum terjadwal |
+| B11 | (usulan Senin 7 Des) | Revisi Bab IV–V, Abstract, persetujuan draf & surat maju sidang | belum terjadwal |
+| B12 | (usulan Selasa 8 Des) | Pemeriksaan akhir + rencana PPT ujian | belum terjadwal |
 | B4 | 23 Sep | Judul, DL → ML, dataset | isian siap (B4.../HASIL.md), belum dimasukkan |
 Tercatat 5 → setelah 30 Nov **7**, +B4 = **8** → perlu **4 pertemuan baru** (B9–B12) sebelum 9 Des, semuanya harus **disetujui/dinilai pembimbing**.

@@ -59,9 +59,9 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 
 Link dokumen: `https://docs.google.com/document/d/<Doc ID>/edit`
 
-**Notebook Colab** (bukan Google Doc): Drive `Project-Skripsi/colab/pilot_skripsi_colab.ipynb` — ID `1wA0L4gVQlFzlwyZs938vvqVkNbCXCEJC`
-— buka: https://colab.research.google.com/drive/1wA0L4gVQlFzlwyZs938vvqVkNbCXCEJC · sumber: `notebooks/colab/pilot_skripsi_colab.ipynb`.
-Setelah notebook di repo diubah, unggah ulang: `rclone copy notebooks\colab\pilot_skripsi_colab.ipynb gdrive:Project-Skripsi/colab`.
+**Notebook Colab** (bukan Google Doc): notebook aktif `notebooks/colab/final_ml_colab.ipynb` → Drive `Project-Skripsi/colab/final_ml_colab.ipynb`
+(buka dari GitHub: https://colab.research.google.com/github/raaahl15/Project-Skripsi/blob/main/notebooks/colab/final_ml_colab.ipynb).
+Notebook pilot (4 Nov) diarsipkan: repo `notebooks/_arsip/`, Drive `colab/_arsip/` (30 Nov 2026).
 
 ## Cara menambah dokumen baru
 - Bimbingan baru: salin template ke `docs/bimbingan/B<n>_<tanggal>/BAHAN.md` & `HASIL.md`, lalu unggah sebagai Google Doc ke

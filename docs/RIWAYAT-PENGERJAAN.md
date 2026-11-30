@@ -930,3 +930,13 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   III.1.2, III.2.2, IV.1.6 + baris Tabel 4.11, IV.2.6, V.1; penjelasan uji permutasi (hiperparameter tetap, SVM tanpa Platt ->
   0,898 vs 0,900) di III.2.6; keterbatasan keenam: CI bootstrap per sel lebih sempit dari variasi antarkelompok (sd 0,022 Model C).
   Compile 97 hlm, 0 error; peringatan "only floats" hilang, "infinite glue" hlm 71 = halaman float Tabel 4.11 (tampilan normal).
+- 2026-11-30 (lanjutan): **Rapi-rapi repo, Drive, GitHub + folder B8–B12** (semua usulan disetujui; no. 7 opsi a).
+  Repo: AGENTS.md konteks diperbarui (judul, desain 3 model, metrik, LaTeX, repo publik); STATUS.md ditulis ulang; tabel jadwal
+  SIMASTER (B8–B12 usulan 1/2/4/7/8 Des); kode tak terpakai (pilot CNN, CyTOF Luo, train/evaluate, models/) → src/_arsip/,
+  notebook eksplorasi & Colab pilot → notebooks/_arsip/ (import src.final diverifikasi); results/README.md (indeks peran folder);
+  results/pilot-cnn (kosong) dihapus; sisa build LaTeX & __pycache__ dibersihkan; data/raw dryad-luo-2023 (1,24 GB) & flowrepo-z8vc
+  dihapus (zip doi_10_7272_Q6SX6BFR 1,24 GB di data/raw TIDAK disentuh — menunggu keputusan). Drive: Doc lama Bab 2–5 →
+  naskah/_arsip; Gambar III.2 → naskah/gambar; 7 tangkapan layar skripsi orang lain → referensi-format/ (pribadi); main-preview.pdf
+  dihapus, PDF terbaru → draf-pdf/Draf Skripsi - 2026-11-30.pdf; colab pilot → colab/_arsip; results-colab/20261103-2339 →
+  _arsip; bimbingan/_uji dihapus; 00-BOOTSTRAP diperbarui; backup git bundle 30 Nov. B8–B12: folder repo + 10 Google Docs
+  (ID di DRIVE-DOCS.md). MASTER §10 dicatat.
