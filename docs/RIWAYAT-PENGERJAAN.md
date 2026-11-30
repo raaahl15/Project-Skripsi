@@ -837,3 +837,11 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   kapsid. Model C median I_slope aktif 58,2 / laten 14,3 / ditekan -12,3; I_fold 1,95 / 1,23 / 0,85 (arah sesuai tafsiran).
   Tanda [ISI] 1-2 Bab IV diisi (IV.1 Model B, IV.2 tafsiran fisis). Sisa [ISI]: korelasi 4 sumur kontrol illinois-own,
   pembanding Lu dkk. (2021), catatan draf.
+- 2026-11-30 (lanjutan): **Bab IV diperinci** (tab Bab IV ditulis ulang dari spesifikasi; 3.358 kata, 11 tabel, 7 gambar/10 citra,
+  ±19–22 halaman). Tambahan: Tabel IV.2 kualitas label per percobaan, IV.4 Model A per percobaan & per donor, IV.6 Model B per
+  lipatan + aturan >= 1 titik kapsid, IV.8 Model C per plate, IV.9 median fitur GFP per kelas, IV.11 ringkasan uji ketahanan;
+  Gambar IV.3 galeri benar/salah (results/b6/B_gallery_live_dead.png); paragraf perbaikan normalisasi kapsid (8.325 -> 0 titik pada
+  Mock); subbab baru IV.2.2 Analisis Kesalahan dan IV.2.3 Perbandingan Algoritma (subbab lama bergeser ke IV.2.4–IV.2.7).
+  **Koreksi tafsiran Model A:** ukuran efek results/b6 menunjukkan energi & homogenitas GLCM sel mati LEBIH TINGGI (d 0,9–1,4) dan
+  kontras lebih rendah, sehingga kalimat "pola lebih kasar" diganti; tafsiran baru ditandai [ISI] untuk dicek. Sisa [ISI]: catatan
+  draf, sumur kontrol illinois-own, tafsiran tekstur GLCM, pustaka ekspresi stokastik HIV, pembanding Lu dkk. (2021).
