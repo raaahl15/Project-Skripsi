@@ -920,3 +920,13 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   \tglpenulisan (Desember 2026); Abstract (terjemahan Intisari); Lampiran B baru (repositori, struktur kode, run ID, versi pustaka,
   langkah reproduksi, DOI dataset). Compile 95 hlm, 0 error. Sisa [ISI NANTI] hanya data yang belum diketahui: NIP pembimbing,
   tanggal ujian/kelulusan, penguji (data_skripsi.tex).
+- 2026-11-30 (lanjutan): **Tindak lanjut audit Raven** (diverifikasi Kai ke berkas; semua usulan disetujui mahasiswa):
+  judul diganti **"Sel T CD4"** di data_skripsi.tex, README.md, WORK-ORDER.md, MASTER-SKRIPSI-SETUP.md (dokumen bimbingan lama
+  dibiarkan sebagai arsip); typo Bab III "348 mati), percobaan 2" (kesalahan Kai saat menambah exp3–exp4); Abstract dipangkas
+  215 -> 185 kata; 18 path results/ dihapus dari badan teks Bab III–IV, kolom Sumber Tabel 4.11 -> "Uji pendahuluan", kalimat rujukan
+  ke Lampiran B + Tabel B.2 baru (berkas sumber setiap angka Bab IV); 25 istilah asing dimiringkan (skrip pindai, "reporter" dan nama
+  "Plate 2" dikecualikan); **hasil 4 sumur kontrol Illinois** (results/skenario-b7/illinois-own: 1.185 sel, korelasi AUC per fitur
+  0,97, arah efek 9/9 Alp & 7/9 TNF, transfer AUC 0,86–0,89 TNF & 0,90–0,92 Alp; pembanding penulis 20 sel/sumur) ditambahkan ke
+  III.1.2, III.2.2, IV.1.6 + baris Tabel 4.11, IV.2.6, V.1; penjelasan uji permutasi (hiperparameter tetap, SVM tanpa Platt ->
+  0,898 vs 0,900) di III.2.6; keterbatasan keenam: CI bootstrap per sel lebih sempit dari variasi antarkelompok (sd 0,022 Model C).
+  Compile 97 hlm, 0 error; peringatan "only floats" hilang, "infinite glue" hlm 71 = halaman float Tabel 4.11 (tampilan normal).

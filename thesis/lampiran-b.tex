@@ -22,7 +22,28 @@ Seluruh kode program, berkas konfigurasi, dan hasil evaluasi penelitian ini ters
 \path{configs/final/model_A.yaml}, \path{model_B.yaml}, \path{model_C.yaml} & Konfigurasi Model A, B, dan C (data, kelas, set fitur, skema validasi, jumlah \textit{bootstrap} dan permutasi) \\ \hline
 \path{notebooks/colab/final_ml_colab.ipynb} & Notebook Google Colab yang menjalankan seluruh alur dari data mentah hingga hasil \\ \hline
 \path{results/final/} & Hasil run final: metrik, matriks konfusi, kurva ROC, kepentingan fitur, dan prediksi lipatan uji \\ \hline
-\path{results/b6/}, \path{results/b8/}, \path{results/pilot-illinois/demo/} & Hasil uji pendahuluan dan uji ketahanan yang dikutip pada Bab IV \\ \hline
+\path{results/b6/}, \path{results/b8/}, \path{results/pilot-illinois/}, \path{results/skenario-b7/} & Hasil uji pendahuluan dan uji ketahanan yang dikutip pada Bab IV (Tabel~\ref{tab:B-2}) \\ \hline
+\end{xltabular}}
+
+\section{Berkas Sumber Angka pada Bab IV}\label{lampiran-kode-sumber}
+
+Setiap angka pada Bab IV dapat ditelusuri ke berkas hasil di repositori seperti pada Tabel~\ref{tab:B-2}.
+
+{\footnotesize\setstretch{1.0}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{5.2cm}|>{\raggedright\arraybackslash}X|}
+\caption{Berkas sumber angka pada Bab IV}\label{tab:B-2}\\
+\hline
+\textbf{Berkas} & \textbf{Angka pada Bab IV} \\ \hline
+\endfirsthead
+\hline
+\textbf{Berkas} & \textbf{Angka pada Bab IV} \\ \hline
+\endhead
+\path{results/final/README.md}, \path{results/final/model_*/} & Hasil utama ketiga model: Tabel~\ref{tab:IV-1}--\ref{tab:IV-8} dan \ref{tab:IV-10}, Gambar~\ref{fig:IV-1}, \ref{fig:IV-2}, dan \ref{fig:IV-4}--\ref{fig:IV-7} \\ \hline
+\path{results/final/cek_isi_bab4.md} & Jumlah sel terpapar tanpa titik kapsid dan Tabel~\ref{tab:IV-9} \\ \hline
+\path{results/b6/} & Perbaikan normalisasi kanal kapsid, aturan sedikitnya satu titik kapsid, pemeriksaan kelompok fitur dan ukuran efek Model A, Gambar~\ref{fig:IV-3}, dan uji ketahanan Model A dan B (Tabel~\ref{tab:IV-11}) \\ \hline
+\path{results/b8/} & Uji pendahuluan Model C dengan 8.259 sel serta penebakan asal dataset dan kontrol label acak \\ \hline
+\path{results/pilot-illinois/demo/} & Ekstraksi sendiri sumur demo K16 ($r = 0{,}985$) \\ \hline
+\path{results/skenario-b7/illinois-own/} & Ekstraksi sendiri empat sumur kontrol Plate2 (1.185 sel) \\ \hline
 \end{xltabular}}
 
 \section{Lingkungan Komputasi dan Reproduksi Hasil}\label{lampiran-kode-reproduksi}

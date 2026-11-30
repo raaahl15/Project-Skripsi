@@ -15,7 +15,7 @@
 
 | Field / Parameter | Keterangan |
 | :--- | :--- |
-| **Topik** | Ekstraksi Fitur & Klasifikasi Citra Sel CD4+ |
+| **Topik** | Ekstraksi Fitur & Klasifikasi Citra Sel T CD4 (judul naskah: Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan *Machine Learning*) |
 | **Judul (ID)** | **KLASIFIKASI KONDISI SEL CD4 PADA INFEKSI HIV BERDASARKAN CITRA IMAGING FLOW CYTOMETRY MENGGUNAKAN MACHINE LEARNING** |
 | **Judul (EN)** | **CLASSIFICATION OF CD4 T CELL CONDITIONS IN HIV INFECTION BASED ON IMAGING FLOW CYTOMETRY IMAGES USING MACHINE LEARNING** |
 | **Bidang I** | Instrumentasi - Implementasi Kecerdasan Buatan |

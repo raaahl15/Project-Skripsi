@@ -1,4 +1,4 @@
-# Skripsi: Klasifikasi Kondisi Sel CD4 pada Infeksi HIV (Imaging Flow Cytometry + ML)
+# Skripsi: Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan Machine Learning
 
 Repo kerja skripsi. Konteks lengkap dan aturan kerja agent: [AGENTS.md](AGENTS.md).
 Posisi pekerjaan terkini: [docs/STATUS.md](docs/STATUS.md). Daftar revisi: [docs/REVISI.md](docs/REVISI.md).

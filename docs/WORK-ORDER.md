@@ -72,7 +72,7 @@ Terakhir diperbarui: **2026-11-26**
 | 1 | **Satu alur metode, tiga sub-tugas; dataset tidak digabung**: heiDATA terpapar HIV-1 vs Mock · Illinois aktif (TNF) / laten / ditekan (Alp), 3 kelas · Essig hidup vs mati. Empat kondisi arahan B7 tercakup | `results/b8/README.md`: asal dataset tertebak 0,99–1,00; label diacak masih bAcc 0,44–0,45 vs peluang 0,20–0,25 |
 | 2 | **Validasi**: unit klasifikasi = sel; data uji = percobaan/donor/plate yang tidak dipakai melatih; k-fold dalam data latih = validasi (pemilihan parameter); k-fold per sel dilaporkan sebagai pembanding | Kebocoran *batch* heiDATA Lamin B1 (0,79 → 0,27–0,46) |
 | 3 | **Metrik**: utama sensitivitas & spesifisitas (per kelas untuk multikelas); pendukung *balanced accuracy*, MCC, ROC AUC; F1/akurasi tidak dipakai sebagai metrik utama | WO-15 (Lamin B1: F1 0,72–0,77 padahal spesifisitas 0) |
-| 4 | **Judul naskah**: "Klasifikasi Kondisi Sel CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan Machine Learning" (Opsi 3). Judul resmi SIMASTER tetap lama sampai surat persetujuan ganti judul ditandatangani pembimbing | heiDATA & Illinois = mikroskopi, Essig = IFC |
+| 4 | **Judul naskah** (30 Nov: "Sel T CD4"): "Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan Machine Learning" (Opsi 3). Judul resmi SIMASTER tetap lama sampai surat persetujuan ganti judul ditandatangani pembimbing | heiDATA & Illinois = mikroskopi, Essig = IFC |
 | 5 | **Format naskah**: ikuti template `skripsidtntf.cls` (spasi 1,5; Bab III "Pelaksanaan Penelitian") | Template resmi DTNTF |
 
 Masih perlu pembimbing (formal): tanda tangan surat ganti judul; tanggal ujian & tenggat pendaftaran.

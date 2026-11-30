@@ -6,7 +6,7 @@
 
 \subsection{Data dan Fitur Hasil Ekstraksi}\label{data-dan-fitur-hasil-ekstraksi}
 
-Ekstraksi fitur dijalankan pada seluruh data yang dijelaskan di III.1.2. Dari empat percobaan Essig diperoleh 30.317 sel dengan fitur \textit{brightfield}, dan Model A memakai 2.173 sel yang memiliki label ahli. Model B memakai 100 sel dari dua percobaan heiDATA yang memuat kontrol Mock dan kanal kapsid, sedangkan Model C memakai 32.253 sel dari sumur kontrol ketujuh \textit{plate} Illinois. Setiap sel pada Model A dideskripsikan oleh 19 fitur \textit{brightfield} (bentuk, intensitas, tekstur GLCM, dan gradien), pada Model B oleh 2 fitur kapsid dan 11 fitur inti Lamin B1, dan pada Model C oleh 9 fitur lintasan intensitas GFP (III.2.3). Jumlah sel menurut kelas dan kelompok validasi disajikan pada Tabel~\ref{tab:IV-1}.
+Ekstraksi fitur dijalankan pada seluruh data yang dijelaskan di III.1.2. Dari empat percobaan Essig diperoleh 30.317 sel dengan fitur \textit{brightfield}, dan Model A memakai 2.173 sel yang memiliki label ahli. Model B memakai 100 sel dari dua percobaan heiDATA yang memuat kontrol Mock dan kanal kapsid, sedangkan Model C memakai 32.253 sel dari sumur kontrol ketujuh \textit{plate} Illinois. Setiap sel pada Model A dideskripsikan oleh 19 fitur \textit{brightfield} (bentuk, intensitas, tekstur GLCM, dan gradien), pada Model B oleh 2 fitur kapsid dan 11 fitur inti Lamin B1, dan pada Model C oleh 9 fitur lintasan intensitas GFP (III.2.3). Jumlah sel menurut kelas dan kelompok validasi disajikan pada Tabel~\ref{tab:IV-1}. Lokasi berkas hasil yang menjadi sumber setiap angka pada bab ini, termasuk hasil uji pendahuluan, tercantum pada Lampiran~\ref{lampiran-kode}.
 
 \begin{table}[!htbp]
 \centering
@@ -19,9 +19,9 @@ A & Hidup & 1.282 & Percobaan exp1–exp4 & exp1 354; exp2 137; exp3 518; exp4 2
 A & Mati & 891 & Percobaan exp1–exp4 & exp1 348; exp2 79; exp3 305; exp4 159 \\ \hline
 B & Tidak terinfeksi (Mock) & 39 & Percobaan 1G, S3B & 1G 11; S3B 28 \\ \hline
 B & Terinfeksi (+Vpx, $-$Vpx) & 61 & Percobaan 1G, S3B & 1G 21; S3B 40 \\ \hline
-C & Laten (tanpa perlakuan) & 14.885 & 7 plate & 1.759–2.330 per plate \\ \hline
-C & Aktif (TNF) & 9.610 & 7 plate & 794–1.861 per plate \\ \hline
-C & Ditekan (Alp) & 7.758 & 7 plate & 626–1.780 per plate \\ \hline
+C & Laten (tanpa perlakuan) & 14.885 & 7 \textit{plate} & 1.759–2.330 per \textit{plate} \\ \hline
+C & Aktif (TNF) & 9.610 & 7 \textit{plate} & 794–1.861 per \textit{plate} \\ \hline
+C & Ditekan (Alp) & 7.758 & 7 \textit{plate} & 626–1.780 per \textit{plate} \\ \hline
 \end{tabularx}
 \end{table}
 
@@ -42,7 +42,7 @@ Total & 30.317 & 1.282 / 891 & – & – & – \\ \hline
 \end{tabularx}
 \end{table}
 
-Pada data heiDATA, pemeriksaan kanal kapsid menemukan kesalahan praproses yang berpengaruh besar. Ketika setiap citra dinormalisasi terhadap rentang intensitasnya sendiri (persentil 1–99,95), derau latar pada citra Mock yang tidak memiliki kapsid ikut teregang ke rentang penuh dan terdeteksi sebagai titik, sehingga satu bidang pandang Mock pada percobaan 1G menghasilkan 8.325 titik dan satu bidang pandang Mock pada S3B menghasilkan 480 titik (results/b6). Setelah normalisasi diganti dengan skala intensitas bersama untuk setiap percobaan, jumlah titik pada kedua bidang pandang Mock menjadi nol. Median jumlah titik kapsid di dalam inti menjadi 0 pada sel Mock, 11 dan 18 pada sel +Vpx dan $-$Vpx percobaan 1G, serta 3 dan 2,5 pada sel +Vpx dan $-$Vpx percobaan S3B. Seluruh hasil Model B memakai fitur setelah perbaikan ini.
+Pada data heiDATA, pemeriksaan kanal kapsid menemukan kesalahan praproses yang berpengaruh besar. Ketika setiap citra dinormalisasi terhadap rentang intensitasnya sendiri (persentil 1–99,95), derau latar pada citra Mock yang tidak memiliki kapsid ikut teregang ke rentang penuh dan terdeteksi sebagai titik, sehingga satu bidang pandang Mock pada percobaan 1G menghasilkan 8.325 titik dan satu bidang pandang Mock pada S3B menghasilkan 480 titik. Setelah normalisasi diganti dengan skala intensitas bersama untuk setiap percobaan, jumlah titik pada kedua bidang pandang Mock menjadi nol. Median jumlah titik kapsid di dalam inti menjadi 0 pada sel Mock, 11 dan 18 pada sel +Vpx dan $-$Vpx percobaan 1G, serta 3 dan 2,5 pada sel +Vpx dan $-$Vpx percobaan S3B. Seluruh hasil Model B memakai fitur setelah perbaikan ini.
 
 Pada data Illinois, rata-rata intensitas sumur hasil ekstraksi sendiri dari citra mentah sumur demo K16 (DiversitySet3 Plate2, 404 lintasan lengkap) berkorelasi sangat kuat dengan data penulis dataset (r = 0,985), sehingga lintasan penulis dapat dipakai sebagai sumber fitur. Fitur lintasan derau yang disediakan penulis tidak dipakai karena membawa informasi rata-rata sumur yang dapat membocorkan label.
 
@@ -102,12 +102,12 @@ Per donor & exp4, donor 9 & 134 & 0,856 & 0,711 & 1,000 & 0,953 \\ \hline
 \end{tabularx}
 \end{table}
 
-Sumbangan setiap kelompok fitur diperiksa pada uji pendahuluan dengan percobaan exp1 dan validasi per donor (results/b6). Fitur bentuk saja hanya mencapai ROC AUC 0,75–0,79, fitur tekstur saja 0,88–0,90, dan fitur intensitas saja 0,91–0,92, sedangkan penghapusan salah satu kelompok fitur tetap menghasilkan ROC AUC 0,91–0,94. Satu fitur akar kuadrat rata-rata gradien saja sudah mencapai 0,83–0,86. Hasil ini sejalan dengan kepentingan fitur pada Gambar~\ref{fig:IV-2}: informasi utama berada pada sebaran intensitas dan tekstur \textit{brightfield}, bukan pada bentuk sel. Contoh citra sel yang diklasifikasikan benar dan salah pada uji pendahuluan tersebut disajikan pada Gambar~\ref{fig:IV-3}. Sel hidup tampak bulat dengan tepi halus dan pusat terang, sedangkan sel mati tampak bergranula dan tidak beraturan. Sebagian sel yang salah diklasifikasikan berupa dua sel yang menempel, sel yang terpotong di tepi citra, atau citra yang kabur.
+Sumbangan setiap kelompok fitur diperiksa pada uji pendahuluan dengan percobaan exp1 dan validasi per donor. Fitur bentuk saja hanya mencapai ROC AUC 0,75–0,79, fitur tekstur saja 0,88–0,90, dan fitur intensitas saja 0,91–0,92, sedangkan penghapusan salah satu kelompok fitur tetap menghasilkan ROC AUC 0,91–0,94. Satu fitur akar kuadrat rata-rata gradien saja sudah mencapai 0,83–0,86. Hasil ini sejalan dengan kepentingan fitur pada Gambar~\ref{fig:IV-2}: informasi utama berada pada sebaran intensitas dan tekstur \textit{brightfield}, bukan pada bentuk sel. Contoh citra sel yang diklasifikasikan benar dan salah pada uji pendahuluan tersebut disajikan pada Gambar~\ref{fig:IV-3}. Sel hidup tampak bulat dengan tepi halus dan pusat terang, sedangkan sel mati tampak bergranula dan tidak beraturan. Sebagian sel yang salah diklasifikasikan berupa dua sel yang menempel, sel yang terpotong di tepi citra, atau citra yang kabur.
 
 \begin{figure}[!htb]
 \centering
 \includegraphics[width=0.93\textwidth]{b6/B_gallery_live_dead.png}
-\caption{Contoh citra brightfield sel hidup dan mati yang diklasifikasikan benar dan salah (uji pendahuluan exp1, regresi logistik; garis hijau = mask sel; angka = donor dan peluang mati)}\label{fig:IV-3}
+\caption{Contoh citra \textit{brightfield} sel hidup dan mati yang diklasifikasikan benar dan salah (uji pendahuluan exp1, regresi logistik; garis hijau = \textit{mask} sel; angka = donor dan peluang mati)}\label{fig:IV-3}
 \end{figure}
 
 \subsection{Model B: Sel Tidak Terinfeksi dan Terinfeksi}\label{model-b-sel-tidak-terinfeksi-dan-terinfeksi}
@@ -131,7 +131,7 @@ Inti Lamin B1 (11 fitur) & \textit{Random forest} & 0,451 & 0,390 & 0,732 \\ \hl
 \centering
 \includegraphics[width=0.49\textwidth]{final/model_B/confusion_matrix.png}\hfill
 \includegraphics[width=0.49\textwidth]{final/model_B/roc.png}
-\caption{Matriks konfusi dan kurva ROC Model B (fitur kapsid, random forest)}\label{fig:IV-4}
+\caption{Matriks konfusi dan kurva ROC Model B (fitur kapsid, \textit{random forest})}\label{fig:IV-4}
 \end{figure}
 
 \begin{figure}[!htb]
@@ -140,13 +140,13 @@ Inti Lamin B1 (11 fitur) & \textit{Random forest} & 0,451 & 0,390 & 0,732 \\ \hl
 \caption{Kepentingan fitur Model B}\label{fig:IV-5}
 \end{figure}
 
-Dengan fitur kapsid, seluruh 39 sel Mock dikenali dengan benar (spesifisitas 1,000), tetapi 16 dari 61 sel terpapar tertebak tidak terinfeksi (sensitivitas 0,738). Seluruh 16 kesalahan terjadi pada kelompok data S3B, yang memuat 15 sel terpapar tanpa titik kapsid sama sekali, baik di dalam maupun di sekitar inti, sedangkan seluruh 21 sel terpapar pada kelompok data 1G memiliki titik kapsid. Pada fitur kapsid, kelima belas sel ini identik dengan ke-39 sel Mock yang juga tidak memiliki titik kapsid, sehingga 15 dari 16 kesalahan Model B berasal dari sel terpapar yang kapsidnya tidak terdeteksi (results/final/cek\_isi\_bab4.md). Jumlah titik kapsid di dalam inti merupakan fitur terpenting (0,325 $\pm$ 0,056), diikuti jumlah titik di daerah perinuklear (0,184 $\pm$ 0,212).
+Dengan fitur kapsid, seluruh 39 sel Mock dikenali dengan benar (spesifisitas 1,000), tetapi 16 dari 61 sel terpapar tertebak tidak terinfeksi (sensitivitas 0,738). Seluruh 16 kesalahan terjadi pada kelompok data S3B, yang memuat 15 sel terpapar tanpa titik kapsid sama sekali, baik di dalam maupun di sekitar inti, sedangkan seluruh 21 sel terpapar pada kelompok data 1G memiliki titik kapsid. Pada fitur kapsid, kelima belas sel ini identik dengan ke-39 sel Mock yang juga tidak memiliki titik kapsid, sehingga 15 dari 16 kesalahan Model B berasal dari sel terpapar yang kapsidnya tidak terdeteksi. Jumlah titik kapsid di dalam inti merupakan fitur terpenting (0,325 $\pm$ 0,056), diikuti jumlah titik di daerah perinuklear (0,184 $\pm$ 0,212).
 
-Rincian per lipatan disajikan pada Tabel~\ref{tab:IV-6}. Ketika model dilatih pada S3B dan diuji pada 1G, seluruh 32 sel diklasifikasikan benar. Sebaliknya, ketika model dilatih pada 1G dan diuji pada S3B, sensitivitas turun menjadi 0,600, sedangkan spesifisitas tetap 1,000. Hasil ini hampir sama dengan aturan sederhana tanpa pelatihan, yaitu sel dianggap terinfeksi bila memiliki sedikitnya satu titik kapsid di dalam inti, yang menghasilkan \textit{balanced accuracy} 1,00 pada 1G dan 0,81 pada S3B (results/b6). Dengan kata lain, Model B pada dasarnya mempelajari ambang ada atau tidaknya titik kapsid, sehingga batas kinerjanya ditentukan oleh kemampuan detektor menemukan kapsid, bukan oleh pengklasifikasi. Ketiga algoritma memberi ROC AUC yang sama pada setiap lipatan (1,000 dan 0,812) karena hanya terdapat dua fitur hitungan dengan banyak nilai kembar.
+Rincian per lipatan disajikan pada Tabel~\ref{tab:IV-6}. Ketika model dilatih pada S3B dan diuji pada 1G, seluruh 32 sel diklasifikasikan benar. Sebaliknya, ketika model dilatih pada 1G dan diuji pada S3B, sensitivitas turun menjadi 0,600, sedangkan spesifisitas tetap 1,000. Hasil ini hampir sama dengan aturan sederhana tanpa pelatihan, yaitu sel dianggap terinfeksi bila memiliki sedikitnya satu titik kapsid di dalam inti, yang menghasilkan \textit{balanced accuracy} 1,00 pada 1G dan 0,81 pada S3B. Dengan kata lain, Model B pada dasarnya mempelajari ambang ada atau tidaknya titik kapsid, sehingga batas kinerjanya ditentukan oleh kemampuan detektor menemukan kapsid, bukan oleh pengklasifikasi. Ketiga algoritma memberi ROC AUC yang sama pada setiap lipatan (1,000 dan 0,812) karena hanya terdapat dua fitur hitungan dengan banyak nilai kembar.
 
 \begin{table}[!htbp]
 \centering
-\caption{Kinerja Model B (fitur kapsid, random forest) per lipatan}\label{tab:IV-6}
+\caption{Kinerja Model B (fitur kapsid, \textit{random forest}) per lipatan}\label{tab:IV-6}
 \footnotesize\setstretch{1.0}
 \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
 \hline
@@ -164,7 +164,7 @@ Model C diuji pada \textit{plate} yang tidak dipakai melatih. Kinerja keseluruha
 
 \begin{table}[!htbp]
 \centering
-\caption{Kinerja Model C (laten, aktif, ditekan), skema per plate}\label{tab:IV-7}
+\caption{Kinerja Model C (laten, aktif, ditekan), skema per \textit{plate}}\label{tab:IV-7}
 \footnotesize\setstretch{1.0}
 \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
 \hline
@@ -179,7 +179,7 @@ SVM & 0,765 [0,76–0,77] & 0,624 [0,62–0,63] & 0,903 [0,90–0,91] & 0,747 / 
 \centering
 \includegraphics[width=0.49\textwidth]{final/model_C/confusion_matrix.png}\hfill
 \includegraphics[width=0.49\textwidth]{final/model_C/roc.png}
-\caption{Matriks konfusi dan kurva ROC Model C (random forest)}\label{fig:IV-6}
+\caption{Matriks konfusi dan kurva ROC Model C (\textit{random forest})}\label{fig:IV-6}
 \end{figure}
 
 \begin{figure}[!htb]
@@ -188,17 +188,17 @@ SVM & 0,765 [0,76–0,77] & 0,624 [0,62–0,63] & 0,903 [0,90–0,91] & 0,747 / 
 \caption{Kepentingan fitur Model C}\label{fig:IV-7}
 \end{figure}
 
-Kelas laten paling sulit dikenali. Dari 14.885 sel laten, 3.199 sel tertebak aktif dan 1.341 sel tertebak ditekan, sedangkan kelas aktif dan ditekan hampir tidak pernah tertukar satu sama lain (106 dari 17.368 sel). Fitur terpenting adalah kemiringan lintasan intensitas GFP (0,211 $\pm$ 0,029), diikuti intensitas akhir (0,113), rasio intensitas akhir terhadap awal (0,063), dan autokorelasi lag satu (0,061), sedangkan lima fitur lainnya masing-masing di bawah 0,02. Dibandingkan dengan uji pendahuluan yang hanya memakai 8.259 sel (results/b8), penambahan data menjadi 32.253 sel tidak mengubah kinerja secara berarti (\textit{balanced accuracy} 0,78 dan ROC AUC 0,91 pada \textit{random forest}), sehingga kinerja Model C dibatasi oleh informasi pada fitur, bukan oleh jumlah data.
+Kelas laten paling sulit dikenali. Dari 14.885 sel laten, 3.199 sel tertebak aktif dan 1.341 sel tertebak ditekan, sedangkan kelas aktif dan ditekan hampir tidak pernah tertukar satu sama lain (106 dari 17.368 sel). Fitur terpenting adalah kemiringan lintasan intensitas GFP (0,211 $\pm$ 0,029), diikuti intensitas akhir (0,113), rasio intensitas akhir terhadap awal (0,063), dan autokorelasi lag satu (0,061), sedangkan lima fitur lainnya masing-masing di bawah 0,02. Dibandingkan dengan uji pendahuluan yang hanya memakai 8.259 sel, penambahan data menjadi 32.253 sel tidak mengubah kinerja secara berarti (\textit{balanced accuracy} 0,78 dan ROC AUC 0,91 pada \textit{random forest}), sehingga kinerja Model C dibatasi oleh informasi pada fitur, bukan oleh jumlah data.
 
 Kinerja per \textit{plate} disajikan pada Tabel~\ref{tab:IV-8}. \textit{Balanced accuracy} berkisar 0,734–0,798 dan ROC AUC 0,871–0,928, dengan simpangan baku antar-\textit{plate} 0,022, sehingga kinerja Model C stabil pada \textit{plate} yang tidak dipakai melatih. Plate 2 memberi hasil terendah dan juga memiliki sel paling sedikit (3.179 sel). Sensitivitas kelas laten paling bervariasi antar-\textit{plate} (0,569–0,776), sedangkan sensitivitas kelas aktif (0,770–0,829) dan kelas ditekan (0,781–0,922) lebih stabil.
 
 \begin{table}[!htbp]
 \centering
-\caption{Kinerja Model C (random forest) per plate uji}\label{tab:IV-8}
+\caption{Kinerja Model C (\textit{random forest}) per \textit{plate} uji}\label{tab:IV-8}
 \footnotesize\setstretch{1.0}
 \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
 \hline
-\textbf{Plate uji} & \textbf{Sel uji} & \textbf{\textit{Balanced accuracy}} & \textbf{MCC} & \textbf{ROC AUC} & \textbf{Sensitivitas laten / aktif / ditekan} \\ \hline
+\textbf{\textit{Plate} uji} & \textbf{Sel uji} & \textbf{\textit{Balanced accuracy}} & \textbf{MCC} & \textbf{ROC AUC} & \textbf{Sensitivitas laten / aktif / ditekan} \\ \hline
 DiversitySet3 Plate1 & 4.070 & 0,760 & 0,552 & 0,888 & 0,582 / 0,829 / 0,870 \\ \hline
 DiversitySet3 Plate1 Repeat & 5.081 & 0,784 & 0,649 & 0,916 & 0,730 / 0,770 / 0,853 \\ \hline
 DiversitySet3 Plate2 & 3.179 & 0,734 & 0,516 & 0,871 & 0,569 / 0,780 / 0,853 \\ \hline
@@ -209,7 +209,7 @@ OncologySet & 4.896 & 0,780 & 0,650 & 0,919 & 0,744 / 0,796 / 0,801 \\ \hline
 \end{tabularx}
 \end{table}
 
-Untuk memeriksa arah perubahan fitur, rerata dan median tiga fitur terpenting per kelas disajikan pada Tabel~\ref{tab:IV-9} (results/final/cek\_isi\_bab4.md). Kemiringan intensitas bernilai positif besar pada kelas aktif, positif kecil pada kelas laten, dan negatif pada kelas ditekan. Urutan yang sama terlihat pada intensitas akhir dan pada rasio intensitas akhir terhadap awal. Rasio median kelas ditekan sebesar 0,85 berarti intensitas GFP pada akhir pengamatan lebih rendah daripada pada awal pengamatan.
+Untuk memeriksa arah perubahan fitur, rerata dan median tiga fitur terpenting per kelas disajikan pada Tabel~\ref{tab:IV-9}. Kemiringan intensitas bernilai positif besar pada kelas aktif, positif kecil pada kelas laten, dan negatif pada kelas ditekan. Urutan yang sama terlihat pada intensitas akhir dan pada rasio intensitas akhir terhadap awal. Rasio median kelas ditekan sebesar 0,85 berarti intensitas GFP pada akhir pengamatan lebih rendah daripada pada awal pengamatan.
 
 \begin{table}[!htbp]
 \centering
@@ -236,8 +236,8 @@ Tabel~\ref{tab:IV-10} membandingkan kinerja model terbaik pada skema berkelompok
 \hline
 \textbf{Model} & \textbf{\textit{Balanced accuracy}}\textbf{ per kelompok} & \textbf{\textit{Balanced accuracy}} \textbf{\textit{k-fold}}\textbf{ per sel} & \textbf{Selisih} & \textbf{\textit{Balanced accuracy}}\textbf{ label acak: rata-rata (persentil ke-95)} & \textbf{Jumlah pengacakan} & \textbf{Nilai p permutasi} \\ \hline
 A (SVM) & 0,900 & 0,907 & 0,007 & 0,502 (0,521) & 100 & < 0,01 \\ \hline
-B (random forest, kapsid) & 0,869 & 0,877 & 0,008 & 0,500 (0,577) & 200 & < 0,01 \\ \hline
-C (random forest) & 0,776 & 0,793 & 0,017 & 0,321 (0,329), regresi logistik & 100 & < 0,01 \\ \hline
+B (\textit{random forest}, kapsid) & 0,869 & 0,877 & 0,008 & 0,500 (0,577) & 200 & < 0,01 \\ \hline
+C (\textit{random forest}) & 0,776 & 0,793 & 0,017 & 0,321 (0,329), regresi logistik & 100 & < 0,01 \\ \hline
 \end{tabularx}
 \end{table}
 
@@ -254,23 +254,24 @@ Ketahanan hasil terhadap pilihan praproses diperiksa pada ketiga model dan dirin
 \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
 \hline
 \textbf{Model} & \textbf{Pengaturan yang divariasikan} & \textbf{Rentang} & \textbf{Hasil} & \textbf{Sumber} \\ \hline
-B & Ambang detektor LoG & 0,03–0,20 (acuan 0,08) & ROC AUC 0,86–0,97 & results/b6, regresi logistik \\ \hline
-B & Skala titik maksimum ($\sigma$) & 2–5 piksel & ROC AUC 0,906 (tidak berubah) & results/b6, regresi logistik \\ \hline
-B & Lebar cincin perinuklear & 0,75–3,5 \textmu{}m & ROC AUC 0,91–0,93 & results/b6, regresi logistik \\ \hline
-B & Persentil atas skala intensitas bersama & 99,5–99,99 & ROC AUC 0,90–0,97 & results/b6, regresi logistik \\ \hline
-A & Batas \textit{mask} digeser & $-$1 sampai +2 piksel & ROC AUC 0,909–0,943 & results/b6, exp1 per donor \\ \hline
-A & Mask buatan sendiri (gradien + Otsu) & IoU median 0,61 terhadap \textit{mask} dataset & ROC AUC 0,923–0,950 & results/b6, exp1 per donor \\ \hline
-C & Ekstraksi sendiri dari citra mentah & Sumur demo K16, 404 lintasan & r = 0,985 terhadap rata-rata sumur penulis & results/pilot-illinois/demo \\ \hline
+B & Ambang detektor LoG & 0,03–0,20 (acuan 0,08) & ROC AUC 0,86–0,97 & Uji pendahuluan, regresi logistik \\ \hline
+B & Skala titik maksimum ($\sigma$) & 2–5 piksel & ROC AUC 0,906 (tidak berubah) & Uji pendahuluan, regresi logistik \\ \hline
+B & Lebar cincin perinuklear & 0,75–3,5 \textmu{}m & ROC AUC 0,91–0,93 & Uji pendahuluan, regresi logistik \\ \hline
+B & Persentil atas skala intensitas bersama & 99,5–99,99 & ROC AUC 0,90–0,97 & Uji pendahuluan, regresi logistik \\ \hline
+A & Batas \textit{mask} digeser & $-$1 sampai +2 piksel & ROC AUC 0,909–0,943 & Uji pendahuluan exp1, per donor \\ \hline
+A & \textit{Mask} buatan sendiri (gradien + Otsu) & IoU median 0,61 terhadap \textit{mask} dataset & ROC AUC 0,923–0,950 & Uji pendahuluan exp1, per donor \\ \hline
+C & Ekstraksi sendiri dari citra mentah & Sumur demo K16, 404 lintasan & r = 0,985 terhadap rata-rata sumur penulis & Uji pendahuluan Illinois \\ \hline
+C & Ekstraksi sendiri dari citra mentah & Empat sumur kontrol Plate2, 1.185 sel & Korelasi ROC AUC per fitur 0,97; ROC AUC transfer 0,86–0,92 & Uji pendahuluan Illinois \\ \hline
 \end{tabularx}
 \end{table}
 
-Pada Model B, seluruh 28 pengaturan detektor menghasilkan ROC AUC 0,86–0,97 dengan median 0,91. Ambang yang lebih rendah mendeteksi lebih banyak kapsid redup sehingga proporsi sel terpapar tanpa kapsid di dalam inti turun dari 46\% menjadi 10\%, tetapi mulai muncul titik palsu pada 2 dari 39 sel Mock. Ambang acuan 0,08 ditetapkan sebelum analisis ini dan bukan ambang terbaik, sehingga hasil Model B tidak bergantung pada pemilihan ambang yang menguntungkan. Pada Model A, pergeseran batas \textit{mask} dan penggantian \textit{mask} dataset dengan \textit{mask} buatan sendiri menghasilkan ROC AUC 0,909–0,950 pada validasi per donor exp1, setara dengan \textit{mask} dataset (0,909–0,935), sehingga alur ekstraksi dapat berjalan tanpa \textit{mask} bawaan dataset. Pada Model C, ekstraksi sendiri dari citra mentah sumur demo K16 menghasilkan rata-rata sumur yang berkorelasi r = 0,985 dengan data penulis, dengan fitur relatif yang sebanding walaupun intensitas absolutnya lebih rendah (results/pilot-illinois/demo). Selain itu, menjalankan ulang seluruh alur pada Colab (run 20261130-0727-05a877f) menghasilkan semua metrik yang identik dengan run utama, sehingga hasil dapat direproduksi dengan \textit{seed} yang sama.
+Pada Model B, seluruh 28 pengaturan detektor menghasilkan ROC AUC 0,86–0,97 dengan median 0,91. Ambang yang lebih rendah mendeteksi lebih banyak kapsid redup sehingga proporsi sel terpapar tanpa kapsid di dalam inti turun dari 46\% menjadi 10\%, tetapi mulai muncul titik palsu pada 2 dari 39 sel Mock. Ambang acuan 0,08 ditetapkan sebelum analisis ini dan bukan ambang terbaik, sehingga hasil Model B tidak bergantung pada pemilihan ambang yang menguntungkan. Pada Model A, pergeseran batas \textit{mask} dan penggantian \textit{mask} dataset dengan \textit{mask} buatan sendiri menghasilkan ROC AUC 0,909–0,950 pada validasi per donor exp1, setara dengan \textit{mask} dataset (0,909–0,935), sehingga alur ekstraksi dapat berjalan tanpa \textit{mask} bawaan dataset. Pada Model C, ekstraksi sendiri dari citra mentah sumur demo K16 menghasilkan rata-rata sumur yang berkorelasi r = 0,985 dengan data penulis, dengan fitur relatif yang sebanding walaupun intensitas absolutnya lebih rendah. Pada empat sumur kontrol DiversitySet3 Plate2 (1.185 sel dengan lintasan lengkap), ROC AUC univariat setiap fitur hasil ekstraksi sendiri berkorelasi 0,97 dengan ROC AUC fitur yang sama dari data penulis, dan arah efeknya sama pada 9 dari 9 fitur untuk perlakuan Alp serta 7 dari 9 fitur untuk perlakuan TNF. Model yang dilatih dengan fitur penulis dari enam \textit{plate} lain dan diuji pada fitur hasil ekstraksi sendiri, memakai lima fitur yang tidak bergantung pada skala intensitas, mencapai ROC AUC 0,86–0,89 untuk membedakan TNF dari tanpa perlakuan dan 0,90–0,92 untuk membedakan Alp dari tanpa perlakuan. Pembanding dari data penulis pada sumur yang sama hanya memuat 20 sel per sumur. Selain itu, menjalankan ulang seluruh alur pada Colab (run 20261130-0727-05a877f) menghasilkan semua metrik yang identik dengan run utama, sehingga hasil dapat direproduksi dengan \textit{seed} yang sama.
 
 \section{Pembahasan}\label{pembahasan}
 
 \subsection{Tafsiran Fisis Fitur yang Membedakan Kondisi Sel}\label{tafsiran-fisis-fitur-yang-membedakan-kondisi-sel}
 
-Fitur terpenting setiap model berkaitan langsung dengan mekanisme pembentukan kontras optik yang dijelaskan pada II.2.2. Pada Model A, ukuran efek pada uji pendahuluan exp1 menunjukkan bahwa sel mati memiliki akar kuadrat rata-rata gradien, simpangan baku, dan intensitas maksimum \textit{brightfield} yang lebih tinggi daripada sel hidup (Cohen's $d$ 1,3–1,8; Persamaan~(\ref{eq:cohen-d})), serta energi dan homogenitas GLCM yang lebih tinggi ($d$ 0,9–1,4) dan kontras GLCM yang lebih rendah ($d$ $-0{,}5$ sampai $-0{,}7$) (results/b6). Gradien dan simpangan baku yang lebih tinggi menunjukkan perubahan intensitas yang lebih kuat dan lebih tajam di dalam sel mati, sesuai dengan banyaknya batas indeks bias yang tidak beraturan ketika membran dan struktur internal rusak. Energi dan homogenitas GLCM yang lebih tinggi bersama kontras yang lebih rendah menunjukkan bahwa perbedaan intensitas antarpiksel bertetangga justru lebih kecil. Karena GLCM dihitung pada jarak satu piksel dengan 32 tingkat keabuan (Lampiran~\ref{lampiran-fitur}), perbedaan sel mati diduga terutama berupa bercak dan tepi berskala lebih besar daripada satu piksel, bukan butiran halus antarpiksel.% CEK (mahasiswa): cocokkan tafsiran tekstur ini dengan Gambar 4.3 dan Murphy & Davidson (2012).
+Fitur terpenting setiap model berkaitan langsung dengan mekanisme pembentukan kontras optik yang dijelaskan pada II.2.2. Pada Model A, ukuran efek pada uji pendahuluan exp1 menunjukkan bahwa sel mati memiliki akar kuadrat rata-rata gradien, simpangan baku, dan intensitas maksimum \textit{brightfield} yang lebih tinggi daripada sel hidup (Cohen's $d$ 1,3–1,8; Persamaan~(\ref{eq:cohen-d})), serta energi dan homogenitas GLCM yang lebih tinggi ($d$ 0,9–1,4) dan kontras GLCM yang lebih rendah ($d$ $-0{,}5$ sampai $-0{,}7$). Gradien dan simpangan baku yang lebih tinggi menunjukkan perubahan intensitas yang lebih kuat dan lebih tajam di dalam sel mati, sesuai dengan banyaknya batas indeks bias yang tidak beraturan ketika membran dan struktur internal rusak. Energi dan homogenitas GLCM yang lebih tinggi bersama kontras yang lebih rendah menunjukkan bahwa perbedaan intensitas antarpiksel bertetangga justru lebih kecil. Karena GLCM dihitung pada jarak satu piksel dengan 32 tingkat keabuan (Lampiran~\ref{lampiran-fitur}), perbedaan sel mati diduga terutama berupa bercak dan tepi berskala lebih besar daripada satu piksel, bukan butiran halus antarpiksel.% CEK (mahasiswa): cocokkan tafsiran tekstur ini dengan Gambar 4.3 dan Murphy & Davidson (2012).
  Kontribusi fitur bentuk yang kecil menunjukkan bahwa perbedaan hidup dan mati pada citra ini lebih terlihat pada tekstur daripada pada ukuran atau garis luar sel, walaupun sel mati rata-rata sedikit lebih besar dan kurang bulat. Pada Model B, jumlah titik kapsid merupakan hitungan bercak PSF dari objek yang lebih kecil dari batas resolusi, sehingga merupakan batas bawah jumlah kapsid dan dipengaruhi rasio sinyal-derau detektor. Hal ini menjelaskan mengapa sebagian sel terpapar tidak dapat dibedakan dari sel Mock, sedangkan sel Mock tidak pernah memperlihatkan titik kapsid. Pada Model C, kemiringan dan rasio akhir terhadap awal intensitas GFP mencerminkan selisih laju produksi dan degradasi reporter (Persamaan~(\ref{eq:reporter})): kemiringan positif berarti produksi melebihi degradasi, sedangkan kemiringan negatif berarti degradasi melebihi produksi. Perlakuan TNF menaikkan intensitas, perlakuan Alp menurunkannya, dan sel laten berada di antara keduanya (Tabel~\ref{tab:IV-9}). Rasio di bawah satu pada kelas ditekan menunjukkan bahwa degradasi reporter melebihi produksinya. Autokorelasi lag satu yang termasuk fitur terpenting menunjukkan bahwa kehalusan lintasan, yaitu seberapa kuat intensitas pada satu titik waktu ditentukan oleh titik waktu sebelumnya, juga membawa informasi tentang keadaan ekspresi.
 
 \subsection{Analisis Kesalahan Klasifikasi}\label{analisis-kesalahan-klasifikasi}
@@ -287,7 +288,7 @@ Pada Model A, ketiga algoritma memberi \textit{balanced accuracy} 0,895–0,900 
 
 \subsection{Efek Batch dan Kebocoran Data}\label{efek-batch-dan-kebocoran-data}
 
-Tabel~\ref{tab:IV-10} menunjukkan bahwa untuk set fitur utama, kinerja per kelompok hampir sama dengan kinerja \textit{k-fold} per sel. Fitur yang dipilih tidak banyak membawa informasi khas percobaan atau \textit{plate}, sehingga kinerja yang dilaporkan bukan hasil mengenali kelompok. Sebaliknya, fitur inti pada Model B memperlihatkan kebocoran yang besar: kinerjanya 0,73–0,90 pada \textit{k-fold} per sel, tetapi turun ke 0,45–0,66 ketika diuji pada percobaan lain, dengan ROC AUC per lipatan di bawah 0,5. Intensitas dan ukuran inti Lamin B1 berbeda antarpercobaan karena perbedaan pewarnaan dan akuisisi, sehingga pada \textit{k-fold} per sel model dapat memanfaatkan perbedaan itu, padahal perbedaan tersebut tidak berkaitan dengan infeksi. Hasil ini menegaskan perlunya validasi per kelompok. Pemeriksaan pada uji pendahuluan juga menunjukkan bahwa asal dataset dapat ditebak hampir sempurna (akurasi 0,99–1,00) dari fitur yang sama, dan model gabungan tetap mencapai \textit{balanced accuracy} 0,44–0,45 walaupun label kondisi diacak di dalam setiap dataset, jauh di atas peluang acak 0,20–0,25, sehingga angka tersebut hanya berasal dari mengenali asal dataset (results/b8). Karena itu setiap model dilatih dan diuji di dalam datasetnya sendiri.
+Tabel~\ref{tab:IV-10} menunjukkan bahwa untuk set fitur utama, kinerja per kelompok hampir sama dengan kinerja \textit{k-fold} per sel. Fitur yang dipilih tidak banyak membawa informasi khas percobaan atau \textit{plate}, sehingga kinerja yang dilaporkan bukan hasil mengenali kelompok. Sebaliknya, fitur inti pada Model B memperlihatkan kebocoran yang besar: kinerjanya 0,73–0,90 pada \textit{k-fold} per sel, tetapi turun ke 0,45–0,66 ketika diuji pada percobaan lain, dengan ROC AUC per lipatan di bawah 0,5. Intensitas dan ukuran inti Lamin B1 berbeda antarpercobaan karena perbedaan pewarnaan dan akuisisi, sehingga pada \textit{k-fold} per sel model dapat memanfaatkan perbedaan itu, padahal perbedaan tersebut tidak berkaitan dengan infeksi. Hasil ini menegaskan perlunya validasi per kelompok. Pemeriksaan pada uji pendahuluan juga menunjukkan bahwa asal dataset dapat ditebak hampir sempurna (akurasi 0,99–1,00) dari fitur yang sama, dan model gabungan tetap mencapai \textit{balanced accuracy} 0,44–0,45 walaupun label kondisi diacak di dalam setiap dataset, jauh di atas peluang acak 0,20–0,25, sehingga angka tersebut hanya berasal dari mengenali asal dataset. Karena itu setiap model dilatih dan diuji di dalam datasetnya sendiri.
 
 \subsection{Kerangka Klasifikasi Bertingkat}\label{kerangka-klasifikasi-bertingkat}
 
@@ -295,7 +296,7 @@ Ketiga model menunjukkan bahwa setiap tingkat pada kerangka bertingkat (Gambar~\
 
 \subsection{Keterbatasan Penelitian}\label{keterbatasan-penelitian}
 
-Penelitian ini memiliki beberapa keterbatasan. Pertama, label heiDATA adalah kondisi paparan, bukan konfirmasi infeksi per sel, dan hanya tersedia dua percobaan dengan kontrol Mock, sehingga Model B diuji pada 100 sel dengan dua lipatan dan selang kepercayaannya lebar (ROC AUC 0,76–0,90). Kedua, data Illinois berasal dari sel Jurkat dengan sirkuit gen HIV minimal, bukan sel T CD4 primer yang terinfeksi, dan lintasan intensitasnya dihitung oleh penulis dataset; ekstraksi sendiri baru divalidasi pada satu sumur demo. Ketiga, label ahli Essig mungkin dibantu kanal pewarna, sehingga kesesuaian tinggi antara label ahli dan label pewarna tidak sepenuhnya independen. Keempat, SVM pada Model C dilatih dengan subsampel 6.000 sel per lipatan dan uji permutasinya memakai regresi logistik karena keterbatasan waktu komputasi. Kelima, uji ketahanan Model B memakai regresi logistik tanpa pencarian parameter, serta pemeriksaan kelompok fitur, uji ketahanan \textit{mask}, dan galeri citra Model A dilakukan pada uji pendahuluan exp1, bukan pada keempat percobaan.
+Penelitian ini memiliki beberapa keterbatasan. Pertama, label heiDATA adalah kondisi paparan, bukan konfirmasi infeksi per sel, dan hanya tersedia dua percobaan dengan kontrol Mock, sehingga Model B diuji pada 100 sel dengan dua lipatan dan selang kepercayaannya lebar (ROC AUC 0,76–0,90). Kedua, data Illinois berasal dari sel Jurkat dengan sirkuit gen HIV minimal, bukan sel T CD4 primer yang terinfeksi, dan lintasan intensitasnya dihitung oleh penulis dataset; ekstraksi sendiri baru divalidasi pada satu sumur demo dan empat sumur kontrol dari satu \textit{plate}, belum pada seluruh \textit{plate}. Ketiga, label ahli Essig mungkin dibantu kanal pewarna, sehingga kesesuaian tinggi antara label ahli dan label pewarna tidak sepenuhnya independen. Keempat, SVM pada Model C dilatih dengan subsampel 6.000 sel per lipatan dan uji permutasinya memakai regresi logistik karena keterbatasan waktu komputasi. Kelima, uji ketahanan Model B memakai regresi logistik tanpa pencarian parameter, serta pemeriksaan kelompok fitur, uji ketahanan \textit{mask}, dan galeri citra Model A dilakukan pada uji pendahuluan exp1, bukan pada keempat percobaan. Keenam, selang kepercayaan 95\% dihitung dengan \textit{bootstrap} atas sel pada gabungan prediksi lipatan uji, bukan atas kelompok, sehingga selang tersebut lebih sempit daripada variasi antarkelompok yang sebenarnya; variasi antarkelompok ditunjukkan oleh kinerja per lipatan, misalnya simpangan baku \textit{balanced accuracy} antar-\textit{plate} sebesar 0,022 pada Model C (Tabel~\ref{tab:IV-8}).
 
 \subsection{Posisi terhadap Penelitian Terdahulu}\label{posisi-terhadap-penelitian-terdahulu}
 
