@@ -1,5 +1,5 @@
 # Bahan Bimbingan 12 — [tanggal]
-Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
+Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM**
 
 > Disiapkan 30 Nov 2026 (Claude Code). Usulan jadwal: **Selasa, 8 Des 2026** (belum dikonfirmasi pembimbing). Topik: **Pemeriksaan akhir draf dan rencana presentasi ujian**.
 > Setelah tanggal pasti: ganti nama folder menjadi `B12_<YYYY-MM-DD>` dan folder Drive menjadi `B12 - <YYYY-MM-DD>`.

@@ -1,5 +1,5 @@
 # Hasil Bimbingan [n] — [tanggal]
-Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
+Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM**
 
 | Kolom | Isi |
 |---|---|

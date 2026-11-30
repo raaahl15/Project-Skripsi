@@ -947,3 +947,4 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   Raven); slide 13 halaman gaya UGM (`slides/project/`, PDF 394 KB `slides/Bimbingan8_Skripsi_Rahul.pdf`, dicetak Edge headless).
   Publikasi deck ke claude.ai ditolak pemeriksa izin otomatis (artifact kosong https://claude.ai/artifact/Nz5UCgGTcVViBntedzopY9
   terlanjur dibuat, berisi 2 aset gambar) → deck dibuat lokal. Drive B8: Bahan, Hasil, Latihan (Google Docs) + PDF slide.
+- 2026-11-30 (lanjutan): Data pembimbing dari mahasiswa: **Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM**, NIP 197311192002121002, NIDN 0019117304 → data_skripsi.tex (pembimbing utama & ketua sidang + NIP; NIP hanya tercetak di Halaman Tugas yang tidak dipakai template), prakata, AGENTS.md, bahan/hasil B8–B12, slide B8, template bimbingan. PDF naskah & slide B8 di Drive diperbarui.

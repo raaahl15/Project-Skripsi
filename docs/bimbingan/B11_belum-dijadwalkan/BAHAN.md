@@ -1,5 +1,5 @@
 # Bahan Bimbingan 11 — [tanggal]
-Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
+Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM**
 
 > Disiapkan 30 Nov 2026 (Claude Code). Usulan jadwal: **Senin, 7 Des 2026** (belum dikonfirmasi pembimbing). Topik: **Revisi Bab IV, Bab V, Intisari, dan Abstract**.
 > Setelah tanggal pasti: ganti nama folder menjadi `B11_<YYYY-MM-DD>` dan folder Drive menjadi `B11 - <YYYY-MM-DD>`.

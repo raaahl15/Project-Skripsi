@@ -1,5 +1,5 @@
 # Bahan Bimbingan 8 — [tanggal]
-Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
+Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM**
 
 > Disusun 30 Nov 2026 (berbantuan AI, wajib ditinjau dan dikuasai mahasiswa). Usulan jadwal: **Selasa, 1 Des 2026** (belum dikonfirmasi).
 > Setelah tanggal pasti: ganti nama folder menjadi `B8_<YYYY-MM-DD>` dan folder Drive menjadi `B8 - <YYYY-MM-DD>`.

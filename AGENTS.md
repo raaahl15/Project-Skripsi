@@ -12,7 +12,7 @@
 - Metrik utama: *balanced accuracy* dan ROC AUC (target ≥ 0,80); pendukung: MCC, sensitivitas, spesifisitas per kelas.
 - Hasil final (run Colab `20261130-0059-d6d0b24`, diulang identik `20261130-0727-05a877f`): `results/final/README.md`.
 - Mahasiswa: Rahul Ghulam Hidayatulloh — NIM 23/519760/TK/57266
-- Dosen pembimbing: Nopriadi, S.T., M.Sc. | mengizinkan penggunaan AI di semua tahapan (aturan 15). Pembimbing pendamping: tidak ada (`-`).
+- Dosen pembimbing: Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM (NIP 197311192002121002; NIDN 0019117304) | mengizinkan penggunaan AI di semua tahapan (aturan 15). Pembimbing pendamping: tidak ada (`-`).
 - Naskah: **LaTeX** di `thesis/` (template resmi DTNTF `skripsidtntf.cls` + `skripsi.bst`; salinan asli `thesis/template-kampus/`).
   Sejak 30 Nov 2026 Bab I–V, Intisari, Abstract, Lampiran A–B sudah di LaTeX; tab Google Docs dibekukan (hanya arsip).
   Compile manual: pdflatex → bibtex → makeindex (nomencl) → pdflatex ×2 (`latexmk` butuh Perl yang tidak terpasang).
