@@ -7,7 +7,7 @@
       fold 5/7 bAcc=0.7319741170967239 AUC=0.8748639324104515 params={'clf__C': 10}
       fold 6/7 bAcc=0.7402272665636103 AUC=0.8858453523626957 params={'clf__C': 10}
       fold 7/7 bAcc=0.7266383965009281 AUC=0.8761230253749058 params={'clf__C': 10}
-   pooled bAcc=0.736 MCC=0.553 AUC=0.879 (163.2 s)
+   pooled bAcc=0.736 MCC=0.553 AUC=0.879 (145.6 s)
 -- lintasan_gfp | per_plate (7 lipatan) | rf
       fold 1/7 bAcc=0.7601025707495052 AUC=0.8880165641030354 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 2/7 bAcc=0.7840410515684809 AUC=0.916467682718798 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
@@ -15,8 +15,8 @@
       fold 4/7 bAcc=0.7980739427020268 AUC=0.9284280795781896 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 5/7 bAcc=0.7899135128244573 AUC=0.9256352963975094 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 6/7 bAcc=0.7760450284309206 AUC=0.921099861816293 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-      fold 7/7 bAcc=0.7804076867837065 AUC=0.9192162013063944 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-   pooled bAcc=0.776 MCC=0.63 AUC=0.91 (1380.0 s)
+      fold 7/7 bAcc=0.7804076867837065 AUC=0.9192161733153622 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
+   pooled bAcc=0.776 MCC=0.63 AUC=0.91 (1465.5 s)
 -- lintasan_gfp | per_plate (7 lipatan) | svm
       fold 1/7 bAcc=0.7648808375280883 AUC=0.8839695127374531 params={'clf__C': 10, 'clf__gamma': 'scale'}
       fold 2/7 bAcc=0.7673872984246253 AUC=0.908922299528531 params={'clf__C': 10, 'clf__gamma': 0.1}
@@ -25,28 +25,28 @@
       fold 5/7 bAcc=0.7641166213369733 AUC=0.9162539594654757 params={'clf__C': 10, 'clf__gamma': 0.1}
       fold 6/7 bAcc=0.7557051681899131 AUC=0.9128783121221238 params={'clf__C': 10, 'clf__gamma': 'scale'}
       fold 7/7 bAcc=0.7614173905224298 AUC=0.9138079211804069 params={'clf__C': 10, 'clf__gamma': 'scale'}
-   pooled bAcc=0.765 MCC=0.624 AUC=0.903 (771.7 s)
+   pooled bAcc=0.765 MCC=0.624 AUC=0.903 (640.5 s)
 -- lintasan_gfp | kfold5_per_sel (5 lipatan) | logreg
       fold 1/5 bAcc=0.7433535532340375 AUC=0.8844832027084264 params={'clf__C': 10}
       fold 2/5 bAcc=0.737348971487299 AUC=0.882300849241546 params={'clf__C': 10}
       fold 3/5 bAcc=0.7491712893246839 AUC=0.8880085777243224 params={'clf__C': 10}
       fold 4/5 bAcc=0.7439660365333677 AUC=0.8854025599513399 params={'clf__C': 10}
       fold 5/5 bAcc=0.7404216528317161 AUC=0.8806684458377635 params={'clf__C': 10}
-   pooled bAcc=0.743 MCC=0.565 AUC=0.884 (37.4 s)
+   pooled bAcc=0.743 MCC=0.565 AUC=0.884 (39.3 s)
 -- lintasan_gfp | kfold5_per_sel (5 lipatan) | rf
       fold 1/5 bAcc=0.7913259408882173 AUC=0.92307134009179 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 2/5 bAcc=0.7945974251500797 AUC=0.9223571743575215 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 3/5 bAcc=0.7984750130221036 AUC=0.9251957461022986 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 4/5 bAcc=0.7894885540986962 AUC=0.9223946576892156 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
       fold 5/5 bAcc=0.7928278097193204 AUC=0.9215047398949391 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
-   pooled bAcc=0.793 MCC=0.657 AUC=0.923 (803.4 s)
+   pooled bAcc=0.793 MCC=0.657 AUC=0.923 (865.6 s)
 -- lintasan_gfp | kfold5_per_sel (5 lipatan) | svm
       fold 1/5 bAcc=0.7780586895764977 AUC=0.9150581878359985 params={'clf__C': 10, 'clf__gamma': 0.1}
       fold 2/5 bAcc=0.7778505970846789 AUC=0.913887248569535 params={'clf__C': 10, 'clf__gamma': 'scale'}
       fold 3/5 bAcc=0.7894255109606979 AUC=0.91883176415145 params={'clf__C': 10, 'clf__gamma': 0.1}
       fold 4/5 bAcc=0.7814345884765869 AUC=0.9178786985841602 params={'clf__C': 10, 'clf__gamma': 0.1}
       fold 5/5 bAcc=0.7791292100045167 AUC=0.9119393830133508 params={'clf__C': 10, 'clf__gamma': 0.1}
-   pooled bAcc=0.781 MCC=0.649 AUC=0.915 (175.9 s)
+   pooled bAcc=0.781 MCC=0.649 AUC=0.915 (142.8 s)
 == model terbaik (skema utama, MCC gabungan): rf
 -- uji permutasi label (logreg, 100 kali)
       permutation 10/100
@@ -60,5 +60,5 @@
       permutation 90/100
       permutation 100/100
    p = 0.0099 (teramati 0.736, nol rata-rata 0.321)
-   model akhir disimpan: /content/drive/MyDrive/Project-Skripsi/models/20261130-0059-d6d0b24/model_C_rf.joblib
-== selesai dalam 62.0 menit -> results/final/model_C
+   model akhir disimpan: /content/drive/MyDrive/Project-Skripsi/models/20261130-0727-05a877f/model_C_rf.joblib
+== selesai dalam 61.5 menit -> results/final/model_C

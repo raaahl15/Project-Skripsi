@@ -106,7 +106,7 @@
   "null_p95": 0.521,
   "n_perm": 100,
   "p_value": 0.0099,
-  "seconds": 99.6,
+  "seconds": 86.8,
   "model": "svm"
  },
  "results": {
@@ -341,7 +341,7 @@
    "most_common_params": {
     "clf__C": 10
    },
-   "seconds": 26.2,
+   "seconds": 21.2,
    "importance": {
     "BF_area": {
      "mean": 0.131,
@@ -657,7 +657,7 @@
     "clf__max_depth": null,
     "clf__min_samples_leaf": 1
    },
-   "seconds": 169.6,
+   "seconds": 136.3,
    "importance": {
     "BF_area": {
      "mean": 0.005,
@@ -973,7 +973,7 @@
     "clf__C": 10,
     "clf__gamma": "scale"
    },
-   "seconds": 44.7,
+   "seconds": 36.7,
    "importance": {
     "BF_area": {
      "mean": 0.013,
@@ -1772,7 +1772,7 @@
     "clf__max_depth": null,
     "clf__min_samples_leaf": 1
    },
-   "seconds": 168.8
+   "seconds": 151.7
   },
   "brightfield | per_donor | svm": {
    "model": "svm",
@@ -2137,7 +2137,7 @@
     "clf__C": 1,
     "clf__gamma": "scale"
    },
-   "seconds": 20.0
+   "seconds": 18.0
   },
   "brightfield | kfold5_per_sel | logreg": {
    "model": "logreg",
@@ -2385,7 +2385,7 @@
    "most_common_params": {
     "clf__C": 1
    },
-   "seconds": 2.8
+   "seconds": 5.0
   },
   "brightfield | kfold5_per_sel | rf": {
    "model": "rf",
@@ -2639,7 +2639,7 @@
     "clf__max_depth": null,
     "clf__min_samples_leaf": 5
    },
-   "seconds": 109.4
+   "seconds": 89.7
   },
   "brightfield | kfold5_per_sel | svm": {
    "model": "svm",
@@ -2893,7 +2893,7 @@
     "clf__C": 10,
     "clf__gamma": 0.1
    },
-   "seconds": 10.1
+   "seconds": 9.5
   }
  }
 }

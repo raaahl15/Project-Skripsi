@@ -1,6 +1,6 @@
 # Model A: hidup vs mati (Essig, brightfield)
 
-Run `20261130-0059-d6d0b24` · commit `d6d0b24` · Python 3.13.18 · scikit-learn 1.9.1 · 11.0 menit
+Run `20261130-0727-05a877f` · commit `05a877f` · Python 3.13.18 · scikit-learn 1.9.1 · 9.4 menit
 
 Config: `configs/final/model_A.yaml`. Dibuat otomatis oleh `src/final/run.py`; angka di tabel ini boleh dikutip di naskah.
 

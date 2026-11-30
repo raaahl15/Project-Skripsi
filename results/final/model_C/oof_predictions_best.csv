@@ -7634,7 +7634,7 @@ row,y_true,y_pred,p_laten,p_aktif,p_ditekan,group
 7632,0,0,0.8603,0.1397,0.0,DiversitySet3Plate1_Repeat
 7633,0,0,0.5578,0.4422,0.0,DiversitySet3Plate1_Repeat
 7634,0,0,0.7204,0.2406,0.039,DiversitySet3Plate1_Repeat
-7635,0,0,0.8438,0.0177,0.1385,DiversitySet3Plate1_Repeat
+7635,0,0,0.8438,0.0178,0.1385,DiversitySet3Plate1_Repeat
 7636,0,0,0.6863,0.2619,0.0519,DiversitySet3Plate1_Repeat
 7637,0,0,0.7366,0.1971,0.0663,DiversitySet3Plate1_Repeat
 7638,2,2,0.0083,0.0,0.9917,DiversitySet3Plate1_Repeat
@@ -30341,7 +30341,7 @@ row,y_true,y_pred,p_laten,p_aktif,p_ditekan,group
 30339,0,0,0.5892,0.0053,0.4055,OncologySet
 30340,0,0,0.7287,0.1309,0.1403,OncologySet
 30341,0,1,0.42,0.5537,0.0262,OncologySet
-30342,0,0,0.8612,0.0296,0.1091,OncologySet
+30342,0,0,0.8613,0.0296,0.1091,OncologySet
 30343,0,0,0.6974,0.0712,0.2314,OncologySet
 30344,0,0,0.5141,0.1161,0.3698,OncologySet
 30345,0,1,0.3818,0.6182,0.0,OncologySet
