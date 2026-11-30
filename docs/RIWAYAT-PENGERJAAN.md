@@ -848,3 +848,10 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
 - 2026-11-30 (lanjutan): **Gambar III.1** (alur penelitian) ternyata sudah ada sejak 28 Nov; isinya diselaraskan dengan hasil final
   (`scripts/fig_alur_penelitian.py`): kelas per model menggantikan "7 kelas", metrik utama balanced accuracy + uji permutasi,
   k-fold per sel sebagai pembanding, istilah skala bersama/GLCM/lintasan GFP. Gambar di tab Bab III diganti (commit 1ff56f4).
+- 2026-11-30 (lanjutan): **Tinjauan Bab I** (alur baru: tinjau awal Kai -> persetujuan mahasiswa -> revisi di LaTeX; tab Docs Bab I
+  dibekukan). Diterapkan di `thesis/bab1-pendahuluan.tex`: Batasan 2 (label Essig = anotasi ahli per sel, heiDATA/Illinois = kondisi
+  percobaan); Tujuan 3 (metrik tak bias kelas + uji permutasi, bukan "biaya kesalahan"); kalimat alasan kerangka bertingkat di akhir
+  Latar Belakang (ref `fig:pipeline-bertingkat`, label dibuat saat konversi Bab III); istilah "titik kapsid HIV-1" dan "lintasan
+  intensitas GFP"; Batasan 6 (proyeksi z / lintasan); contoh Blasi ganda dihapus; "CD4+" -> "CD4". Compile manual (pdflatex+bibtex+
+  makeindex; latexmk butuh Perl yang tidak terpasang): 30 hlm, 0 error. **Menunggu mahasiswa:** cek "sel T CD4 memori" (Essig) ke paper
+  Shetab Boushehri dkk.; judul Indonesia "Sel CD4" -> "Sel T CD4" saat surat ganti judul.
