@@ -1,0 +1,12 @@
+<section id="gabung" class="dark" data-transition="fade" style="gap:40px">
+<div class="gold-bar"></div>
+<h2 style="font-size:64px;font-weight:700;color:#F9F8F3;line-height:1.15;width:1600px">Mengapa Tidak Satu Model 4 Kelas?</h2>
+<p style="font-size:30px;color:#E8EEF5;line-height:1.45;width:1600px">Tidak ada satu dataset yang memuat semua label. Uji gabung vs terpisah (B8 pendahuluan) menunjukkan model gabungan belajar <b>asal dataset</b>, bukan kondisi sel.</p>
+<div class="row" style="gap:48px;width:1640px">
+<div class="big anim" style="--i:0"><p class="num">0,99–1,00</p><p class="cap">akurasi menebak <b>asal dataset</b> dari fitur yang sama</p></div>
+<div class="big anim" style="--i:1"><p class="num">0,44–0,45</p><p class="cap"><i>balanced accuracy</i> model gabungan walau label kondisi <b>diacak</b></p></div>
+<div class="big anim" style="--i:2"><p class="num">0,20–0,25</p><p class="cap">peluang acak: angka di kiri murni hasil mengenali alat/dataset</p></div>
+</div>
+<p style="font-size:30px;color:#F2C200;line-height:1.45;width:1600px">Solusi: setiap tahap dilatih dan diuji di datasetnya sendiri, lalu disusun berjenjang.</p>
+<aside>Sumber: results/b8. Kontrol pentingnya adalah label diacak di dalam tiap dataset: informasi kondisi sel dihapus, tetapi model gabungan tetap jauh di atas peluang. Itu hanya mungkin bila model mengenali dari dataset mana sel berasal (alat, pewarna, jenis sel berbeda).</aside>
+</section>

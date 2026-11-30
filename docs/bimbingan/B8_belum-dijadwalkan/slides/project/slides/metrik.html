@@ -1,0 +1,16 @@
+<section id="metrik" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · METRIK</p>
+<p class="band-pg">10 / 13</p>
+<div class="head">
+<h2>Mengapa Balanced Accuracy dan ROC AUC</h2>
+<div class="rule"></div>
+</div>
+<div class="grid2">
+<div class="soft"><h3>Metrik utama</h3><p class="body"><b><i>Balanced accuracy</i></b>: rata-rata sensitivitas tiap kelas, tidak tertipu kelas timpang.<br><b>ROC AUC</b>: tidak bergantung ambang; 0,5 = tebak acak.</p></div>
+<div class="soft"><h3>Metrik pendukung</h3><p class="body"><b>Sensitivitas</b>: berapa sel yang terlewat.<br><b>Spesifisitas</b>: berapa yang salah dituduh.<br><b>MCC</b>: memakai keempat sel matriks konfusi.</p></div>
+</div>
+<p class="callout">Contoh WO-15: F1 <b>0,72–0,77</b> tampak baik, padahal ROC AUC <b>0,27–0,46</b> dan semua sel Mock ditebak HIV. Akurasi dan F1 tidak dipakai sebagai metrik utama.</p>
+<aside>Pertanyaan pembimbing di B7: kenapa akurasi, bukan presisi, recall, sensitivitas? Jawabannya: data kelas timpang; metrik yang dipilih jujur terhadap kelas kecil dan langsung menunjukkan kesalahan jenis FN dan FP.</aside>
+</section>

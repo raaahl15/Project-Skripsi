@@ -1,0 +1,273 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Bimbingan 8 Skripsi - Rahul</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>@page { size:1920px 1080px; margin:0 } html,body { margin:0; padding:0 }
+section { position:relative; width:1920px; height:1080px; overflow:hidden; page-break-after:always; break-after:page }
+h1,h2,h3,p,ul,ol { margin:0 } .anim { animation:none !important }
+/* Gaya UGM seperti Bimbingan 5-7: biru UGM, emas, krem, Poppins */
+:root { --navy:#0B3D6B; --gold:#F2C200; --cream:#F9F8F3; --ink:#1B2A3A; --soft:#4A5568; --pale:#E8EEF5; --line:#9FB3CF; --band:#EEF3FA; --white:#FDFDFB; --hi:#FBEFC4; }
+body { font-family:'Poppins', Arial, sans-serif; }
+section { box-sizing:border-box; }
+section.light { background:var(--cream); color:var(--ink); padding:112px 128px 160px; display:flex; flex-direction:column; gap:28px; }
+section.dark { background:var(--navy); color:#F3F6FA; padding:128px; display:flex; flex-direction:column; }
+.gold-bar { position:absolute; left:1880px; top:200px; width:40px; height:880px; background:var(--gold); }
+.band-l { position:absolute; left:0px; top:1008px; width:1440px; height:72px; background:var(--navy); }
+.band-r { position:absolute; left:1440px; top:1008px; width:480px; height:72px; background:var(--gold); }
+.band-txt { position:absolute; left:128px; top:1026px; width:1250px; font-size:24px; letter-spacing:4px; color:var(--pale); white-space:nowrap; }
+.band-pg { position:absolute; left:1440px; top:1022px; width:480px; font-size:28px; font-weight:700; color:var(--navy); text-align:center; }
+.head { display:flex; flex-direction:column; gap:16px; }
+.head h2 { font-size:64px; font-weight:700; color:var(--navy); line-height:1.15; }
+.rule { width:1100px; height:8px; background:linear-gradient(90deg, #F2C200 0%, #F7D58A 100%); }
+.lead { font-size:28px; color:var(--soft); line-height:1.4; }
+.callout { font-size:30px; background:var(--white); border:2px solid var(--navy); border-radius:24px; padding:22px 36px; box-shadow:14px 14px 0px #F2C200; line-height:1.4; }
+table.t { font-family:'Poppins', Arial, sans-serif; font-size:26px; color:var(--ink); background:var(--white); border:2px solid var(--line); border-radius:20px; }
+table.t tr.h { background:var(--navy); }
+table.t tr.h th { color:var(--cream); }
+table.t tr.alt { background:var(--band); }
+table.t tr.hl { background:var(--hi); }
+.row { display:flex; gap:24px; }
+.grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.card { display:flex; flex-direction:column; background:var(--white); border:2px solid var(--line); border-radius:20px; overflow:hidden; }
+.card h3 { font-size:28px; font-weight:700; color:var(--cream); background:linear-gradient(90deg, #0B3D6B 0%, #3A7FC0 100%); padding:12px 26px; }
+.card .body { font-size:24px; line-height:1.4; padding:14px 26px 18px; }
+.soft { flex:1; display:flex; flex-direction:column; gap:6px; background:linear-gradient(135deg, #C9DFF6 0%, #E6F0FA 100%); border:2px solid var(--navy); border-radius:20px; padding:22px 32px; }
+.soft h3 { font-size:30px; font-weight:700; color:var(--navy); }
+.soft .body { font-size:26px; line-height:1.4; }
+.stat { flex:1; display:flex; flex-direction:column; gap:4px; background:var(--navy); border-radius:20px; padding:20px 28px; }
+.stat .num { font-size:44px; font-weight:700; color:var(--gold); }
+.stat .cap { font-size:24px; color:var(--pale); line-height:1.35; }
+.big { flex:1; display:flex; flex-direction:column; gap:10px; border-top:6px solid #F2C200; padding:24px 8px; }
+.big .num { font-size:72px; font-weight:700; color:#F9F8F3; }
+.big .cap { font-size:26px; color:var(--pale); line-height:1.4; }
+.step { flex:1; display:flex; flex-direction:column; gap:8px; background:var(--white); border:2px solid var(--line); border-top:10px solid var(--navy); border-radius:16px; padding:20px 26px; }
+.step h3 { font-size:30px; font-weight:700; color:var(--navy); }
+.step .body { font-size:24px; line-height:1.4; color:var(--ink); }
+@keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+.anim { animation:rise 500ms ease-out both; animation-delay:calc(var(--i, 0) * 120ms); }
+</style></head><body>
+<section id="cover" class="dark" data-transition="fade" style="justify-content:flex-end;align-items:flex-end">
+<div class="gold-bar"></div>
+<p style="position:absolute;left:128px;top:120px;width:1200px;font-size:26px;letter-spacing:3px;color:#E8EEF5">TEKNIK FISIKA · UNIVERSITAS GADJAH MADA</p>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:20px;width:1340px">
+<h2 style="font-size:56px;font-weight:700;color:#F9F8F3;text-align:right;line-height:1.15">Bimbingan 8 · Skripsi</h2>
+<h1 style="font-size:60px;font-weight:700;color:#F2C200;text-align:right;line-height:1.15">Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan Machine Learning</h1>
+<div style="width:1000px;height:6px;background:linear-gradient(90deg, #F2C200 0%, #6B6B5E 100%)"></div>
+<p style="font-size:32px;letter-spacing:3px;color:#E8EEF5;text-align:right">Pembimbing: Nopriadi, S.T., M.Sc.</p>
+<p style="font-size:30px;color:#E8EEF5;text-align:right;line-height:1.5">[Hari, tanggal]<br>Rahul Ghulam Hidayatulloh · 23/519760/TK/57266</p>
+</div>
+
+</section>
+<section id="keputusan" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · KEPUTUSAN DULU</p>
+<p class="band-pg">2 / 13</p>
+<div class="head">
+<h2>Keputusan yang Saya Minta Hari Ini</h2>
+<div class="rule"></div>
+</div>
+<div class="grid3">
+<div class="card anim" style="--i:0"><h3>1 · Kelas</h3><p class="body">Arahan B7 (4 kondisi) disusun sebagai <b>kerangka bertingkat 3 model</b>: mati, tidak terinfeksi, aktif, laten, ditekan</p></div>
+<div class="card anim" style="--i:1"><h3>2 · Judul</h3><p class="body">“… Sel T CD4 … Citra Mikroskopi Optik …”: setuju dan dibuatkan surat ganti judul?</p></div>
+<div class="card anim" style="--i:2"><h3>3 · Intisari</h3><p class="body">Intisari 188 kata disetujui? Abstract (185 kata) adalah terjemahannya</p></div>
+<div class="card anim" style="--i:3"><h3>4 · Metrik</h3><p class="body"><i>Balanced accuracy</i> + ROC AUC (target ≥ 0,80); MCC, sensitivitas, spesifisitas sebagai pendukung</p></div>
+<div class="card anim" style="--i:4"><h3>5 · Format</h3><p class="body">Spasi 1,5 dan judul Bab 3 “Pelaksanaan Penelitian” sesuai template DTNTF</p></div>
+<div class="card anim" style="--i:5"><h3>6 · Administrasi</h3><p class="body">NIP Bapak; jadwal B9–B12 sebelum 9 Des; surat maju sidang; cek kemiripan</p></div>
+</div>
+<p class="callout">Draf skripsi <b>lengkap 97 halaman</b> sudah jadi; hari ini saya minta persetujuan arah agar revisi B9–B12 tinggal penyempurnaan.</p>
+
+</section>
+<section id="status" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · LAPORAN WORK ORDER</p>
+<p class="band-pg">3 / 13</p>
+<div class="head">
+<h2>Laporan Work Order dari Bimbingan 7</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:11%">WO</th><th style="width:29%">Arahan B7</th><th style="width:13%">Status</th><th style="width:47%">Bukti di draf skripsi</th></tr>
+<tr><td>WO-16</td><td>Latar belakang sebagai cerita utuh</td><td>Selesai</td><td>Bab I.1: praktik saat ini (pewarna, <i>flow cytometry</i>, histogram) → masalah → penelitian terdahulu → usulan</td></tr>
+<tr class="alt"><td>WO-17</td><td>Penelitian terdahulu dan kekurangannya</td><td>Selesai</td><td>Bab II.1 + Tabel 2.1: 10 penelitian, hasil, keterbatasan, posisi penelitian</td></tr>
+<tr><td>WO-18</td><td>Kelas 4 kondisi + sumber data</td><td>Bertingkat</td><td>Tabel 3.2: definisi biologis dan operasional; Gambar 3.2</td></tr>
+<tr class="alt"><td>WO-15</td><td>Latih/validasi/uji dan metrik</td><td>Selesai</td><td>Bab II.2.6–2.7, III.2.6, III.3: validasi bersarang dan alasan metrik</td></tr>
+<tr><td>WO-14</td><td>Rumus dan arti fisis fitur</td><td>Selesai</td><td>Lampiran A: 41 fitur dengan rumus, satuan, arti fisis</td></tr>
+</table>
+
+</section>
+<section id="kelas" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · KELAS</p>
+<p class="band-pg">4 / 13</p>
+<div class="head">
+<h2>Empat Kondisi B7 dalam Kerangka Bertingkat</h2>
+<div class="rule"></div>
+</div>
+<div class="row" style="align-items:center">
+<img src="../../../../thesis/figures/pipeline-bertingkat.png" alt="Gambar 3.2: kerangka klasifikasi bertingkat tiga model" style="width:820px;height:640px;object-fit:contain;background:#FCFCFB;border:2px solid #9FB3CF;border-radius:16px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<div class="soft"><h3>Model A · hidup / mati</h3><p class="body">Essig, citra <i>brightfield</i> IFC</p></div>
+<div class="soft"><h3>Model B · tidak terinfeksi / terinfeksi</h3><p class="body">heiDATA, titik kapsid HIV-1</p></div>
+<div class="soft"><h3>Model C · aktif / laten / ditekan</h3><p class="body">Illinois, lintasan intensitas GFP</p></div>
+<p class="lead">Keluaran akhir: <b>mati, tidak terinfeksi, aktif, laten, ditekan</b> = 4 kondisi B7 + mati.</p>
+</div>
+</div>
+
+</section>
+<section id="gabung" class="dark" data-transition="fade" style="gap:40px">
+<div class="gold-bar"></div>
+<h2 style="font-size:64px;font-weight:700;color:#F9F8F3;line-height:1.15;width:1600px">Mengapa Tidak Satu Model 4 Kelas?</h2>
+<p style="font-size:30px;color:#E8EEF5;line-height:1.45;width:1600px">Tidak ada satu dataset yang memuat semua label. Uji gabung vs terpisah (B8 pendahuluan) menunjukkan model gabungan belajar <b>asal dataset</b>, bukan kondisi sel.</p>
+<div class="row" style="gap:48px;width:1640px">
+<div class="big anim" style="--i:0"><p class="num">0,99–1,00</p><p class="cap">akurasi menebak <b>asal dataset</b> dari fitur yang sama</p></div>
+<div class="big anim" style="--i:1"><p class="num">0,44–0,45</p><p class="cap"><i>balanced accuracy</i> model gabungan walau label kondisi <b>diacak</b></p></div>
+<div class="big anim" style="--i:2"><p class="num">0,20–0,25</p><p class="cap">peluang acak: angka di kiri murni hasil mengenali alat/dataset</p></div>
+</div>
+<p style="font-size:30px;color:#F2C200;line-height:1.45;width:1600px">Solusi: setiap tahap dilatih dan diuji di datasetnya sendiri, lalu disusun berjenjang.</p>
+
+</section>
+<section id="data" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · DATA</p>
+<p class="band-pg">6 / 13</p>
+<div class="head">
+<h2>Tiga Dataset Citra Publik</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:15%">Dataset</th><th style="width:27%">Sel dan citra</th><th style="width:22%">Kelas</th><th style="width:14%">Sel</th><th style="width:22%">Kelompok uji</th></tr>
+<tr><td>Essig</td><td>Sel T CD4, IFC <i>brightfield</i></td><td>Hidup / mati (label ahli)</td><td>2.173</td><td>4 percobaan, 8 donor</td></tr>
+<tr class="alt"><td>heiDATA</td><td>Sel T CD4 primer, fluoresensi konfokal</td><td>Terpapar HIV-1 / Mock</td><td>100</td><td>2 percobaan (1G, S3B)</td></tr>
+<tr><td>Illinois</td><td>Jurkat + sirkuit gen HIV, <i>time-lapse</i> GFP</td><td>TNF / tanpa perlakuan / Alp</td><td>32.253</td><td>7 <i>plate</i></td></tr>
+</table>
+<p class="callout">Validasi ekstraksi sendiri Illinois: sumur demo <b>r = 0,985</b>; 4 sumur kontrol (1.185 sel) korelasi daya beda fitur <b>0,97</b>.</p>
+
+</section>
+<section id="metode" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · LATIH, VALIDASI, UJI</p>
+<p class="band-pg">7 / 13</p>
+<div class="head">
+<h2>Latih, Validasi, dan Uji: Validasi Bersarang</h2>
+<div class="rule"></div>
+</div>
+<div class="row">
+<div class="step anim" style="--i:0"><h3>Latih</h3><p class="body">Menentukan parameter model dari kelompok yang bukan data uji</p></div>
+<div class="step anim" style="--i:1"><h3>Validasi</h3><p class="body">Lapisan dalam, 3 lipatan di data latih: memilih hiperparameter (C, γ, kedalaman pohon)</p></div>
+<div class="step anim" style="--i:2"><h3>Uji</h3><p class="body">Lapisan luar: satu percobaan / donor / <i>plate</i> yang <b>tidak pernah dilihat</b>, bergiliran</p></div>
+</div>
+<div class="row">
+<div class="soft"><h3>Kenapa per kelompok?</h3><p class="body">Sel satu percobaan berbagi pewarnaan dan akuisisi (efek <i>batch</i>). Fitur inti Lamin B1: <b>0,73</b> per sel → <b>0,45</b> lintas percobaan.</p></div>
+<div class="soft"><h3>Bukan kebetulan</h3><p class="body">Uji permutasi label 100–200 kali: tidak satu pun menyamai hasil asli, p &lt; 0,01; CI 95% <i>bootstrap</i>.</p></div>
+</div>
+
+</section>
+<section id="hasil" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · HASIL ML FINAL</p>
+<p class="band-pg">8 / 13</p>
+<div class="head">
+<h2>Hasil pada Kelompok yang Tidak Dipakai Melatih</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:28%">Model</th><th style="width:18%">Terbaik</th><th style="width:28%"><i>Balanced accuracy</i> [CI 95%]</th><th style="width:13%">ROC AUC</th><th style="width:13%">Permutasi</th></tr>
+<tr><td>A · hidup / mati</td><td>SVM</td><td>0,900 [0,89–0,91]</td><td>0,955</td><td>p &lt; 0,01</td></tr>
+<tr class="alt"><td>B · terinfeksi / tidak</td><td><i>Random forest</i></td><td>0,869 [0,81–0,92]</td><td>0,838</td><td>p &lt; 0,01</td></tr>
+<tr><td>C · aktif / laten / ditekan</td><td><i>Random forest</i></td><td>0,776 [0,77–0,78]</td><td>0,910</td><td>p &lt; 0,01</td></tr>
+</table>
+<div class="row">
+<div class="stat anim" style="--i:0"><p class="num">ROC AUC ≥ 0,80</p><p class="cap">target Tujuan 2 tercapai pada ketiga model</p></div>
+<div class="stat anim" style="--i:1"><p class="num">&lt; 0,02</p><p class="cap">selisih per kelompok vs per sel: fitur utama tidak bocor</p></div>
+<div class="stat anim" style="--i:2"><p class="num">Identik</p><p class="cap">run ulang di Colab menghasilkan semua metrik yang sama</p></div>
+</div>
+
+</section>
+<section id="fitur" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · TAFSIRAN FISIS</p>
+<p class="band-pg">9 / 13</p>
+<div class="head">
+<h2>Fitur Terpenting dan Arti Fisisnya</h2>
+<div class="rule"></div>
+</div>
+<div class="grid3">
+<div class="card anim" style="--i:0"><h3>Model A · <i>brightfield</i></h3><p class="body">Energi dan homogenitas GLCM, intensitas maksimum, gradien RMS. Kontras dari beda <b>indeks bias</b>: sel mati punya perubahan intensitas lebih kuat dan tajam.</p></div>
+<div class="card anim" style="--i:1"><h3>Model B · kapsid</h3><p class="body">Jumlah titik kapsid di inti. Kapsid jauh di bawah batas Rayleigh (≈ 0,23 µm) → tampak sebagai bercak <b>PSF</b>, jumlahnya batas bawah kapsid.</p></div>
+<div class="card anim" style="--i:2"><h3>Model C · GFP</h3><p class="body">Kemiringan lintasan intensitas. <b>dI/dt = k<sub>p</sub> − γI</b>: aktif 58,2, laten 14,3, ditekan −12,3 (median, per jam).</p></div>
+</div>
+<p class="callout">Fitur inti Lamin B1 <b>tidak bertahan lintas percobaan</b> (efek <i>batch</i>), sehingga tidak dipakai di model utama.</p>
+
+</section>
+<section id="metrik" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · METRIK</p>
+<p class="band-pg">10 / 13</p>
+<div class="head">
+<h2>Mengapa Balanced Accuracy dan ROC AUC</h2>
+<div class="rule"></div>
+</div>
+<div class="grid2">
+<div class="soft"><h3>Metrik utama</h3><p class="body"><b><i>Balanced accuracy</i></b>: rata-rata sensitivitas tiap kelas, tidak tertipu kelas timpang.<br><b>ROC AUC</b>: tidak bergantung ambang; 0,5 = tebak acak.</p></div>
+<div class="soft"><h3>Metrik pendukung</h3><p class="body"><b>Sensitivitas</b>: berapa sel yang terlewat.<br><b>Spesifisitas</b>: berapa yang salah dituduh.<br><b>MCC</b>: memakai keempat sel matriks konfusi.</p></div>
+</div>
+<p class="callout">Contoh WO-15: F1 <b>0,72–0,77</b> tampak baik, padahal ROC AUC <b>0,27–0,46</b> dan semua sel Mock ditebak HIV. Akurasi dan F1 tidak dipakai sebagai metrik utama.</p>
+
+</section>
+<section id="naskah" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · DRAF SKRIPSI</p>
+<p class="band-pg">11 / 13</p>
+<div class="head">
+<h2>Draf Skripsi Lengkap: 97 Halaman</h2>
+<div class="rule"></div>
+</div>
+<div class="grid3">
+<div class="card anim" style="--i:0"><h3>Bab I–III</h3><p class="body">Latar belakang, 10 penelitian terdahulu, dasar teori (Persamaan 2.1–2.18), metode, Gambar 3.1–3.2</p></div>
+<div class="card anim" style="--i:1"><h3>Bab IV–V</h3><p class="body">11 tabel, 7 gambar; analisis kesalahan, perbandingan algoritma, 6 keterbatasan; kesimpulan dan 6 saran</p></div>
+<div class="card anim" style="--i:2"><h3>Pelengkap</h3><p class="body">Intisari, Abstract, Daftar Lambang, Lampiran A (rumus 41 fitur), Lampiran B (kode dan data)</p></div>
+</div>
+<div class="row">
+<div class="soft"><h3>Sudah</h3><p class="body">Format template DTNTF (LaTeX), compile tanpa galat, semua angka dari berkas hasil</p></div>
+<div class="soft"><h3>Belum</h3><p class="body">Verifikasi seluruh pustaka oleh saya, NIP pembimbing, data sidang, cek kemiripan</p></div>
+</div>
+
+</section>
+<section id="rencana" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · RENCANA</p>
+<p class="band-pg">12 / 13</p>
+<div class="head">
+<h2>Rencana sampai Ujian (Usulan)</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:20%">Bimbingan</th><th style="width:26%">Usulan tanggal</th><th style="width:54%">Topik</th></tr>
+<tr><td>B9</td><td>Rabu, 2 Des</td><td>Revisi Bab I–II</td></tr>
+<tr class="alt"><td>B10</td><td>Jumat, 4 Des</td><td>Revisi Bab III dan Lampiran</td></tr>
+<tr><td>B11</td><td>Senin, 7 Des</td><td>Revisi Bab IV–V, Abstract, persetujuan draf</td></tr>
+<tr class="alt"><td>B12</td><td>Selasa, 8 Des</td><td>Pemeriksaan akhir dan rencana presentasi</td></tr>
+<tr class="hl"><td>Unggah</td><td>Rabu, 9 Des</td><td>Draf PDF; hardcopy 11 Des; ujian 21–23 Des</td></tr>
+</table>
+<p class="callout">Syarat pendaftaran: <b>12 catatan bimbingan SIMASTER dinilai</b>. Saat ini 5 tercatat; B3 dan B4 segera saya masukkan.</p>
+
+</section>
+<section id="penutup" class="dark" data-transition="fade" style="justify-content:center;gap:36px">
+<div class="gold-bar"></div>
+<h2 style="font-size:64px;font-weight:700;color:#F2C200;line-height:1.15;width:1600px">Ringkasan</h2>
+<p style="font-size:34px;color:#F9F8F3;line-height:1.5;width:1560px">Kondisi sel T CD4 pada infeksi HIV dapat dikenali dari <b>besaran fisis citra optik</b>: ketiga model mencapai ROC AUC 0,84–0,96 pada percobaan, donor, atau <i>plate</i> yang tidak pernah dilihat model.</p>
+<p style="font-size:30px;color:#E8EEF5;line-height:1.5;width:1560px">Hari ini: persetujuan kelas bertingkat, judul, Intisari, metrik, dan jadwal B9–B12.</p>
+<p style="font-size:30px;color:#E8EEF5">Terima kasih, Pak.</p>
+
+</section>
+
+</body></html>

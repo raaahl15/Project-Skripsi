@@ -29,6 +29,7 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 | B7 - 2026-11-26 | Hasil Bimbingan 7 | 15kh77FgyZv0zlup89Lge6QkHnIwa_grb-JH8-QGeZ5k | docs/bimbingan/B7_2026-11-26/HASIL.md |
 | B8 - belum dijadwalkan | Bahan Bimbingan 8 | 1_Umgl7FeCNwvKP-xft1p7l27CMX3AinKFQzyl_S3Ars | docs/bimbingan/B8_belum-dijadwalkan/BAHAN.md |
 | B8 - belum dijadwalkan | Hasil Bimbingan 8 | 1Q_jX0WgNblUZYxDW6YhjV1Kf7llEjwFCTT4Qjd3c1SY | docs/bimbingan/B8_belum-dijadwalkan/HASIL.md |
+| B8 - belum dijadwalkan | Latihan Tanya-Jawab B8 | 1_QDKDh68H1fFjg3DVoKb_QG5GH65NDwoTM9DAuOYzgs | docs/bimbingan/B8_belum-dijadwalkan/LATIHAN.md |
 | B9 - belum dijadwalkan | Bahan Bimbingan 9 | 1o-6DtTRF1Cja-xJTgU1pDBoR99wlmy0XmKafyGz6SBY | docs/bimbingan/B9_belum-dijadwalkan/BAHAN.md |
 | B9 - belum dijadwalkan | Hasil Bimbingan 9 | 1FDcD6vAMfRHl0X_2sAIouCv3mv1tWcrqBuN7mMOvESs | docs/bimbingan/B9_belum-dijadwalkan/HASIL.md |
 | B10 - belum dijadwalkan | Bahan Bimbingan 10 | 1ycUSJRjoaCqjOQx-89rbyXNuVMlXyt59k-psOUQcIUQ | docs/bimbingan/B10_belum-dijadwalkan/BAHAN.md |

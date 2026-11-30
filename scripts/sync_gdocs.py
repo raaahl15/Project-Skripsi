@@ -43,6 +43,7 @@ SYNC = [  # (repo markdown, Drive folder, Google Doc title)
     # B8-B12 (prepared 30 Nov 2026; rename folder "B<n> - belum dijadwalkan" -> "B<n> - <YYYY-MM-DD>" once the date is set)
     *[(f"docs/bimbingan/B{n}_belum-dijadwalkan/{f}.md", f"B{n} - belum dijadwalkan", f"{t} Bimbingan {n}")
       for n in range(8, 13) for f, t in (("BAHAN", "Bahan"), ("HASIL", "Hasil"))],
+    ("docs/bimbingan/B8_belum-dijadwalkan/LATIHAN.md", "B8 - belum dijadwalkan", "Latihan Tanya-Jawab B8"),
 ]
 CSS = ("body{font-family:Arial,sans-serif;font-size:11pt;line-height:1.4}table{border-collapse:collapse}"
        "th,td{border:1px solid #9FB3CF;padding:4px 6px;vertical-align:top}th{background:#E6F0FA}"

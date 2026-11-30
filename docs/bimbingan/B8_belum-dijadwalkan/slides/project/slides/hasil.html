@@ -1,0 +1,22 @@
+<section id="hasil" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · HASIL ML FINAL</p>
+<p class="band-pg">8 / 13</p>
+<div class="head">
+<h2>Hasil pada Kelompok yang Tidak Dipakai Melatih</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:28%">Model</th><th style="width:18%">Terbaik</th><th style="width:28%"><i>Balanced accuracy</i> [CI 95%]</th><th style="width:13%">ROC AUC</th><th style="width:13%">Permutasi</th></tr>
+<tr><td>A · hidup / mati</td><td>SVM</td><td>0,900 [0,89–0,91]</td><td>0,955</td><td>p &lt; 0,01</td></tr>
+<tr class="alt"><td>B · terinfeksi / tidak</td><td><i>Random forest</i></td><td>0,869 [0,81–0,92]</td><td>0,838</td><td>p &lt; 0,01</td></tr>
+<tr><td>C · aktif / laten / ditekan</td><td><i>Random forest</i></td><td>0,776 [0,77–0,78]</td><td>0,910</td><td>p &lt; 0,01</td></tr>
+</table>
+<div class="row">
+<div class="stat anim" style="--i:0"><p class="num">ROC AUC ≥ 0,80</p><p class="cap">target Tujuan 2 tercapai pada ketiga model</p></div>
+<div class="stat anim" style="--i:1"><p class="num">&lt; 0,02</p><p class="cap">selisih per kelompok vs per sel: fitur utama tidak bocor</p></div>
+<div class="stat anim" style="--i:2"><p class="num">Identik</p><p class="cap">run ulang di Colab menghasilkan semua metrik yang sama</p></div>
+</div>
+<aside>Run Colab 20261130-0059-d6d0b24, diulang 20261130-0727-05a877f. Model B kecil (100 sel, 2 percobaan): 15 dari 16 kesalahan adalah sel terpapar tanpa titik kapsid terdeteksi. Model C: kelas laten paling sulit, aktif dan ditekan hampir tidak pernah tertukar.</aside>
+</section>

@@ -1,0 +1,20 @@
+<section id="metode" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 8 · LATIH, VALIDASI, UJI</p>
+<p class="band-pg">7 / 13</p>
+<div class="head">
+<h2>Latih, Validasi, dan Uji: Validasi Bersarang</h2>
+<div class="rule"></div>
+</div>
+<div class="row">
+<div class="step anim" style="--i:0"><h3>Latih</h3><p class="body">Menentukan parameter model dari kelompok yang bukan data uji</p></div>
+<div class="step anim" style="--i:1"><h3>Validasi</h3><p class="body">Lapisan dalam, 3 lipatan di data latih: memilih hiperparameter (C, γ, kedalaman pohon)</p></div>
+<div class="step anim" style="--i:2"><h3>Uji</h3><p class="body">Lapisan luar: satu percobaan / donor / <i>plate</i> yang <b>tidak pernah dilihat</b>, bergiliran</p></div>
+</div>
+<div class="row">
+<div class="soft"><h3>Kenapa per kelompok?</h3><p class="body">Sel satu percobaan berbagi pewarnaan dan akuisisi (efek <i>batch</i>). Fitur inti Lamin B1: <b>0,73</b> per sel → <b>0,45</b> lintas percobaan.</p></div>
+<div class="soft"><h3>Bukan kebetulan</h3><p class="body">Uji permutasi label 100–200 kali: tidak satu pun menyamai hasil asli, p &lt; 0,01; CI 95% <i>bootstrap</i>.</p></div>
+</div>
+<aside>Ini jawaban “di luar kepala” untuk pertanyaan B7: latih = menentukan parameter; validasi = data lain untuk menilai dan memilih pengaturan; uji = kinerja akhir. Pembanding k-fold per sel dipakai untuk mengukur kebocoran.</aside>
+</section>

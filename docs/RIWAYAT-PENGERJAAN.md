@@ -941,3 +941,9 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   _arsip; bimbingan/_uji dihapus; 00-BOOTSTRAP diperbarui; backup git bundle 30 Nov. B8–B12: folder repo + 10 Google Docs
   (ID di DRIVE-DOCS.md). MASTER §10 dicatat.
 - 2026-11-30 (lanjutan): zip mentah CyTOF Luo `data/raw/doi_10_7272_Q6SX6BFR__v20230217.zip` (1,24 GB; DATASET-KANDIDAT no. 5, ditinggalkan) dihapus atas persetujuan mahasiswa.
+- 2026-11-30 (lanjutan): **Persiapan B8**: BAHAN.md ditulis lengkap (6 keputusan diminta di awal: kelas bertingkat vs 4 kelas B7,
+  judul "Sel T CD4", Intisari, metrik, format, administrasi; laporan WO-14–18; alasan tidak satu model 4 kelas dari results/b8;
+  ringkasan hasil final); LATIHAN.md (20 tanya-jawab: alur B7, metode latih/validasi/uji, sisi Teknik Fisika, 5 pertanyaan tajam
+  Raven); slide 13 halaman gaya UGM (`slides/project/`, PDF 394 KB `slides/Bimbingan8_Skripsi_Rahul.pdf`, dicetak Edge headless).
+  Publikasi deck ke claude.ai ditolak pemeriksa izin otomatis (artifact kosong https://claude.ai/artifact/Nz5UCgGTcVViBntedzopY9
+  terlanjur dibuat, berisi 2 aset gambar) → deck dibuat lokal. Drive B8: Bahan, Hasil, Latihan (Google Docs) + PDF slide.
