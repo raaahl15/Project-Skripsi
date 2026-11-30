@@ -832,3 +832,8 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
 - 2026-11-30 (lanjutan): Run ulang Colab `20261130-0727-05a877f` memberi metrik **identik** dengan `20261130-0059-d6d0b24`
   (A/B/C sama persis; hanya waktu berbeda) -> hasil reprodusibel. `cek_isi_bab4.md` belum terbentuk karena skrip tidak ada
   di notebook; ditambahkan ke sel 9 dan sel cepat 12 (tanpa latih ulang) di `notebooks/colab/final_ml_colab.ipynb`.
+- 2026-11-30 (lanjutan): Sel 12 Colab dijalankan -> `results/final/cek_isi_bab4.md` (commit 9e9629b). Model B: 15 dari 61 sel
+  terpapar tanpa titik kapsid (semua di S3B; 1G 0/21; Mock 39/39 nol); 16 FN semua di S3B -> 15 dari 16 kesalahan = sel tanpa
+  kapsid. Model C median I_slope aktif 58,2 / laten 14,3 / ditekan -12,3; I_fold 1,95 / 1,23 / 0,85 (arah sesuai tafsiran).
+  Tanda [ISI] 1-2 Bab IV diisi (IV.1 Model B, IV.2 tafsiran fisis). Sisa [ISI]: korelasi 4 sumur kontrol illinois-own,
+  pembanding Lu dkk. (2021), catatan draf.
