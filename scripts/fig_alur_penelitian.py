@@ -11,6 +11,9 @@ from matplotlib.patches import FancyBboxPatch
 OUT = Path(__file__).resolve().parents[1] / "thesis" / "figures" / "alur-penelitian.png"
 
 plt.rcParams["font.family"] = "Times New Roman"
+# italic foreign terms via mathtext, rendered in Times New Roman italic
+plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.rm": "Times New Roman",
+                     "mathtext.it": "Times New Roman:italic"})
 fig, ax = plt.subplots(figsize=(7.4, 10.2))
 ax.set_xlim(0, 10)
 ax.set_ylim(-0.4, 14.2)
@@ -21,7 +24,7 @@ GREY = dict(edgecolor="black", facecolor="#e8e8e8", linewidth=1.2)
 NOTE = dict(edgecolor="#555555", facecolor="white", linewidth=0.9, linestyle="--")
 
 CX, W, H = 3.3, 4.4, 0.95      # main column
-NX, NW = 8.0, 3.6              # note column
+NX, NW = 8.0, 3.9              # note column
 
 
 def box(x, y, w, h, text, style=SOLID, size=10, bold=False, round_=0.12):
@@ -42,11 +45,11 @@ def arrow(x1, y1, x2, y2, dashed=False, label=None, lx=0.0, ly=0.0, rad=0.0):
 steps = [
     ("Studi pustaka", "Penelitian terdahulu dan celah\npenelitian (Bab II.1)"),
     ("Pemilihan dataset citra publik", "heiDATA, Essig, Illinois\n(Tabel III.1)"),
-    ("Praproses dan segmentasi citra", "Proyeksi z, segmentasi inti,\ndeteksi titik kapsid, mask sel"),
-    ("Ekstraksi fitur fisis per sel", "Bentuk, intensitas, tekstur,\nsinyal virus, deret waktu GFP"),
-    ("Penetapan kelas kondisi sel", "Model A, B, C: 7 kelas\n(Tabel III.2, Gambar III.2)"),
-    ("Pelatihan dan validasi model", "Regresi logistik, RF, SVM;\nvalidasi bersarang per kelompok"),
-    ("Evaluasi dan tafsiran fisis", "Sensitivitas, spesifisitas, MCC,\nROC AUC, kepentingan fitur"),
+    ("Praproses dan segmentasi citra", "Proyeksi z, segmentasi inti, $\\it{mask}$ sel,\ndeteksi titik kapsid (skala bersama)"),
+    ("Ekstraksi fitur fisis per sel", "Bentuk, intensitas, tekstur GLCM,\ntitik kapsid, lintasan intensitas GFP"),
+    ("Penetapan kelas kondisi sel", "A: hidup, mati; B: tidak terinfeksi,\nterinfeksi; C: laten, aktif, ditekan\n(Tabel III.2, Gambar III.2)"),
+    ("Pelatihan dan validasi model", "Regresi logistik, $\\it{random\\ forest}$, SVM;\nvalidasi bersarang per kelompok\n(pembanding: $\\it{k}$-$\\it{fold}$ per sel)"),
+    ("Evaluasi dan tafsiran fisis", "$\\it{Balanced\\ accuracy}$, MCC, ROC AUC,\nuji permutasi, kepentingan fitur"),
     ("Penulisan dan kesimpulan", "Bab IV dan Bab V"),
 ]
 
@@ -59,7 +62,7 @@ box(CX, 13.6, 2.2, 0.6, "Mulai", GREY, bold=True, round_=0.3)
 arrow(CX, 13.28, CX, ys[0] + H / 2 + 0.05)
 for i, (title, note) in enumerate(steps):
     box(CX, ys[i], W, H, f"{i + 1}. {title}", size=10.5)
-    box(NX, ys[i], NW, H * 0.92, note, NOTE, size=8.8)
+    box(NX, ys[i], NW, H * 1.05, note, NOTE, size=8.6)
     ax.plot([CX + W / 2 + 0.06, NX - NW / 2 - 0.06], [ys[i], ys[i]], color="#777777", lw=0.8, ls=":")
     if i < len(steps) - 1:
         arrow(CX, ys[i] - H / 2 - 0.05, CX, ys[i + 1] + H / 2 + 0.05)
