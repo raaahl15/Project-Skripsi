@@ -27,6 +27,16 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 | B6 - 2026-11-09 | Materi WO-15 Metrik Evaluasi | 1CNf8u3hnusuBW759oRiX9j_zHeY2J4eEd3aMLbR7kFg | docs/materi/WO-15-metrik-evaluasi.md |
 | B7 - 2026-11-26 | Bahan Bimbingan 7 | 1OAsOOippS2x5aiKj4_zeoMZJGxgdoY81R76twf4HHUk | docs/bimbingan/B7_2026-11-26/BAHAN.md |
 | B7 - 2026-11-26 | Hasil Bimbingan 7 | 15kh77FgyZv0zlup89Lge6QkHnIwa_grb-JH8-QGeZ5k | docs/bimbingan/B7_2026-11-26/HASIL.md |
+| B8 - belum dijadwalkan | Bahan Bimbingan 8 | 1_Umgl7FeCNwvKP-xft1p7l27CMX3AinKFQzyl_S3Ars | docs/bimbingan/B8_belum-dijadwalkan/BAHAN.md |
+| B8 - belum dijadwalkan | Hasil Bimbingan 8 | 1Q_jX0WgNblUZYxDW6YhjV1Kf7llEjwFCTT4Qjd3c1SY | docs/bimbingan/B8_belum-dijadwalkan/HASIL.md |
+| B9 - belum dijadwalkan | Bahan Bimbingan 9 | 1o-6DtTRF1Cja-xJTgU1pDBoR99wlmy0XmKafyGz6SBY | docs/bimbingan/B9_belum-dijadwalkan/BAHAN.md |
+| B9 - belum dijadwalkan | Hasil Bimbingan 9 | 1FDcD6vAMfRHl0X_2sAIouCv3mv1tWcrqBuN7mMOvESs | docs/bimbingan/B9_belum-dijadwalkan/HASIL.md |
+| B10 - belum dijadwalkan | Bahan Bimbingan 10 | 1ycUSJRjoaCqjOQx-89rbyXNuVMlXyt59k-psOUQcIUQ | docs/bimbingan/B10_belum-dijadwalkan/BAHAN.md |
+| B10 - belum dijadwalkan | Hasil Bimbingan 10 | 1UMJBbQ3u0hGynLa3Rat5jKIflvlWjneq6hChO3sSNK0 | docs/bimbingan/B10_belum-dijadwalkan/HASIL.md |
+| B11 - belum dijadwalkan | Bahan Bimbingan 11 | 1haR_nFUCOR3wj519iRLbafesiZPjgpJvnjxGT20p1zs | docs/bimbingan/B11_belum-dijadwalkan/BAHAN.md |
+| B11 - belum dijadwalkan | Hasil Bimbingan 11 | 15CxQz0-q4VMGTRTg7ZhjAyzhT18xXt3Ej_XqamNIVYI | docs/bimbingan/B11_belum-dijadwalkan/HASIL.md |
+| B12 - belum dijadwalkan | Bahan Bimbingan 12 | 1zhM7kM1d9f0BS2Zs0Dk1U9Ir3PnCzrmkWqF26bNdYBg | docs/bimbingan/B12_belum-dijadwalkan/BAHAN.md |
+| B12 - belum dijadwalkan | Hasil Bimbingan 12 | 1se07A81FGzl1upcFRddQWfQJj-m7IO2rbNzq3l8Ey98 | docs/bimbingan/B12_belum-dijadwalkan/HASIL.md |
 | Work Order | 00 Daftar Work Order (dashboard) | 1g44jOiptFFLlyWT23MJbjdQCIzIcuGF7E2Ov2e4Ltsc | docs/WORK-ORDER.md |
 | Work Order | WO-01 Cari dataset | 1YeGpWoV-HOIl1iYomqyeJw8OC5CaeJIF7bQ55Bb4Tzo | docs/work-order/WO-01.md |
 | Work Order | WO-02 Gambaran Bab 1 | 1Yg55dX53eKpOMEJoHMR0EWc2eVZRRLTMxniYKayDaqI | docs/work-order/WO-02.md |
