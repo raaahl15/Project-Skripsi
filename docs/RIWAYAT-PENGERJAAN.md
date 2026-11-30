@@ -15,6 +15,29 @@
 
 ---
 
+## 2026-11-30 — Pratinjau PDF di Drive & audit menyeluruh proyek dan draf final LaTeX
+**Oleh:** Raven (Antigravity, laptop) bersama pengguna
+- **Dikerjakan:**
+  - Membuka `thesis/main.pdf` terbaru (95 hlm, `2.217.682 B` / 2,11 MiB, compile 30 Nov 17.02); karena melebihi batas proxy remote 2 MiB (`2.097.152 B`) saat dibuka dari iPad, salinan pratinjau diunggah ke Drive `Project-Skripsi/main-preview.pdf` (ID `1zNdsejSFvqBWbmypwru8WimoJlQMT-iZ`, di luar `naskah/`).
+  - Melakukan **audit menyeluruh (*read-only*, tanpa mengubah naskah/kode)** atas `src/final/`, `results/final/`, dan seluruh `thesis/*.tex` + `thesis/main.log`.
+- **Hasil audit:**
+  - **Kekuatan:** protokol eksperimen (`src/final/protocol.py`) bersih tanpa kebocoran data, 2 run Colab identik (`20261130-0059-d6d0b24` & `20261130-0727-05a877f`), angka Bab IV–V & Intisari cocok 100% dengan `results/final/`, ketiga model mencapai target ROC AUC ≥ 0,80 (A 0,955; B 0,838; C 0,910; semua permutasi p < 0,01), dan argumen Teknik Fisika kuat (41 fitur fisis terukur + pembuktian efek *batch* & larangan penggabungan dataset).
+  - **Temuan kritis (sebelum 9 Des):**
+    1. `thesis/refs.bib` masih kosong (0 entri); 70 sitasi masih dari `refs-kandidat.bib`, dan ada **11 komentar `% CEK (mahasiswa)`** (Bab II–IV) yang perlu diverifikasi langsung ke sumber.
+    2. Desain 3 model bertingkat, judul Opsi 3, dan Bab II–V belum dikonfirmasi pembimbing (B8 diundur); syarat ≥ 12 catatan SIMASTER dinilai pembimbing & uji kemiripan FT UGM sangat mepet (9 hari menuju 9 Des).
+  - **Temuan editorial & format naskah (`thesis/*.tex`):**
+    1. **18 path internal repositori** (`results/b6`, `results/b8`, `results/pilot-illinois/demo`, `results/final/cek_isi_bab4.md`) masih tercetak mentah di badan teks Bab III (L51, L67) dan Bab IV (L45, L105, L143, L145, L191, L212, Tabel IV.11 L257–263, L267, L273, L290).
+    2. **Inkonsistensi judul:** `data_skripsi.tex` L6 menulis `"Sel CD4"` (tanpa "T"), sedangkan judul Inggris (`data_skripsi.tex` L8) dan `prakata.tex` L3 menulis `"Sel T CD4"`.
+    3. **`abstrakeng.tex` = 215 kata** (melebihi batas 200 kata panduan; `abstrakind.tex` = 188 kata aman).
+    4. **9 placeholder `[ISI NANTI]`** di `data_skripsi.tex` (tgl ujian/kelulusan, NIP pembimbing, penguji).
+    5. **Warning layout `main.log`:** `Infinite glue shrinkage found in box being split [69]` (cek PDF hlm 69) dan `Text page 41 contains only floats` (cek hlm 41).
+    6. **Minor:** kurang tanda baca di `bab3` L20 (`348 mati) percobaan 2`); cetak miring istilah asing (`plate`, `random forest`, `brightfield`, `mask`) belum konsisten; simbol ganda `$d$` & `$C$` di `lambang.tex`; pustaka klasik > 20 tahun perlu siap dibela.
+  - **Antisipasi 5 pertanyaan tajam penguji (CPMK 3):** (1) peran ML vs aturan 1 baris `>= 1` kapsid di Model B; (2) beda bAcc permutasi `0,898` vs `0,900` di Model A (hiperparameter tetap tanpa Platt calibration) & alasan LogReg di permutasi Model C; (3) paradoks gradien RMS tinggi vs homogenitas/energi GLCM tinggi di Model A (skala > 1 px + kuantisasi *bounding box* 32 level); (4) CI bootstrap per sel sangat sempit vs variasi antar-*plate* `sd = 0,022` di Model C; (5) ekstraksi sendiri Illinois (siapkan data cadangan 4 sumur kontrol Plate 2 `results/skenario-b7/illinois-own/`).
+- **File/Drive berubah:** `docs/RIWAYAT-PENGERJAAN.md`, Drive `Project-Skripsi/main-preview.pdf` (tidak ada perubahan pada kode maupun `thesis/*.tex`).
+- **Berikutnya:** jadwalkan B8–B12 & kejar SIMASTER; verifikasi pustaka + `% CEK` lalu pindahkan ke `refs.bib`; perbaiki seluruh temuan editorial LaTeX dan cek kemiripan FT UGM sebelum 9 Des.
+
+---
+
 ## 2026-11-30 — Hasil run ML final Colab (`20261130-0059-d6d0b24`)
 **Oleh:** pengguna (run Colab) + Claude Code / Rakai (laptop, pemeriksaan)
 - **Dikerjakan:** cek kelengkapan Drive `data/raw/` (exp1–exp4 = 124,94 GB, heiDATA, Illinois lengkap); panduan token
