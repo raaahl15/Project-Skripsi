@@ -885,3 +885,7 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   ke-5 jadi ke-6; istilah "lintasan intensitas GFP"/"titik kapsid"; kata kunci Intisari & Keywords diganti versi Docs (tanpa
   "Explainable AI"). Intisari 188 kata. Abstract tetap menunggu persetujuan Intisari. **Bab I–V kini seluruhnya LaTeX**; compile
   83 hlm, 0 error, 0 rujukan kosong. Berikutnya: halaman muka (prakata, persembahan, motto, NIP, tanggal), Lampiran A, pustaka.
+- 2026-11-30 (lanjutan): **Lampiran A ke LaTeX** (`thesis/lampiran-a.tex`, ditulis ulang dengan notasi matematika LaTeX; tab Docs
+  Lampiran dibekukan): Tabel A.1 (13 fitur heiDATA), A.2 (19 fitur Essig), A.3 (9 fitur lintasan intensitas GFP) memakai xltabular
+  (lintas halaman, kepala tabel berulang); istilah "deret waktu" -> "lintasan intensitas GFP"; kemiringan merujuk eq:reporter.
+  packages.tex + longtable, xltabular. Compile 87 hlm, 0 error, 0 rujukan kosong.

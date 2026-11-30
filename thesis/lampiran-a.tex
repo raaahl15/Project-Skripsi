@@ -1,5 +1,98 @@
-% Lampiran: wajib memuat dokumen teknis pendukung yang terlalu panjang untuk bagian utama,
-% mis. listing kode program, tabel data mentah, spesifikasi perangkat.
-\chapter{[ISI NANTI: Judul Lampiran]}
+% Lampiran A: definisi, rumus, satuan, dan arti fisis seluruh fitur citra.
+% Ditulis ulang dari tab Lampiran Google Docs (draf 28 Nov 2026, dicocokkan dengan src/data/heidata_cells.py,
+% src/pilot_essig_features.py, src/pilot_illinois.py). Sejak 30 Nov 2026 revisi dilakukan di file ini.
+\chapter{DEFINISI, RUMUS, DAN ARTI FISIS FITUR CITRA}\label{lampiran-fitur}
 
-[ISI NANTI]
+Lampiran ini memuat definisi, rumus, satuan, dan arti fisis seluruh fitur yang diekstraksi dari citra, yaitu 13 fitur heiDATA (Tabel~\ref{tab:A-1}), 19 fitur Essig (Tabel~\ref{tab:A-2}), dan 9 fitur lintasan intensitas GFP data Illinois (Tabel~\ref{tab:A-3}). Notasi yang dipakai: $M$ adalah \textit{mask} biner objek, $N$ adalah jumlah piksel di dalam $M$, $\Delta$ adalah ukuran piksel, dan $I(x, y)$ adalah intensitas citra pada posisi $(x, y)$.
+
+\section{Fitur Citra heiDATA}\label{lampiran-fitur-heidata}
+
+Fitur dihitung dari proyeksi intensitas maksimum \textit{z-stack} (Persamaan~(\ref{eq:II-1})) dengan ukuran piksel $\Delta = 0{,}133$~\textmu{}m, sehingga seluruh fitur merupakan fitur dua dimensi dari proyeksi. \textit{Mask} inti diperoleh dari segmentasi kanal Lamin B1 (III.2.2), sedangkan titik kapsid dideteksi pada kanal CA dengan operator \textit{Laplacian of Gaussian}.
+
+{\footnotesize\setstretch{1.0}
+\begin{xltabular}{\textwidth}{|c|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}X|c|>{\raggedright\arraybackslash}X|}
+\caption{Fitur citra heiDATA}\label{tab:A-1}\\
+\hline
+\textbf{No} & \textbf{Fitur} & \textbf{Rumus} & \textbf{Satuan} & \textbf{Arti fisis} \\ \hline
+\endfirsthead
+\hline
+\textbf{No} & \textbf{Fitur} & \textbf{Rumus} & \textbf{Satuan} & \textbf{Arti fisis} \\ \hline
+\endhead
+1 & Luas & $A = N\,\Delta^2$ & \textmu{}m$^2$ & Ukuran penampang inti pada bidang proyeksi \\ \hline
+2 & Keliling & $P$ = panjang batas $M \cdot \Delta$ & \textmu{}m & Panjang kontur inti; naik bila tepi berlekuk \\ \hline
+3 & Diameter setara & $d = \sqrt{4A/\pi}$ & \textmu{}m & Diameter lingkaran yang luasnya sama dengan inti \\ \hline
+4 & Sumbu mayor & $a = 4\sqrt{\lambda_1}\,\Delta$ & \textmu{}m & Panjang elips yang momen inersia keduanya sama dengan inti \\ \hline
+5 & Sumbu minor & $b = 4\sqrt{\lambda_2}\,\Delta$ & \textmu{}m & Lebar elips tersebut \\ \hline
+6 & Eksentrisitas & $e = \sqrt{1 - \lambda_2/\lambda_1}$ & -- & 0 untuk lingkaran, mendekati 1 untuk objek memanjang \\ \hline
+7 & Soliditas & $S = A / A_{\mathrm{hull}}$ & -- & 1 untuk objek cembung penuh; turun bila inti berlekuk \\ \hline
+8 & Sirkularitas & $C = 4\pi A / P^2$ & -- & 1 untuk lingkaran; turun bila memanjang atau tepinya kasar \\ \hline
+9 & Rerata intensitas Lamin B1 & $\bar{I} = \frac{1}{N}\sum_{M} I(x, y)$ & a.u. & Rata-rata sinyal fluoresensi lamina inti \\ \hline
+10 & Simpangan baku intensitas Lamin B1 & $\sigma = \sqrt{\frac{1}{N}\sum_{M} (I - \bar{I})^2}$ & a.u. & Ketidakseragaman sinyal lamina (lipatan, pengumpulan lokal) \\ \hline
+11 & Rasio tepi terhadap tengah & $R = \bar{I}_{\mathrm{tepi}} / \bar{I}_{\mathrm{tengah}}$ & -- & Sebaran Lamin B1 di tepi dibandingkan bagian tengah proyeksi inti \\ \hline
+12 & Titik kapsid di dalam inti & $n_{\mathrm{in}}$ = jumlah titik CA yang koordinatnya berada di dalam $M$ & buah & Kapsid HIV-1 yang terproyeksi di area inti (batas bawah jumlah kapsid) \\ \hline
+13 & Titik kapsid di sekitar inti & $n_{\mathrm{peri}}$ = jumlah titik CA di cincin selebar 1,5~\textmu{}m di luar $M$ & buah & Kapsid di dekat selubung inti \\ \hline
+\end{xltabular}}
+
+\noindent Keterangan Tabel~\ref{tab:A-1}: $\lambda_1 \geq \lambda_2$ adalah nilai eigen matriks kovarians posisi piksel di dalam $M$. $A_{\mathrm{hull}}$ adalah luas \textit{convex hull}, yaitu poligon cembung terkecil yang memuat $M$. Daerah tepi adalah $M$ dikurangi hasil erosinya dengan cakram berjari-jari 4 piksel (lapisan $\pm 0{,}53$~\textmu{}m), sedangkan daerah tengah adalah $M$ yang dierosi dengan cakram berjari-jari 8 piksel. Cincin di sekitar inti dibentuk dengan dilatasi $M$ selebar 1,5~\textmu{}m dan tidak mencakup piksel inti sel lain. Karena keliling dihitung dari batas piksel, sirkularitas objek kecil dapat sedikit melebihi 1.
+
+\section{Fitur Citra Essig}\label{lampiran-fitur-essig}
+
+Fitur dihitung dari kanal \textit{brightfield} citra \textit{imaging flow cytometry} memakai \textit{mask} sel bawaan dataset. Intensitas latar $b$ ditaksir sebagai median intensitas di luar seluruh \textit{mask}, dan nilai setiap piksel sel dinyatakan relatif terhadap latar sebagai $v = I - b$. Karena ukuran piksel alat tidak dicatat dalam dataset, fitur bentuk dinyatakan dalam satuan piksel.
+
+{\footnotesize\setstretch{1.0}
+\begin{xltabular}{\textwidth}{|c|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}X|c|>{\raggedright\arraybackslash}X|}
+\caption{Fitur citra Essig (kanal \textit{brightfield})}\label{tab:A-2}\\
+\hline
+\textbf{No} & \textbf{Fitur} & \textbf{Rumus} & \textbf{Satuan} & \textbf{Arti fisis} \\ \hline
+\endfirsthead
+\hline
+\textbf{No} & \textbf{Fitur} & \textbf{Rumus} & \textbf{Satuan} & \textbf{Arti fisis} \\ \hline
+\endhead
+1 & Jumlah objek & jumlah komponen terhubung di dalam $M$ & buah & 1 = sel utuh; lebih dari 1 = \textit{mask} terpecah (sel terfragmentasi) \\ \hline
+2 & Luas & $A = N$ & px$^2$ & Ukuran penampang sel \\ \hline
+3 & Keliling & $P$ = panjang batas objek terbesar & px & Panjang kontur sel \\ \hline
+4 & Sumbu mayor & $a = 4\sqrt{\lambda_1}$ & px & Panjang elips padanan sel \\ \hline
+5 & Sumbu minor & $b = 4\sqrt{\lambda_2}$ & px & Lebar elips padanan sel \\ \hline
+6 & Eksentrisitas & $e = \sqrt{1 - \lambda_2/\lambda_1}$ & -- & Kebulatan sel; sel hidup dalam suspensi cenderung bulat \\ \hline
+7 & Soliditas & $S = A / A_{\mathrm{hull}}$ & -- & Kecembungan sel \\ \hline
+8 & Sirkularitas & $C = 4\pi A / P^2$ & -- & Kemiripan bentuk sel dengan lingkaran \\ \hline
+9 & Rerata intensitas & $\bar{v} = \frac{1}{N}\sum_{M} v$ & a.u. & Kecerahan rata-rata sel relatif terhadap latar \\ \hline
+10 & Simpangan baku intensitas & $\sigma_v = \sqrt{\frac{1}{N}\sum_{M} (v - \bar{v})^2}$ & a.u. & Ketidakseragaman kecerahan di dalam sel (granula, struktur internal) \\ \hline
+11 & Intensitas maksimum & $\max_{M} v$ & a.u. & Titik paling terang di dalam sel \\ \hline
+12 & Jumlah intensitas & $\sum_{M} v$ & a.u.$\cdot$px$^2$ & Gabungan ukuran dan kecerahan sel terhadap latar \\ \hline
+13 & Persentil ke-90 intensitas & $P_{90}(v)$ & a.u. & Seperti intensitas maksimum tetapi tahan terhadap satu piksel ekstrem \\ \hline
+14 & Rasio tepi terhadap bagian dalam & $(\bar{I}_{\mathrm{tepi}} - b) / \lvert \bar{I}_{\mathrm{dalam}} - b \rvert$ & -- & Kontras tepi sel terhadap bagian dalam (halo membran) \\ \hline
+15 & Kontras GLCM & $\sum_{i,j} P(i, j)\,(i - j)^2$ & -- & Besar beda tingkat keabuan antarpiksel bertetangga; tekstur kasar memberi nilai tinggi \\ \hline
+16 & Homogenitas GLCM & $\sum_{i,j} \frac{P(i, j)}{1 + (i - j)^2}$ & -- & Kemiripan piksel bertetangga; tekstur halus memberi nilai tinggi \\ \hline
+17 & Energi GLCM & $\sqrt{\sum_{i,j} P(i, j)^2}$ & -- & Keteraturan pola tingkat keabuan \\ \hline
+18 & Korelasi GLCM & $\sum_{i,j} \frac{(i - \mu_i)(j - \mu_j)\,P(i, j)}{\sigma_i \sigma_j}$ & -- & Ketergantungan linear antarpiksel bertetangga \\ \hline
+19 & Gradien RMS & $G = \sqrt{\frac{1}{N}\sum_{M}\left[\left(\frac{\partial I}{\partial x}\right)^2 + \left(\frac{\partial I}{\partial y}\right)^2\right]}$ & a.u./px & Ketajaman tepi dan banyaknya perubahan kecerahan di dalam sel \\ \hline
+\end{xltabular}}
+
+\noindent Keterangan Tabel~\ref{tab:A-2}: fitur 3 sampai 8 dihitung pada objek terbesar di dalam $M$, sedangkan luas memakai seluruh piksel $M$. Daerah dalam adalah $M$ yang dierosi dua kali, dan daerah tepi adalah $M$ dikurangi daerah dalam (lapisan $\pm 2$ piksel). GLCM dihitung pada kotak pembatas sel yang dikuantisasi menjadi 32 tingkat keabuan di antara persentil 1 dan 99, dengan jarak 1 piksel pada arah 0\textdegree{}, 45\textdegree{}, 90\textdegree{}, dan 135\textdegree{}, simetris dan ternormalisasi, lalu dirata-ratakan antararah; $\mu$ dan $\sigma$ adalah rerata dan simpangan baku marginal $P$. Turunan pada gradien RMS dihitung dengan beda pusat.
+
+\section{Fitur Lintasan Intensitas GFP Illinois}\label{lampiran-fitur-illinois}
+
+Fitur dihitung dari lintasan intensitas GFP setiap sel, $I_k = I(t_k)$, sebanyak $T = 72$ bingkai (jam ke-1 sampai ke-19) dengan selang 15 menit, sehingga $t_k = 0{,}25\,k$ jam.
+
+{\footnotesize\setstretch{1.0}
+\begin{xltabular}{\textwidth}{|c|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}X|c|>{\raggedright\arraybackslash}X|}
+\caption{Fitur lintasan intensitas GFP data Illinois}\label{tab:A-3}\\
+\hline
+\textbf{No} & \textbf{Fitur} & \textbf{Rumus} & \textbf{Satuan} & \textbf{Arti fisis} \\ \hline
+\endfirsthead
+\hline
+\textbf{No} & \textbf{Fitur} & \textbf{Rumus} & \textbf{Satuan} & \textbf{Arti fisis} \\ \hline
+\endhead
+1 & Rerata intensitas & $\bar{I} = \frac{1}{T}\sum_{k} I_k$ & a.u. & Tingkat ekspresi GFP rata-rata selama pengamatan \\ \hline
+2 & Simpangan baku intensitas & $\sigma_I = \sqrt{\frac{1}{T}\sum_{k} (I_k - \bar{I})^2}$ & a.u. & Besar perubahan intensitas total (tren dan fluktuasi) \\ \hline
+3 & Koefisien variasi & $\mathrm{CV} = \sigma_I / \bar{I}$ & -- & Variabilitas relatif, tidak bergantung pada skala kecerahan \\ \hline
+4 & Kemiringan & $\beta_1$ dari regresi $I_k \approx \beta_0 + \beta_1 t_k$ & a.u./jam & Laju bersih perubahan GFP, yaitu produksi dikurangi degradasi dan pengenceran (Persamaan~(\ref{eq:reporter})) \\ \hline
+5 & Intensitas awal & rerata 4 bingkai pertama & a.u. & Tingkat ekspresi pada awal pengamatan \\ \hline
+6 & Intensitas akhir & rerata 4 bingkai terakhir & a.u. & Tingkat ekspresi pada akhir pengamatan \\ \hline
+7 & Rasio akhir terhadap awal & $I_{\mathrm{akhir}} / I_{\mathrm{awal}}$ & -- & Lebih dari 1 berarti naik (aktivasi), kurang dari 1 berarti turun (penekanan) \\ \hline
+8 & Simpangan baku residu & $\sigma_r$ dengan $r_k = I_k - (\beta_0 + \beta_1 t_k)$ & a.u. & Fluktuasi di sekitar tren (derau ekspresi dan derau pengukuran) \\ \hline
+9 & Autokorelasi residu jeda 1 & $\rho_1 = \frac{\sum_{k} (r_k - \bar{r})(r_{k+1} - \bar{r}')}{(T - 1)\,\sigma_r\,\sigma_{r'}}$ & -- & Lamanya fluktuasi bertahan; derau pengukuran acak memberi $\rho_1 \approx 0$ \\ \hline
+\end{xltabular}}
+
+\noindent Keterangan Tabel~\ref{tab:A-3}: $\bar{r}$ dan $\sigma_r$ dihitung pada $r_1$ sampai $r_{T-1}$, sedangkan $\bar{r}'$ dan $\sigma_{r'}$ pada $r_2$ sampai $r_T$. Fitur dari lintasan \textit{noise} bawaan penulis dataset tidak dipakai karena membawa rata-rata sumur ke setiap sel (III.2.3).
