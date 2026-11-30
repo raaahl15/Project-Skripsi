@@ -15,6 +15,30 @@
 
 ---
 
+## 2026-11-30 — Hasil run ML final Colab (`20261130-0059-d6d0b24`)
+**Oleh:** pengguna (run Colab) + Claude Code / Rakai (laptop, pemeriksaan)
+- **Dikerjakan:** cek kelengkapan Drive `data/raw/` (exp1–exp4 = 124,94 GB, heiDATA, Illinois lengkap); panduan token
+  `GITHUB_TOKEN_RW`; pengguna menjalankan notebook; `git pull` hasil `results/final/` (34 berkas) dan memeriksanya.
+- **Hasil (skema per kelompok, model terbaik):** A hidup/mati (Essig 4 percobaan, 2.173 sel berlabel ahli) SVM bAcc 0,900,
+  MCC 0,808, AUC 0,955; B terinfeksi (heiDATA 100 sel, 2 lipatan) RF bAcc 0,869, AUC 0,838, spesifisitas 1,000;
+  C laten/aktif/ditekan (Illinois 32.253 sel, 7 plate) RF bAcc 0,776, AUC 0,910. Semua AUC ≥ 0,80; uji permutasi p minimum.
+  Fitur lamina B gagal lintas percobaan (bAcc 0,35–0,45 vs 0,73 *k-fold*) → bukti efek *batch*.
+- **File/Drive berubah:** `results/final/` (dari Colab), `docs/RIWAYAT-PENGERJAAN.md`, `docs/STATUS.md`.
+- **Berikutnya:** isi Bab IV, V.1, Intisari alinea 3 + Abstract; bahan B8 (30 Nov).
+
+---
+
+## 2026-11-29 — Verifikasi `exp3.zip` & pemindahan `exp4.zip` ke Google Drive
+**Oleh:** Raven (Antigravity, laptop) bersama pengguna
+- **Dikerjakan:**
+  - Memverifikasi integritas `D:\rahul\exp3.zip` (`40.989.887.567 B`, 38,17 GiB) terhadap salinan di Drive `Project-Skripsi/data/raw/exp3.zip` → MD5 identik (`e31791c46a60427f66c7c9fa77978f0c`), lalu menghapus salinan lokal `D:\rahul\exp3.zip`.
+  - Mengunggah `D:\rahul\exp4.zip` (`42.719.517.780 B`, 39,79 GiB) ke Drive `Project-Skripsi/data/raw/exp4.zip` via `rclone` (chunk 64M, ±63 menit), memverifikasi ukuran & MD5 identik (`67176b1eee8d470f9eb7c387cf097cb5`), lalu menghapus salinan lokal `D:\rahul\exp4.zip`.
+  - Seluruh 4 percobaan Essig (`exp1.zip`–`exp4.zip`) kini tersimpan lengkap di Google Drive `Project-Skripsi/data/raw/`, dan ruang kosong lokal `D:` kembali lega (±90 GB).
+- **File/Drive berubah:** `docs/RIWAYAT-PENGERJAAN.md`, Drive `Project-Skripsi/data/raw/exp4.zip` (baru), lokal `D:\rahul\exp3.zip` & `D:\rahul\exp4.zip` (dihapus).
+- **Berikutnya:** ekstraksi fitur `exp3` & `exp4` (bisa langsung dari Drive via Colab Pro atau lokal); lanjut draf Bab II–IV & persiapan B8.
+
+---
+
 ## 2026-11-28 — Pustaka scikit-learn, kerangka Bab V, Intisari/Abstract
 **Oleh:** Claude Code / Rakai (laptop) bersama pengguna
 - `pedregosa2011sklearn` ditambahkan ke `thesis/refs-kandidat.bib` + baris di `DAFTAR-REFERENSI.md` (JMLR 12(85):2825–2830, 2011,
@@ -148,7 +172,9 @@
   - Memperbarui `docs/literatur/DAFTAR-REFERENSI.md`: menambahkan `kemenkes2025hiv` (rilis Kemenkes 20 Jun 2025), menandai **`[Bab I]`** pada tabel kelompok, dan menambahkan tabel **Ceklis Cepat Referensi Bab I (25 sitasi)** di bagian atas agar mudah dicek di iPad.
   - Mengunduh 6 PDF *open access* Bab I ke `docs/literatur/pdf/` (melengkapi `ananth2024spatial.pdf` → total **7 PDF**: `ananth2024spatial`, `doitsh2014pyroptosis`, `cummins2010apoptosis`, `caicedo2017profiling`, `blasi2016labelfree`, `shetab2023scifai`, `shao2024hivtarget`).
   - Mengunggah ke-7 PDF ke Drive `Project-Skripsi/papers/pdf-bab1/`, memperbarui salinan `refs-kandidat.bib` di Drive `papers/`, dan menyinkronkan Google Doc `Daftar Referensi Kandidat` (ID tetap `1fP4CMgxb40UrSHBbz04Xx9fM9cqt634F7mGsW4HhWgk`) via `scripts/sync_gdocs.py`.
-- **File/Drive berubah:** `docs/literatur/DAFTAR-REFERENSI.md`, `docs/RIWAYAT-PENGERJAAN.md`, `docs/literatur/pdf/*.pdf` (tidak di-*commit*), Drive `Project-Skripsi/papers/` (`Daftar Referensi Kandidat`, `refs-kandidat.bib`, `pdf-bab1/`).
+  - Cek Dryad API untuk `exp3.zip` (38,17 GiB) & `exp4.zip` (39,79 GiB): endpoint `/download` mengembalikan HTTP 401 (butuh login browser/kredensial).
+  - Memindahkan `data/raw/dryad-essig-2022/exp2.zip` (`21.652.375.381 B`, MD5 `b61c081f1c4cfbbd5af1afdbbccce3a7`) ke Drive `Project-Skripsi/data/raw/exp2.zip` via `rclone`; ukuran & MD5 terverifikasi identik, lalu salinan lokal dihapus untuk melegakan `D:` (+20,17 GB).
+- **File/Drive berubah:** `docs/literatur/DAFTAR-REFERENSI.md`, `docs/RIWAYAT-PENGERJAAN.md`, `docs/literatur/pdf/*.pdf` (tidak di-*commit*), Drive `Project-Skripsi/papers/` (`Daftar Referensi Kandidat`, `refs-kandidat.bib`, `pdf-bab1/`), Drive `Project-Skripsi/data/raw/exp2.zip`, lokal `data/raw/dryad-essig-2022/exp2.zip` (dihapus).
 - **Berikutnya:** mahasiswa memeriksa Bab I dan membaca/memverifikasi 25 referensi Bab I di iPad → pindahkan entri yang sudah dibaca dari `refs-kandidat.bib` ke `refs.bib`; perbarui `docs/STATUS.md` dan *commit* perubahan lokal; lanjut draf Bab II–IV dan persiapan B8.
 
 ---
