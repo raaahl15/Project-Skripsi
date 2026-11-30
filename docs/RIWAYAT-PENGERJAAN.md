@@ -845,3 +845,6 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   **Koreksi tafsiran Model A:** ukuran efek results/b6 menunjukkan energi & homogenitas GLCM sel mati LEBIH TINGGI (d 0,9–1,4) dan
   kontras lebih rendah, sehingga kalimat "pola lebih kasar" diganti; tafsiran baru ditandai [ISI] untuk dicek. Sisa [ISI]: catatan
   draf, sumur kontrol illinois-own, tafsiran tekstur GLCM, pustaka ekspresi stokastik HIV, pembanding Lu dkk. (2021).
+- 2026-11-30 (lanjutan): **Gambar III.1** (alur penelitian) ternyata sudah ada sejak 28 Nov; isinya diselaraskan dengan hasil final
+  (`scripts/fig_alur_penelitian.py`): kelas per model menggantikan "7 kelas", metrik utama balanced accuracy + uji permutasi,
+  k-fold per sel sebagai pembanding, istilah skala bersama/GLCM/lintasan GFP. Gambar di tab Bab III diganti (commit 1ff56f4).
