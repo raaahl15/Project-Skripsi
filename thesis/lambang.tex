@@ -1,6 +1,67 @@
-% Daftar Lambang dan Singkatan (nomencl). Prefix code controls ordering:
-% a* = Roman symbols, b* = Greek symbols, c* = subscripts, d* = superscripts, e* = abbreviations.
-% Add an entry only for symbols/abbreviations that are actually used in the text.
-% Example format:
-% \nomenclature[eaa]{ABC}{Kepanjangan singkatan}
-% \nomenclature[aab]{$x$}{nama besaran \nomunit{satuan}}
+% Daftar Lambang dan Singkatan (nomencl). Kode awalan menentukan kelompok dan urutan:
+% a* = lambang Romawi, b* = lambang Yunani, c* = subskrip, d* = superskrip, e* = singkatan.
+% Hanya lambang dan singkatan yang benar-benar dipakai di naskah (Bab II–IV dan Lampiran A).
+
+% LAMBANG ROMAWI
+\nomenclature[aaa]{$A$}{luas objek \nomunit{\textmu{}m$^2$ atau px$^2$}}
+\nomenclature[aab]{$a$, $b$}{panjang sumbu mayor dan minor \nomunit{\textmu{}m atau px}}
+\nomenclature[aac]{$C$}{sirkularitas; parameter penalti SVM \nomunit{--}}
+\nomenclature[aad]{$d$}{jarak pisah minimum (batas Rayleigh) \nomunit{m}}
+\nomenclature[aae]{$d$}{ukuran efek Cohen \nomunit{--}}
+\nomenclature[aaf]{$e$}{eksentrisitas \nomunit{--}}
+\nomenclature[aag]{$G_{\mathrm{RMS}}$}{gradien \textit{root mean square} intensitas \nomunit{a.u./px}}
+\nomenclature[aai]{$I$}{intensitas citra atau intensitas reporter \nomunit{a.u.}}
+\nomenclature[aak]{$K$}{jumlah kelas \nomunit{--}}
+\nomenclature[aal]{$k_{\mathrm{p}}$}{laju produksi reporter \nomunit{a.u./jam}}
+\nomenclature[aam]{$M$}{\textit{mask} biner objek \nomunit{--}}
+\nomenclature[aan]{$N$}{jumlah piksel di dalam \textit{mask} \nomunit{--}}
+\nomenclature[aao]{NA}{\textit{numerical aperture} objektif \nomunit{--}}
+\nomenclature[aap]{$P$}{keliling objek \nomunit{\textmu{}m atau px}}
+\nomenclature[aaq]{$P(i, j)$}{peluang pasangan tingkat keabuan pada GLCM \nomunit{--}}
+\nomenclature[aar]{$p_c$}{proporsi sampel kelas $c$ pada simpul pohon \nomunit{--}}
+\nomenclature[aas]{$r$}{koefisien korelasi Pearson \nomunit{--}}
+\nomenclature[aat]{$r_k$}{residu intensitas terhadap tren linear \nomunit{a.u.}}
+\nomenclature[aau]{$S$}{soliditas \nomunit{--}}
+\nomenclature[aav]{$T$}{jumlah bingkai lintasan \nomunit{--}}
+\nomenclature[aaw]{$t$}{waktu \nomunit{jam}}
+
+% LAMBANG YUNANI
+\nomenclature[bab]{$\beta_0$, $\beta_1$}{koefisien regresi (kemiringan $\beta_1$ dalam a.u./jam) \nomunit{--}}
+\nomenclature[bag]{$\gamma$}{konstanta laju degradasi dan pengenceran reporter \nomunit{1/jam}}
+\nomenclature[bah]{$\Delta$}{ukuran piksel pada sampel \nomunit{\textmu{}m}}
+\nomenclature[bak]{$\kappa$}{kappa Cohen \nomunit{--}}
+\nomenclature[bal]{$\lambda$}{panjang gelombang cahaya emisi \nomunit{m}}
+\nomenclature[bam]{$\lambda_1$, $\lambda_2$}{nilai eigen matriks kovarians posisi piksel \nomunit{px$^2$}}
+\nomenclature[ban]{$\mu$}{rerata \nomunit{sesuai besaran}}
+\nomenclature[bar]{$\rho_1$}{autokorelasi residu pada jeda satu bingkai \nomunit{--}}
+\nomenclature[bas]{$\sigma$}{simpangan baku; skala fungsi Gauss \nomunit{sesuai besaran}}
+\nomenclature[bat]{$\omega_0$, $\omega_1$}{proporsi piksel di bawah dan di atas ambang Otsu \nomunit{--}}
+
+% SUBSKRIP
+\nomenclature[caa]{akhir, awal}{rerata empat bingkai terakhir dan pertama lintasan}
+\nomenclature[cab]{hull}{\textit{convex hull}}
+\nomenclature[cac]{MIP}{proyeksi intensitas maksimum}
+\nomenclature[cad]{p}{produksi}
+
+% SINGKATAN
+\nomenclature[eaa]{AIDS}{\textit{acquired immunodeficiency syndrome}}
+\nomenclature[eab]{Alp}{alsterpaullone}
+\nomenclature[eac]{AUC}{\textit{area under the curve}}
+\nomenclature[ead]{CA}{protein kapsid HIV-1}
+\nomenclature[eae]{CD4}{\textit{cluster of differentiation 4}}
+\nomenclature[eaf]{CI}{\textit{confidence interval} (selang kepercayaan)}
+\nomenclature[eag]{CV}{koefisien variasi}
+\nomenclature[eah]{FN, FP}{negatif palsu, positif palsu}
+\nomenclature[eai]{GFP}{\textit{green fluorescent protein}}
+\nomenclature[eaj]{GLCM}{\textit{gray-level co-occurrence matrix}}
+\nomenclature[eak]{HIV}{\textit{human immunodeficiency virus}}
+\nomenclature[eal]{IFC}{\textit{imaging flow cytometry}}
+\nomenclature[eam]{LoG}{\textit{Laplacian of Gaussian}}
+\nomenclature[ean]{LTR}{\textit{long terminal repeat}}
+\nomenclature[eao]{MCC}{\textit{Matthews correlation coefficient}}
+\nomenclature[eap]{PSF}{\textit{point spread function}}
+\nomenclature[eaq]{RMS}{\textit{root mean square}}
+\nomenclature[ear]{ROC}{\textit{receiver operating characteristic}}
+\nomenclature[eas]{SVM}{\textit{support vector machine}}
+\nomenclature[eat]{TN, TP}{negatif benar, positif benar}
+\nomenclature[eau]{TNF}{\textit{tumor necrosis factor}}

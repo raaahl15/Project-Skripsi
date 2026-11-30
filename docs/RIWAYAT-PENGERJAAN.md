@@ -889,3 +889,11 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   Lampiran dibekukan): Tabel A.1 (13 fitur heiDATA), A.2 (19 fitur Essig), A.3 (9 fitur lintasan intensitas GFP) memakai xltabular
   (lintas halaman, kepala tabel berulang); istilah "deret waktu" -> "lintasan intensitas GFP"; kemiringan merujuk eq:reporter.
   packages.tex + longtable, xltabular. Compile 87 hlm, 0 error, 0 rujukan kosong.
+- 2026-11-30 (lanjutan): **Draf skripsi LaTeX dilengkapi** (permintaan mahasiswa): 5 [ISI: pustaka] Bab II diisi sitasi yang
+  metadatanya diverifikasi di Crossref dan ditambahkan ke refs-kandidat.bib (murphy2012microscopy, alon2019systems,
+  gorodkin2004mcc, cohen1960kappa, cohen2013power; isi tetap wajib dibaca); 2 [ISI] Bab IV diselesaikan (tafsiran GLCM ditulis
+  sebagai dugaan berdasar jarak GLCM 1 piksel; pembanding Lu dkk. diganti kalimat faktual) + % CEK; Daftar Lambang dan Singkatan
+  (lambang.tex) dari simbol yang dipakai; draf Kata Pengantar, Persembahan, Motto (wajib disesuaikan mahasiswa); \permasalahan dan
+  \tglpenulisan (Desember 2026); Abstract (terjemahan Intisari); Lampiran B baru (repositori, struktur kode, run ID, versi pustaka,
+  langkah reproduksi, DOI dataset). Compile 95 hlm, 0 error. Sisa [ISI NANTI] hanya data yang belum diketahui: NIP pembimbing,
+  tanggal ujian/kelulusan, penguji (data_skripsi.tex).

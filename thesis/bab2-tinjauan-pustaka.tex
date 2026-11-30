@@ -96,7 +96,7 @@ d = \frac{0{,}61\,\lambda}{\mathrm{NA}}
 
 Dalam rezim linear, yaitu tanpa saturasi detektor dan tanpa pemudaran (\textit{photobleaching}) yang berat, intensitas fluoresensi sebanding dengan jumlah fluorofor, intensitas eksitasi, dan efisiensi deteksi. Pengukuran intensitas dipengaruhi oleh latar, derau, penyinaran yang tidak merata, saturasi, dan pemudaran. Oleh karena itu, intensitas hanya dapat dibandingkan secara kuantitatif bila kondisi akuisisi sama \cite{waters2009accuracy}. Konsekuensinya bagi skripsi ini, fitur intensitas lebih rentan terhadap perbedaan antarpercobaan dibandingkan fitur bentuk.
 
-Pada citra \textit{brightfield}, sel disinari cahaya transmisi tanpa pewarna. Sel yang tidak diwarnai hampir transparan, sehingga serapan cahayanya kecil. Kontras terutama berasal dari perbedaan indeks bias antara bagian sel dan medium di sekitarnya, yang menggeser fase cahaya dan tampak sebagai perbedaan intensitas akibat pembiasan dan sedikit pergeseran fokus. Struktur internal sel yang berubah, misalnya ketika sel mati, mengubah pola kontras ini \textbf{[ISI: pustaka kontras \textit{brightfield}, misalnya Murphy dan Davidson, \textit{Fundamentals of Light Microscopy and Electronic Imaging} (2012); verifikasi]}.
+Pada citra \textit{brightfield}, sel disinari cahaya transmisi tanpa pewarna. Sel yang tidak diwarnai hampir transparan, sehingga serapan cahayanya kecil. Kontras terutama berasal dari perbedaan indeks bias antara bagian sel dan medium di sekitarnya, yang menggeser fase cahaya dan tampak sebagai perbedaan intensitas akibat pembiasan dan sedikit pergeseran fokus. Struktur internal sel yang berubah, misalnya ketika sel mati, mengubah pola kontras ini \cite{murphy2012microscopy}.% CEK (mahasiswa): baca bab brightfield/kontras di Murphy & Davidson (2012).
 
 \textit{Imaging flow cytometry} menggabungkan laju pengukuran \textit{flow cytometry} dengan pencitraan. Sel dialirkan satu per satu melewati objektif, dan untuk setiap sel direkam beberapa kanal sekaligus, yaitu \textit{brightfield}, \textit{darkfield} (hamburan samping), dan beberapa kanal fluoresensi \cite{basiji2007ifc,barteneva2012ifc}. \textit{Flow cytometry} konvensional hanya menghasilkan nilai intensitas per sel tanpa citra, sedangkan mikroskopi biasa menghasilkan citra dengan laju yang jauh lebih rendah. IFC menghasilkan citra untuk ribuan sel sehingga cocok dianalisis dengan metode otomatis \cite{doan2018ifc}. Pada mikroskopi fluoresensi \textit{time-lapse}, sel yang sama dicitrakan berulang kali sehingga perubahan intensitas reporter, misalnya GFP yang diekspresikan dari promotor HIV, dapat diikuti terhadap waktu \cite{lu2021latency}.
 
@@ -163,7 +163,8 @@ Fitur titik kapsid dihitung dari kanal fluoresensi yang menandai protein kapsid 
 
 \noindent dengan $\sigma _{I}$ dan $\bar{I}$ adalah simpangan baku dan rerata intensitas, $r_{k}$ adalah sisa terhadap garis tren, dan $T$ adalah jumlah bingkai. Koefisien variasi mengukur besar fluktuasi relatif, sedangkan autokorelasi $\rho _{1}$ mengukur seberapa lama fluktuasi bertahan. Kedua besaran ini berkaitan dengan fluktuasi stokastik ekspresi gen HIV yang dijelaskan pada II.2.1 \cite{weinberger2005stochastic}.
 
-Kemiringan dan rasio intensitas akhir terhadap awal dapat ditafsirkan dengan model sederhana dinamika reporter. Bila reporter diproduksi dengan laju $k_{\mathrm{p}}$ dan terdegradasi atau terencerkan oleh pembelahan sel dengan konstanta laju $\gamma$, perubahan intensitasnya terhadap waktu memenuhi \textbf{[ISI: pustaka model produksi--degradasi, misalnya Alon, \textit{An Introduction to Systems Biology}; verifikasi]}
+Kemiringan dan rasio intensitas akhir terhadap awal dapat ditafsirkan dengan model sederhana dinamika reporter. Bila reporter diproduksi dengan laju $k_{\mathrm{p}}$ dan terdegradasi atau terencerkan oleh pembelahan sel dengan konstanta laju $\gamma$, perubahan intensitasnya terhadap waktu memenuhi \cite{alon2019systems}% CEK (mahasiswa): bab produksi-degradasi/autoregulasi di Alon (2019).
+
 \begin{equation}\label{eq:reporter}
 \frac{dI}{dt} = k_{\mathrm{p}} - \gamma I
 \end{equation}
@@ -232,17 +233,17 @@ Akurasi, yaitu proporsi seluruh prediksi yang benar, dapat menyesatkan bila juml
 \mathrm{MCC} = \frac{TP\cdot TN - FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}
 \end{equation}
 
-\noindent Chicco dan Jurman menunjukkan bahwa MCC lebih informatif daripada skor F1 dan akurasi, karena F1 tidak memperhitungkan TN. Untuk klasifikasi lebih dari dua kelas, MCC dihitung dengan bentuk umumnya yang memakai seluruh matriks konfusi $K \times K$ dan tetap bernilai 0 untuk tebakan acak \textbf{[ISI: pustaka MCC multikelas, misalnya Gorodkin (2004); verifikasi]}.
+\noindent Chicco dan Jurman menunjukkan bahwa MCC lebih informatif daripada skor F1 dan akurasi, karena F1 tidak memperhitungkan TN. Untuk klasifikasi lebih dari dua kelas, MCC dihitung dengan bentuk umumnya yang memakai seluruh matriks konfusi $K \times K$ dan tetap bernilai 0 untuk tebakan acak \cite{gorodkin2004mcc}.
 
 Metrik di atas dihitung pada satu ambang keputusan. Kurva \textit{receiver operating characteristic} (ROC) menggambarkan pasangan laju positif benar dan laju positif palsu untuk semua ambang, dan luas di bawah kurvanya (AUC) sama dengan peluang sebuah sel positif yang dipilih acak diberi skor lebih tinggi daripada sel negatif yang dipilih acak \cite{fawcett2006roc}. Nilai AUC 0,5 berarti setara tebakan acak. Pada klasifikasi multikelas, AUC dihitung untuk setiap kelas terhadap gabungan kelas lainnya (\textit{one-vs-rest}), lalu dirata-ratakan tanpa pembobotan sehingga diperoleh AUC makro \cite{fawcett2006roc}. Pada data dengan kelas positif yang jarang, kurva \textit{precision-recall} lebih informatif, tetapi garis dasarnya sama dengan proporsi kelas positif sehingga nilainya tidak dapat dibandingkan langsung antardataset dengan proporsi kelas yang berbeda \cite{saito2015prc}.
 
-Kesesuaian dua pelabelan pada sel yang sama, misalnya label pewarna dan label ahli, diukur dengan kappa Cohen, yang mengoreksi kesesuaian yang terjadi karena kebetulan \textbf{[ISI: pustaka kappa, misalnya Cohen (1960); verifikasi]}:
+Kesesuaian dua pelabelan pada sel yang sama, misalnya label pewarna dan label ahli, diukur dengan kappa Cohen, yang mengoreksi kesesuaian yang terjadi karena kebetulan \cite{cohen1960kappa}:
 \begin{equation}\label{eq:kappa}
 \kappa = \frac{p_o - p_e}{1 - p_e}
 \end{equation}
 \noindent dengan $p_o$ adalah proporsi sel dengan label yang sama dan $p_e$ adalah proporsi kesamaan yang diharapkan secara kebetulan dari sebaran label masing-masing. Nilai $\kappa = 1$ berarti kesesuaian sempurna dan $\kappa = 0$ berarti setara kebetulan.
 
-Besar perbedaan sebuah fitur antara dua kelas, tanpa melibatkan model, dinyatakan dengan ukuran efek Cohen's $d$ \textbf{[ISI: pustaka ukuran efek, misalnya Cohen (1988); verifikasi]}:
+Besar perbedaan sebuah fitur antara dua kelas, tanpa melibatkan model, dinyatakan dengan ukuran efek Cohen's $d$ \cite{cohen2013power}:
 \begin{equation}\label{eq:cohen-d}
 d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\mathrm{gab}}}, \qquad s_{\mathrm{gab}} = \sqrt{\frac{(n_1 - 1)\,s_1^2 + (n_2 - 1)\,s_2^2}{n_1 + n_2 - 2}}
 \end{equation}

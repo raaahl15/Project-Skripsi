@@ -1,0 +1,47 @@
+% Lampiran B: ketersediaan kode program dan data (Panduan Skripsi TF 2026 §4.2: lampiran wajib memuat kode program).
+\chapter{KETERSEDIAAN KODE PROGRAM DAN DATA}\label{lampiran-kode}
+
+\section{Repositori Kode Program}\label{lampiran-kode-repo}
+
+Seluruh kode program, berkas konfigurasi, dan hasil evaluasi penelitian ini tersedia secara terbuka di repositori GitHub \url{https://github.com/raaahl15/Project-Skripsi}. Kode ditulis dalam bahasa Python dan dijalankan di Google Colab. Struktur utama repositori disajikan pada Tabel~\ref{tab:B-1}.
+
+{\footnotesize\setstretch{1.0}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{5.2cm}|>{\raggedright\arraybackslash}X|}
+\caption{Struktur utama repositori kode program}\label{tab:B-1}\\
+\hline
+\textbf{Lokasi} & \textbf{Isi} \\ \hline
+\endfirsthead
+\hline
+\textbf{Lokasi} & \textbf{Isi} \\ \hline
+\endhead
+\path{src/data/heidata_cells.py} & Segmentasi inti, deteksi titik kapsid, dan fitur citra heiDATA (Tabel~\ref{tab:A-1}) \\ \hline
+\path{src/essig_exp_features.py}, \path{src/pilot_essig_features.py} & Pembacaan berkas HDF5 Essig dan fitur \textit{brightfield} (Tabel~\ref{tab:A-2}) \\ \hline
+\path{src/pilot_illinois.py}, \path{src/final/features.py} & Fitur lintasan intensitas GFP data Illinois (Tabel~\ref{tab:A-3}) \\ \hline
+\path{src/final/protocol.py} & Validasi silang bersarang per kelompok, metrik, selang kepercayaan \textit{bootstrap}, kepentingan fitur permutasi \\ \hline
+\path{src/final/run.py}, \path{src/final/report.py} & Pelatihan dan evaluasi satu model dari berkas konfigurasi, uji permutasi label, gambar, dan ringkasan hasil \\ \hline
+\path{configs/final/model_A.yaml}, \path{model_B.yaml}, \path{model_C.yaml} & Konfigurasi Model A, B, dan C (data, kelas, set fitur, skema validasi, jumlah \textit{bootstrap} dan permutasi) \\ \hline
+\path{notebooks/colab/final_ml_colab.ipynb} & Notebook Google Colab yang menjalankan seluruh alur dari data mentah hingga hasil \\ \hline
+\path{results/final/} & Hasil run final: metrik, matriks konfusi, kurva ROC, kepentingan fitur, dan prediksi lipatan uji \\ \hline
+\path{results/b6/}, \path{results/b8/}, \path{results/pilot-illinois/demo/} & Hasil uji pendahuluan dan uji ketahanan yang dikutip pada Bab IV \\ \hline
+\end{xltabular}}
+
+\section{Lingkungan Komputasi dan Reproduksi Hasil}\label{lampiran-kode-reproduksi}
+
+Angka pada Bab IV berasal dari run final \texttt{20261130-0059-d6d0b24} dan diperiksa ulang dengan run \texttt{20261130-0727-05a877f}, yang menghasilkan seluruh metrik identik. Run dijalankan di Google Colab dengan \textit{runtime} CPU, Python 3.13, scikit-learn 1.9.1, scikit-image 0.26.0, NumPy 2.4.6, dan pandas 2.2.3, dengan \textit{seed} 42. Daftar lengkap versi pustaka tersimpan pada berkas \path{pip_freeze.txt} di setiap folder hasil.
+
+Hasil dapat direproduksi dengan langkah berikut.
+\begin{enumerate}
+  \item Unduh ketiga dataset dari repositorinya masing-masing (Subbab~\ref{lampiran-kode-data}) ke folder \path{data/raw/} di Google Drive.
+  \item Buka \path{notebooks/colab/final_ml_colab.ipynb} di Google Colab, hubungkan Google Drive, lalu jalankan seluruh sel. Notebook mengekstraksi fitur, melatih dan mengevaluasi ketiga model, lalu menyimpan hasil ke \path{results/final/}.
+  \item Bandingkan \path{results/final/README.md} dengan Tabel~\ref{tab:IV-3}, \ref{tab:IV-5}, dan \ref{tab:IV-7}.
+\end{enumerate}
+
+\section{Sumber Data}\label{lampiran-kode-data}
+
+Penelitian ini hanya memakai data citra sekunder yang tersedia secara terbuka:
+\begin{enumerate}
+  \item heiDATA (Ananth dkk.), \url{https://doi.org/10.11588/DATA/MUXYRY} \cite{ananth2024dataset};
+  \item Illinois Data Bank (Lu dkk.), \url{https://doi.org/10.13012/B2IDB-8103861_V1} \cite{lu2022dataset};
+  \item Dryad (Essig dkk.), \url{https://doi.org/10.5061/dryad.ht76hdrk7} \cite{essig2022dataset}.
+\end{enumerate}
+Tabel fitur per sel hasil ekstraksi dan model terlatih disimpan di Google Drive karena ukurannya besar, sedangkan ringkasan hasil dan prediksi lipatan uji disimpan di repositori.
