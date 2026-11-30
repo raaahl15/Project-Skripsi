@@ -29,7 +29,9 @@
   korelasi 4 sumur kontrol `results/illinois-own`, pembanding Lu dkk. (2021). Koreksi: r = 0,985 berasal dari sumur demo K16,
   bukan sumur kontrol (catatan protokol di `results/final/model_C/README.md` perlu dibetulkan di `src/final/run.py`/config).
 - **File/Drive berubah:** `results/final/` (dari Colab), Docs tab Bab IV, `docs/RIWAYAT-PENGERJAAN.md`, `docs/STATUS.md`.
-- **Berikutnya:** V.1 Kesimpulan, Intisari alinea 3 + Abstract; bahan B8 setelah tanggal baru ada.
+- **V.1 Kesimpulan diisi** (tab Bab V: 3 butir dengan angka run final; catatan draf diperbarui) dan **Intisari alinea 3**
+  (tab Skripsi Final; Intisari kini 187 kata ≤ 200). Abstract tetap menunggu Intisari disetujui pembimbing.
+- **Berikutnya:** 5 tanda [ISI] Bab IV (3 bisa dihitung di Colab); tinjau Bab IV–V; bahan B8 setelah tanggal baru ada.
 
 ---
 
