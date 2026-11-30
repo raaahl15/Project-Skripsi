@@ -23,8 +23,13 @@
   MCC 0,808, AUC 0,955; B terinfeksi (heiDATA 100 sel, 2 lipatan) RF bAcc 0,869, AUC 0,838, spesifisitas 1,000;
   C laten/aktif/ditekan (Illinois 32.253 sel, 7 plate) RF bAcc 0,776, AUC 0,910. Semua AUC ≥ 0,80; uji permutasi p minimum.
   Fitur lamina B gagal lintas percobaan (bAcc 0,35–0,45 vs 0,73 *k-fold*) → bukti efek *batch*.
-- **File/Drive berubah:** `results/final/` (dari Colab), `docs/RIWAYAT-PENGERJAAN.md`, `docs/STATUS.md`.
-- **Berikutnya:** isi Bab IV, V.1, Intisari alinea 3 + Abstract; bahan B8 (30 Nov).
+- **B8 diundur** (pengguna, 30 Nov; tanggal baru belum ditentukan).
+- **Bab IV diisi** di tab Bab IV (Docs): IV.1.1–IV.1.6 + IV.2.1–IV.2.5 (±1.600 kata), Tabel IV.1–IV.5 terisi, Gambar IV.1–IV.6
+  (9 PNG dari `results/final/` via raw GitHub). 5 tanda [ISI] tersisa: sel terpapar tanpa titik kapsid, arah I_slope per kelas,
+  korelasi 4 sumur kontrol `results/illinois-own`, pembanding Lu dkk. (2021). Koreksi: r = 0,985 berasal dari sumur demo K16,
+  bukan sumur kontrol (catatan protokol di `results/final/model_C/README.md` perlu dibetulkan di `src/final/run.py`/config).
+- **File/Drive berubah:** `results/final/` (dari Colab), Docs tab Bab IV, `docs/RIWAYAT-PENGERJAAN.md`, `docs/STATUS.md`.
+- **Berikutnya:** V.1 Kesimpulan, Intisari alinea 3 + Abstract; bahan B8 setelah tanggal baru ada.
 
 ---
 

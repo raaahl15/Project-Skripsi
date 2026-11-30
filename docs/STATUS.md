@@ -30,7 +30,8 @@ Terakhir diperbarui: 2026-11-30
 
 ## Sedang dikerjakan
 - **Run ML final SELESAI** (30 Nov, run `20261130-0059-d6d0b24`, `results/final/README.md`): A AUC 0,955 · B AUC 0,838
-  (100 sel) · C AUC 0,910. Berikutnya: isi Bab IV, V.1, Intisari alinea 3 + Abstract, lalu bahan B8.
+  (100 sel) · C AUC 0,910. **Bab IV terisi** (30 Nov; 5 tanda [ISI] tersisa). Berikutnya: V.1, Intisari alinea 3 + Abstract.
+- **B8 diundur** dari 30 Nov; tanggal baru belum ada (cek dampak ke syarat 12 SIMASTER sebelum 9 Des).
 - Naskah 28 Nov: Bab I selaras desain final; Bab II–III draf; Bab IV kerangka; Bab V kerangka + saran; Intisari alinea 1–2; Lampiran A.
 - **Mahasiswa meninjau draf Bab II** (catatan cek di paragraf atas tab: 3 pustaka belum dibaca, paragraf *brightfield* belum
   berpustaka, angka 1.806 senyawa & kutipan "arbitrary threshold of 35" dicocokkan ke paper)
