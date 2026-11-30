@@ -940,3 +940,4 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   dihapus, PDF terbaru → draf-pdf/Draf Skripsi - 2026-11-30.pdf; colab pilot → colab/_arsip; results-colab/20261103-2339 →
   _arsip; bimbingan/_uji dihapus; 00-BOOTSTRAP diperbarui; backup git bundle 30 Nov. B8–B12: folder repo + 10 Google Docs
   (ID di DRIVE-DOCS.md). MASTER §10 dicatat.
+- 2026-11-30 (lanjutan): zip mentah CyTOF Luo `data/raw/doi_10_7272_Q6SX6BFR__v20230217.zip` (1,24 GB; DATASET-KANDIDAT no. 5, ditinggalkan) dihapus atas persetujuan mahasiswa.
