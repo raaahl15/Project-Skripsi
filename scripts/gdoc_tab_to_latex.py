@@ -69,8 +69,18 @@ def tok_math(t: str) -> str:
     return r"\sqrt{%s}" % out.strip() if root else out.strip()
 
 
+PATH = re.compile(r"([\w.\-]+(?:/[\w.\-]*)+)")
+
+
 def text_to_latex(raw: str) -> str:
-    """Escape plain text; turn Greek/sub/superscript/underscore tokens into inline math."""
+    """Escape plain text; turn Greek/sub/superscript/underscore tokens into inline math (file paths stay plain text)."""
+    parts = PATH.split(raw)
+    if len(parts) > 1:
+        return "".join(esc(p) if i % 2 else _text_to_latex(p) for i, p in enumerate(parts))
+    return _text_to_latex(raw)
+
+
+def _text_to_latex(raw: str) -> str:
     out, pos = [], 0
     for m in TOKEN.finditer(raw):
         t = m.group(0)
@@ -191,7 +201,7 @@ def main():
             pending_img = []
             for oid in imgs:
                 eo = objs[oid]["inlineObjectProperties"]["embeddedObject"]
-                frac = min(1.0, eo["size"]["width"]["magnitude"] / 430.0)
+                frac = min(0.49 if len(imgs) > 1 else 1.0, eo["size"]["width"]["magnitude"] / 430.0)
                 pending_img.append((image_path(eo.get("imageProperties", {}).get("sourceUri", "")), frac))
             continue
         if not plain or plain.startswith("Draf berbantuan AI"):

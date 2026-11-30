@@ -872,3 +872,10 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   "9 fitur lintasan intensitas GFP" + satuan kemiringan; rujukan ke Gambar 4.3 & IV.2.2; % CEK ImageStreamX 60x & "sel T CD4 memori".
   Parameter metode dicocokkan ke kode (grid, 200 pohon, LoG 0,08 sigma 1-3, cincin 1,5 um, soliditas 0,88, bootstrap 1000,
   permutasi 100/200, seed 42, 413 sumur) — sesuai. Compile 61 hlm, 0 error (sisa ref fig:IV-3 menunggu Bab IV).
+- 2026-11-30 (lanjutan): **Bab IV dikonversi ke LaTeX** (`thesis/bab4-hasil-pembahasan.tex`; tab Docs dibekukan; 11 tabel, 7 gambar
+  dari results/ via graphicspath). Revisi tinjauan (semua disetujui): [ISI] ekspresi stokastik -> \cite{weinberger2005stochastic};
+  satuan kemiringan di Tabel 4.9; tafsiran Model C merujuk Persamaan reporter (eq:reporter); kappa & Cohen's d merujuk persamaan
+  Bab II; peluang acak 0,20–0,25 untuk kontrol label acak B8; [ISI] sumur kontrol illinois-own DIHAPUS (keterbatasan sudah di
+  IV.2.6). Angka B8 dicek ulang ke results/b8 (RF 8.259 sel bAcc 0,776 AUC 0,909; asal dataset 0,99–1,00; label acak 0,44–0,45).
+  Konverter: path berkas tidak di-math-kan; dua gambar sejajar 0,49 lebar. packages.tex: \emergencystretch 3em. Compile 80 hlm,
+  0 error, 0 rujukan kosong. Sisa [ISI] Bab IV: tafsiran tekstur GLCM, pembanding Lu dkk. (2021).
