@@ -879,3 +879,9 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   IV.2.6). Angka B8 dicek ulang ke results/b8 (RF 8.259 sel bAcc 0,776 AUC 0,909; asal dataset 0,99–1,00; label acak 0,44–0,45).
   Konverter: path berkas tidak di-math-kan; dua gambar sejajar 0,49 lebar. packages.tex: \emergencystretch 3em. Compile 80 hlm,
   0 error, 0 rujukan kosong. Sisa [ISI] Bab IV: tafsiran tekstur GLCM, pembanding Lu dkk. (2021).
+- 2026-11-30 (lanjutan): **Bab V + Intisari ke LaTeX** (`thesis/bab5-kesimpulan-saran.tex`, `thesis/abstrakind.tex`; tab Docs
+  dibekukan). Revisi tinjauan (semua disetujui): tafsiran Model A di V.1 diselaraskan dengan Bab IV (gradien/sd lebih tinggi, tekstur
+  antarpiksel lebih seragam); catatan "[Sesuaikan saran]" dihapus; saran baru ke-5 penyaringan kualitas objek (IV.2.2), saran lama
+  ke-5 jadi ke-6; istilah "lintasan intensitas GFP"/"titik kapsid"; kata kunci Intisari & Keywords diganti versi Docs (tanpa
+  "Explainable AI"). Intisari 188 kata. Abstract tetap menunggu persetujuan Intisari. **Bab I–V kini seluruhnya LaTeX**; compile
+  83 hlm, 0 error, 0 rujukan kosong. Berikutnya: halaman muka (prakata, persembahan, motto, NIP, tanggal), Lampiran A, pustaka.

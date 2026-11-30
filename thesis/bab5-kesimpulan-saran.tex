@@ -1,7 +1,29 @@
+% Dikonversi otomatis dari Google Docs (tab t.ihlxybk2s3x1) dengan scripts/gdoc_tab_to_latex.py.
+% Sejak konversi, revisi bab ini dilakukan di file .tex ini (docs/PANDUAN-GDOCS.md).
 \chapter{KESIMPULAN DAN SARAN}\label{kesimpulan-dan-saran}
 
-\section{Kesimpulan}
-[ISI NANTI]
+\section{Kesimpulan}\label{kesimpulan}
 
-\section{Saran}
-[ISI NANTI]
+Berdasarkan hasil dan pembahasan pada Bab IV, kesimpulan penelitian ini adalah sebagai berikut.
+
+Pertama, fitur fisis yang dapat ditafsirkan dapat diekstraksi secara otomatis dari tiga jenis citra mikroskopi optik, yaitu 13 fitur bentuk inti, intensitas lamina, dan titik kapsid dari citra fluoresensi heiDATA, 19 fitur bentuk, intensitas, tekstur, dan gradien dari citra \textit{brightfield} Essig, serta 9 fitur lintasan intensitas GFP dari data Illinois. Kualitas ekstraksi ditunjukkan oleh kesesuaian label pewarna Live-Dead dengan label ahli (ROC AUC 0,994–1,000) dan kesesuaian intensitas hasil ekstraksi sendiri dengan data penulis Illinois pada satu sumur demo (r = 0,985).
+
+Kedua, model \textit{machine learning} klasik mampu membedakan kondisi sel T CD4 dalam kerangka bertingkat ketika diuji pada percobaan, donor, atau \textit{plate} yang tidak dipakai melatih. Model A (hidup dan mati, SVM) mencapai \textit{balanced accuracy} 0,900 (CI 95\% 0,89–0,91), MCC 0,808, dan ROC AUC 0,955; Model B (tidak terinfeksi dan terinfeksi, \textit{random forest}) mencapai \textit{balanced accuracy} 0,869 (0,81–0,92), MCC 0,723, dan ROC AUC 0,838 (0,76–0,90); serta Model C (laten, aktif, dan ditekan, \textit{random forest}) mencapai \textit{balanced accuracy} 0,776 (0,77–0,78), MCC 0,630, dan ROC AUC 0,910. Target ROC AUC minimal 0,80 pada Tujuan 2 tercapai untuk ketiga model, walaupun Model B diuji pada data yang kecil, dan uji permutasi label menunjukkan bahwa kinerja ketiga model tidak dapat dijelaskan oleh kebetulan (p < 0,01).
+
+Ketiga, fitur yang paling membedakan kondisi sel berkaitan langsung dengan mekanisme pembentukan kontras optiknya. Pada Model A, fitur terpenting adalah energi dan homogenitas GLCM, intensitas maksimum, serta gradien citra \textit{brightfield}. Sel mati memiliki perubahan intensitas yang lebih kuat dan tajam tetapi tekstur antarpiksel bertetangga yang lebih seragam, yang berkaitan dengan perubahan struktur indeks bias ketika membran dan struktur internal sel rusak. Pada Model B, fitur terpenting adalah jumlah titik kapsid di dalam inti, yaitu hitungan bercak PSF yang menjadi batas bawah jumlah kapsid sebenarnya. Pada Model C, fitur terpenting adalah kemiringan lintasan intensitas GFP, yang mencerminkan selisih laju produksi dan degradasi reporter. Sebaliknya, fitur intensitas dan ukuran inti Lamin B1 tidak bertahan lintas percobaan, sehingga validasi per kelompok diperlukan untuk menghindari kinerja semu akibat efek \textit{batch}.
+
+\section{Saran}\label{saran}
+
+Berdasarkan keterbatasan penelitian ini, saran untuk penelitian selanjutnya adalah sebagai berikut.
+
+Pertama, diperlukan dataset yang memuat seluruh label pada sel yang sama, yaitu viabilitas, status infeksi, dan keadaan ekspresi gen HIV, misalnya citra \textit{imaging flow cytometry} sel T CD4 primer yang diinfeksi HIV dengan reporter fluoresen dan pewarna viabilitas. Dengan dataset seperti itu, kerangka klasifikasi bertingkat dapat diuji sebagai satu rantai utuh.
+
+Kedua, label infeksi sebaiknya dikonfirmasi pada setiap sel, misalnya dengan penanda produk virus atau sintesis DNA virus, bukan hanya berdasarkan kondisi paparan, dan jumlah percobaan dengan kontrol tanpa virus perlu ditambah agar validasi lintas percobaan lebih kuat.
+
+Ketiga, model keadaan ekspresi gen HIV perlu diuji pada sel T CD4 primer dan dengan lintasan intensitas yang diekstraksi sendiri dari seluruh citra mentah, sehingga ketergantungan pada analisis citra penulis dataset dapat dihilangkan.
+
+Keempat, dari sisi optika, fitur dapat dikembangkan dari \textit{z-stack} tiga dimensi alih-alih proyeksi intensitas maksimum, dan deteksi titik kapsid dapat ditingkatkan dengan memperbaiki rasio sinyal-derau, misalnya melalui dekonvolusi, karena sensitivitas deteksi kapsid dibatasi oleh titik yang redup di bawah ambang deteksi.
+
+Kelima, penyaringan kualitas objek sebelum klasifikasi, misalnya membuang sel ganda, sel yang terpotong di tepi citra, dan citra kabur, perlu diuji untuk mengurangi kesalahan Model A, karena sebagian kesalahan berasal dari kualitas objek dan bukan dari kondisi sel (IV.2.2).
+
+Keenam, model perlu divalidasi pada data dari laboratorium atau alat pencitraan lain untuk mengetahui sejauh mana fitur yang dipelajari bertahan terhadap perbedaan kondisi akuisisi.

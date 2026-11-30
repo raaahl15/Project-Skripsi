@@ -1,4 +1,4 @@
-﻿# STATUS (update di akhir setiap sesi)
+# STATUS (update di akhir setiap sesi)
 Terakhir diperbarui: 2026-11-30
 
 ## Posisi saat ini
@@ -29,6 +29,9 @@ Terakhir diperbarui: 2026-11-30
   rencana `docs/RENCANA-ML-COLAB.md`. Target ML final selesai Senin 30 Nov.
 
 ## Sedang dikerjakan
+- **Naskah LaTeX (30 Nov):** Bab I–V + Intisari sudah ditinjau dan dikonversi ke `thesis/` (83 hlm, 0 error); tab Docs Bab I–V dibekukan.
+  Sisa: halaman muka ([ISI NANTI]), Lampiran A, Abstract (menunggu Intisari disetujui), pustaka `refs.bib` (masih kosong),
+  tanda [ISI: pustaka] di Bab II dan 2 [ISI] Bab IV, komentar `% CEK` untuk diverifikasi mahasiswa.
 - **Run ML final SELESAI** (30 Nov, run `20261130-0059-d6d0b24`, `results/final/README.md`): A AUC 0,955 · B AUC 0,838
   (100 sel) · C AUC 0,910. **Bab IV terisi dan diperinci** (30 Nov; 11 tabel, 7 gambar, ±19–22 hlm; 5 tanda [ISI]). V.1 + Intisari alinea 3 terisi; Abstract menunggu Intisari disetujui.
 - **B8 diundur** dari 30 Nov; tanggal baru belum ada (cek dampak ke syarat 12 SIMASTER sebelum 9 Des).
