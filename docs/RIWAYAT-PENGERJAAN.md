@@ -828,3 +828,7 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
 1. Bimbingan pertama: dataset, rumusan masalah, model, metrik, tanggal seminar/sidang.
 2. Buat repo private GitHub `raaahl15/skripsi-ml` lalu push.
 3. Pasang Python 3.12; masukkan template LaTeX kampus ke `thesis/template-kampus/`.
+
+- 2026-11-30 (lanjutan): Run ulang Colab `20261130-0727-05a877f` memberi metrik **identik** dengan `20261130-0059-d6d0b24`
+  (A/B/C sama persis; hanya waktu berbeda) -> hasil reprodusibel. `cek_isi_bab4.md` belum terbentuk karena skrip tidak ada
+  di notebook; ditambahkan ke sel 9 dan sel cepat 12 (tanpa latih ulang) di `notebooks/colab/final_ml_colab.ipynb`.
