@@ -1,0 +1,3755 @@
+{
+ "config": {
+  "model": "B",
+  "title": "Model B: tidak terinfeksi vs terinfeksi (heiDATA)",
+  "seed": 42,
+  "dataset": "heidata",
+  "data": {
+   "cells": "data/processed/heidata/cells.csv",
+   "figures": [
+    "1G",
+    "S3B"
+   ],
+   "positive": [
+    "+Vpx",
+    "-Vpx"
+   ],
+   "negative": [
+    "Mock"
+   ]
+  },
+  "classes": [
+   "tidak_terinfeksi",
+   "terinfeksi"
+  ],
+  "feature_sets": {
+   "kapsid": [
+    "ca_puncta_nucleus",
+    "ca_puncta_perinuclear"
+   ],
+   "kapsid_lamin": [
+    "ca_puncta_nucleus",
+    "ca_puncta_perinuclear",
+    "area_um2",
+    "perimeter_um",
+    "eq_diameter_um",
+    "major_axis_um",
+    "minor_axis_um",
+    "eccentricity",
+    "solidity",
+    "circularity",
+    "lamin_mean",
+    "lamin_std",
+    "lamin_rim_core_ratio"
+   ],
+   "lamin": [
+    "area_um2",
+    "perimeter_um",
+    "eq_diameter_um",
+    "major_axis_um",
+    "minor_axis_um",
+    "eccentricity",
+    "solidity",
+    "circularity",
+    "lamin_mean",
+    "lamin_std",
+    "lamin_rim_core_ratio"
+   ]
+  },
+  "group_schemes": {
+   "per_percobaan": "figure"
+  },
+  "main_feature_set": "kapsid",
+  "main_scheme": "per_percobaan",
+  "compare_kfold": 5,
+  "models": [
+   "logreg",
+   "rf",
+   "svm"
+  ],
+  "svm_max_train": null,
+  "bootstrap": 1000,
+  "permutation": {
+   "n": 200,
+   "model": "best"
+  },
+  "importance": {
+   "n_repeats": 20,
+   "max_test": null
+  },
+  "notes": [
+   "Label = kondisi paparan (terpapar HIV-1 vs Mock), bukan konfirmasi infeksi per sel; S3B +EFV tetap kelas terpapar (WO-18 \u00a75).",
+   "Hanya 2 percobaan berisi Mock dan kanal kapsid, sehingga lapisan dalam memakai StratifiedKFold(3) di dalam satu percobaan latih."
+  ]
+ },
+ "data_info": {
+  "per_figure_condition": {
+   "1G/+Vpx": 7,
+   "1G/-Vpx": 14,
+   "1G/Mock": 11,
+   "S3B/+Vpx": 20,
+   "S3B/-Vpx": 20,
+   "S3B/Mock": 28
+  }
+ },
+ "n": 100,
+ "class_counts": {
+  "tidak_terinfeksi": 39,
+  "terinfeksi": 61
+ },
+ "best_model": "rf",
+ "permutation_test": {
+  "params": {
+   "clf__max_depth": null,
+   "clf__min_samples_leaf": 1
+  },
+  "observed_balanced_accuracy": 0.869,
+  "null_mean": 0.5,
+  "null_p95": 0.577,
+  "n_perm": 200,
+  "p_value": 0.005,
+  "seconds": 276.6,
+  "model": "rf"
+ },
+ "results": {
+  "kapsid | per_percobaan | logreg": {
+   "model": "logreg",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.838,
+     "sd": 0.229
+    },
+    "balanced_accuracy": {
+     "mean": 0.863,
+     "sd": 0.194
+    },
+    "mcc": {
+     "mean": 0.751,
+     "sd": 0.352
+    },
+    "roc_auc": {
+     "mean": 0.906,
+     "sd": 0.133
+    },
+    "sensitivity": {
+     "mean": 0.725,
+     "sd": 0.389
+    },
+    "specificity": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.78,
+    "balanced_accuracy": 0.82,
+    "mcc": 0.639,
+    "sensitivity_per_class": [
+     1.0,
+     0.639
+    ],
+    "specificity_per_class": [
+     0.639,
+     1.0
+    ],
+    "cm": [
+     [
+      39,
+      0
+     ],
+     [
+      22,
+      39
+     ]
+    ],
+    "sensitivity": 0.639,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "npv": 0.639,
+    "f1": 0.78,
+    "roc_auc": 0.819,
+    "pr_auc": 0.888
+   },
+   "ci95_pooled": {
+    "balanced_accuracy": [
+     0.758,
+     0.877
+    ],
+    "mcc": [
+     0.526,
+     0.751
+    ],
+    "roc_auc": [
+     0.739,
+     0.889
+    ],
+    "sensitivity": [
+     0.516,
+     0.754
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ]
+   },
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 1.0,
+     "balanced_accuracy": 1.0,
+     "mcc": 1.0,
+     "sensitivity_per_class": [
+      1.0,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      1.0
+     ],
+     "cm": [
+      [
+       11,
+       0
+      ],
+      [
+       0,
+       21
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 1.0,
+     "f1": 1.0,
+     "roc_auc": 1.0,
+     "pr_auc": 1.0,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__C": 1
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.676,
+     "balanced_accuracy": 0.725,
+     "mcc": 0.502,
+     "sensitivity_per_class": [
+      1.0,
+      0.45
+     ],
+     "specificity_per_class": [
+      0.45,
+      1.0
+     ],
+     "cm": [
+      [
+       28,
+       0
+      ],
+      [
+       22,
+       18
+      ]
+     ],
+     "sensitivity": 0.45,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.56,
+     "f1": 0.621,
+     "roc_auc": 0.812,
+     "pr_auc": 0.846,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__C": 10
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 1
+   },
+   "seconds": 15.4,
+   "importance": {
+    "ca_puncta_nucleus": {
+     "mean": 0.222,
+     "sd": 0.198
+    },
+    "ca_puncta_perinuclear": {
+     "mean": 0.225,
+     "sd": 0.128
+    }
+   }
+  },
+  "kapsid | per_percobaan | rf": {
+   "model": "rf",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.882,
+     "sd": 0.166
+    },
+    "balanced_accuracy": {
+     "mean": 0.9,
+     "sd": 0.141
+    },
+    "mcc": {
+     "mean": 0.809,
+     "sd": 0.27
+    },
+    "roc_auc": {
+     "mean": 0.906,
+     "sd": 0.133
+    },
+    "sensitivity": {
+     "mean": 0.8,
+     "sd": 0.283
+    },
+    "specificity": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.84,
+    "balanced_accuracy": 0.869,
+    "mcc": 0.723,
+    "sensitivity_per_class": [
+     1.0,
+     0.738
+    ],
+    "specificity_per_class": [
+     0.738,
+     1.0
+    ],
+    "cm": [
+     [
+      39,
+      0
+     ],
+     [
+      16,
+      45
+     ]
+    ],
+    "sensitivity": 0.738,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "npv": 0.709,
+    "f1": 0.849,
+    "roc_auc": 0.838,
+    "pr_auc": 0.901
+   },
+   "ci95_pooled": {
+    "balanced_accuracy": [
+     0.811,
+     0.922
+    ],
+    "mcc": [
+     0.611,
+     0.834
+    ],
+    "roc_auc": [
+     0.759,
+     0.904
+    ],
+    "sensitivity": [
+     0.623,
+     0.843
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ]
+   },
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 1.0,
+     "balanced_accuracy": 1.0,
+     "mcc": 1.0,
+     "sensitivity_per_class": [
+      1.0,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      1.0
+     ],
+     "cm": [
+      [
+       11,
+       0
+      ],
+      [
+       0,
+       21
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 1.0,
+     "f1": 1.0,
+     "roc_auc": 1.0,
+     "pr_auc": 1.0,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.765,
+     "balanced_accuracy": 0.8,
+     "mcc": 0.618,
+     "sensitivity_per_class": [
+      1.0,
+      0.6
+     ],
+     "specificity_per_class": [
+      0.6,
+      1.0
+     ],
+     "cm": [
+      [
+       28,
+       0
+      ],
+      [
+       16,
+       24
+      ]
+     ],
+     "sensitivity": 0.6,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.636,
+     "f1": 0.75,
+     "roc_auc": 0.812,
+     "pr_auc": 0.846,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 5
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+   },
+   "seconds": 45.6,
+   "importance": {
+    "ca_puncta_nucleus": {
+     "mean": 0.325,
+     "sd": 0.056
+    },
+    "ca_puncta_perinuclear": {
+     "mean": 0.184,
+     "sd": 0.212
+    }
+   }
+  },
+  "kapsid | per_percobaan | svm": {
+   "model": "svm",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.846,
+     "sd": 0.218
+    },
+    "balanced_accuracy": {
+     "mean": 0.869,
+     "sd": 0.186
+    },
+    "mcc": {
+     "mean": 0.76,
+     "sd": 0.339
+    },
+    "roc_auc": {
+     "mean": 0.906,
+     "sd": 0.133
+    },
+    "sensitivity": {
+     "mean": 0.738,
+     "sd": 0.371
+    },
+    "specificity": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.79,
+    "balanced_accuracy": 0.828,
+    "mcc": 0.653,
+    "sensitivity_per_class": [
+     1.0,
+     0.656
+    ],
+    "specificity_per_class": [
+     0.656,
+     1.0
+    ],
+    "cm": [
+     [
+      39,
+      0
+     ],
+     [
+      21,
+      40
+     ]
+    ],
+    "sensitivity": 0.656,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "npv": 0.65,
+    "f1": 0.792,
+    "roc_auc": 0.819,
+    "pr_auc": 0.888
+   },
+   "ci95_pooled": {
+    "balanced_accuracy": [
+     0.767,
+     0.883
+    ],
+    "mcc": [
+     0.538,
+     0.754
+    ],
+    "roc_auc": [
+     0.739,
+     0.889
+    ],
+    "sensitivity": [
+     0.533,
+     0.766
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ]
+   },
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 1.0,
+     "balanced_accuracy": 1.0,
+     "mcc": 1.0,
+     "sensitivity_per_class": [
+      1.0,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      1.0
+     ],
+     "cm": [
+      [
+       11,
+       0
+      ],
+      [
+       0,
+       21
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 1.0,
+     "f1": 1.0,
+     "roc_auc": 1.0,
+     "pr_auc": 1.0,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__C": 0.1,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.691,
+     "balanced_accuracy": 0.738,
+     "mcc": 0.521,
+     "sensitivity_per_class": [
+      1.0,
+      0.475
+     ],
+     "specificity_per_class": [
+      0.475,
+      1.0
+     ],
+     "cm": [
+      [
+       28,
+       0
+      ],
+      [
+       21,
+       19
+      ]
+     ],
+     "sensitivity": 0.475,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.571,
+     "f1": 0.644,
+     "roc_auc": 0.812,
+     "pr_auc": 0.846,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 0.1,
+    "clf__gamma": "scale"
+   },
+   "seconds": 15.8,
+   "importance": {
+    "ca_puncta_nucleus": {
+     "mean": 0.189,
+     "sd": 0.186
+    },
+    "ca_puncta_perinuclear": {
+     "mean": 0.242,
+     "sd": 0.137
+    }
+   }
+  },
+  "kapsid | kfold5_per_sel | logreg": {
+   "model": "logreg",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.84,
+     "sd": 0.082
+    },
+    "balanced_accuracy": {
+     "mean": 0.868,
+     "sd": 0.07
+    },
+    "mcc": {
+     "mean": 0.728,
+     "sd": 0.114
+    },
+    "roc_auc": {
+     "mean": 0.876,
+     "sd": 0.079
+    },
+    "sensitivity": {
+     "mean": 0.736,
+     "sd": 0.139
+    },
+    "specificity": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.84,
+    "balanced_accuracy": 0.869,
+    "mcc": 0.723,
+    "sensitivity_per_class": [
+     1.0,
+     0.738
+    ],
+    "specificity_per_class": [
+     0.738,
+     1.0
+    ],
+    "cm": [
+     [
+      39,
+      0
+     ],
+     [
+      16,
+      45
+     ]
+    ],
+    "sensitivity": 0.738,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "npv": 0.709,
+    "f1": 0.849,
+    "roc_auc": 0.843,
+    "pr_auc": 0.919
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.923,
+     "mcc": 0.811,
+     "sensitivity_per_class": [
+      1.0,
+      0.846
+     ],
+     "specificity_per_class": [
+      0.846,
+      1.0
+     ],
+     "cm": [
+      [
+       7,
+       0
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "sensitivity": 0.846,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.778,
+     "f1": 0.917,
+     "roc_auc": 0.962,
+     "pr_auc": 0.973,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.739,
+     "sensitivity_per_class": [
+      1.0,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.727,
+     "f1": 0.857,
+     "roc_auc": 0.875,
+     "pr_auc": 0.9,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.739,
+     "sensitivity_per_class": [
+      1.0,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.727,
+     "f1": 0.857,
+     "roc_auc": 0.875,
+     "pr_auc": 0.9,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.7,
+     "balanced_accuracy": 0.75,
+     "mcc": 0.535,
+     "sensitivity_per_class": [
+      1.0,
+      0.5
+     ],
+     "specificity_per_class": [
+      0.5,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "sensitivity": 0.5,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.571,
+     "f1": 0.667,
+     "roc_auc": 0.75,
+     "pr_auc": 0.8,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.917,
+     "mcc": 0.816,
+     "sensitivity_per_class": [
+      1.0,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.8,
+     "f1": 0.909,
+     "roc_auc": 0.917,
+     "pr_auc": 0.933,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 10
+   },
+   "seconds": 1.1
+  },
+  "kapsid | kfold5_per_sel | rf": {
+   "model": "rf",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.85,
+     "sd": 0.094
+    },
+    "balanced_accuracy": {
+     "mean": 0.876,
+     "sd": 0.079
+    },
+    "mcc": {
+     "mean": 0.745,
+     "sd": 0.135
+    },
+    "roc_auc": {
+     "mean": 0.876,
+     "sd": 0.079
+    },
+    "sensitivity": {
+     "mean": 0.751,
+     "sd": 0.158
+    },
+    "specificity": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.877,
+    "mcc": 0.738,
+    "sensitivity_per_class": [
+     1.0,
+     0.754
+    ],
+    "specificity_per_class": [
+     0.754,
+     1.0
+    ],
+    "cm": [
+     [
+      39,
+      0
+     ],
+     [
+      15,
+      46
+     ]
+    ],
+    "sensitivity": 0.754,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "npv": 0.722,
+    "f1": 0.86,
+    "roc_auc": 0.843,
+    "pr_auc": 0.919
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.962,
+     "mcc": 0.899,
+     "sensitivity_per_class": [
+      1.0,
+      0.923
+     ],
+     "specificity_per_class": [
+      0.923,
+      1.0
+     ],
+     "cm": [
+      [
+       7,
+       0
+      ],
+      [
+       1,
+       12
+      ]
+     ],
+     "sensitivity": 0.923,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.875,
+     "f1": 0.96,
+     "roc_auc": 0.962,
+     "pr_auc": 0.973,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.739,
+     "sensitivity_per_class": [
+      1.0,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.727,
+     "f1": 0.857,
+     "roc_auc": 0.875,
+     "pr_auc": 0.9,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.739,
+     "sensitivity_per_class": [
+      1.0,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.727,
+     "f1": 0.857,
+     "roc_auc": 0.875,
+     "pr_auc": 0.9,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.7,
+     "balanced_accuracy": 0.75,
+     "mcc": 0.535,
+     "sensitivity_per_class": [
+      1.0,
+      0.5
+     ],
+     "specificity_per_class": [
+      0.5,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "sensitivity": 0.5,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.571,
+     "f1": 0.667,
+     "roc_auc": 0.75,
+     "pr_auc": 0.8,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.917,
+     "mcc": 0.816,
+     "sensitivity_per_class": [
+      1.0,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.8,
+     "f1": 0.909,
+     "roc_auc": 0.917,
+     "pr_auc": 0.933,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+   },
+   "seconds": 59.7
+  },
+  "kapsid | kfold5_per_sel | svm": {
+   "model": "svm",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.84,
+     "sd": 0.082
+    },
+    "balanced_accuracy": {
+     "mean": 0.868,
+     "sd": 0.07
+    },
+    "mcc": {
+     "mean": 0.728,
+     "sd": 0.114
+    },
+    "roc_auc": {
+     "mean": 0.876,
+     "sd": 0.079
+    },
+    "sensitivity": {
+     "mean": 0.736,
+     "sd": 0.139
+    },
+    "specificity": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.84,
+    "balanced_accuracy": 0.869,
+    "mcc": 0.723,
+    "sensitivity_per_class": [
+     1.0,
+     0.738
+    ],
+    "specificity_per_class": [
+     0.738,
+     1.0
+    ],
+    "cm": [
+     [
+      39,
+      0
+     ],
+     [
+      16,
+      45
+     ]
+    ],
+    "sensitivity": 0.738,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "npv": 0.709,
+    "f1": 0.849,
+    "roc_auc": 0.843,
+    "pr_auc": 0.919
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.923,
+     "mcc": 0.811,
+     "sensitivity_per_class": [
+      1.0,
+      0.846
+     ],
+     "specificity_per_class": [
+      0.846,
+      1.0
+     ],
+     "cm": [
+      [
+       7,
+       0
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "sensitivity": 0.846,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.778,
+     "f1": 0.917,
+     "roc_auc": 0.962,
+     "pr_auc": 0.973,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.739,
+     "sensitivity_per_class": [
+      1.0,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.727,
+     "f1": 0.857,
+     "roc_auc": 0.875,
+     "pr_auc": 0.9,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.739,
+     "sensitivity_per_class": [
+      1.0,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.727,
+     "f1": 0.857,
+     "roc_auc": 0.875,
+     "pr_auc": 0.9,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.7,
+     "balanced_accuracy": 0.75,
+     "mcc": 0.535,
+     "sensitivity_per_class": [
+      1.0,
+      0.5
+     ],
+     "specificity_per_class": [
+      0.5,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "sensitivity": 0.5,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.571,
+     "f1": 0.667,
+     "roc_auc": 0.75,
+     "pr_auc": 0.8,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.917,
+     "mcc": 0.816,
+     "sensitivity_per_class": [
+      1.0,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.8,
+     "f1": 0.909,
+     "roc_auc": 0.917,
+     "pr_auc": 0.933,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 1,
+    "clf__gamma": "scale"
+   },
+   "seconds": 1.5
+  },
+  "kapsid_lamin | per_percobaan | logreg": {
+   "model": "logreg",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.587,
+     "sd": 0.186
+    },
+    "balanced_accuracy": {
+     "mean": 0.576,
+     "sd": 0.266
+    },
+    "mcc": {
+     "mean": 0.089,
+     "sd": 0.589
+    },
+    "roc_auc": {
+     "mean": 0.616,
+     "sd": 0.328
+    },
+    "sensitivity": {
+     "mean": 0.697,
+     "sd": 0.11
+    },
+    "specificity": {
+     "mean": 0.455,
+     "sd": 0.643
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.54,
+    "balanced_accuracy": 0.489,
+    "mcc": -0.024,
+    "sensitivity_per_class": [
+     0.256,
+     0.721
+    ],
+    "specificity_per_class": [
+     0.721,
+     0.256
+    ],
+    "cm": [
+     [
+      10,
+      29
+     ],
+     [
+      17,
+      44
+     ]
+    ],
+    "sensitivity": 0.721,
+    "specificity": 0.256,
+    "precision": 0.603,
+    "npv": 0.37,
+    "f1": 0.657,
+    "roc_auc": 0.567,
+    "pr_auc": 0.751
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 0.719,
+     "balanced_accuracy": 0.764,
+     "mcc": 0.506,
+     "sensitivity_per_class": [
+      0.909,
+      0.619
+     ],
+     "specificity_per_class": [
+      0.619,
+      0.909
+     ],
+     "cm": [
+      [
+       10,
+       1
+      ],
+      [
+       8,
+       13
+      ]
+     ],
+     "sensitivity": 0.619,
+     "specificity": 0.909,
+     "precision": 0.929,
+     "npv": 0.556,
+     "f1": 0.743,
+     "roc_auc": 0.848,
+     "pr_auc": 0.931,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.456,
+     "balanced_accuracy": 0.388,
+     "mcc": -0.327,
+     "sensitivity_per_class": [
+      0.0,
+      0.775
+     ],
+     "specificity_per_class": [
+      0.775,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       28
+      ],
+      [
+       9,
+       31
+      ]
+     ],
+     "sensitivity": 0.775,
+     "specificity": 0.0,
+     "precision": 0.525,
+     "npv": 0.0,
+     "f1": 0.626,
+     "roc_auc": 0.384,
+     "pr_auc": 0.63,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__C": 10
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 10
+   },
+   "seconds": 0.5
+  },
+  "kapsid_lamin | per_percobaan | rf": {
+   "model": "rf",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.681,
+     "sd": 0.035
+    },
+    "balanced_accuracy": {
+     "mean": 0.604,
+     "sd": 0.146
+    },
+    "mcc": {
+     "mean": 0.204,
+     "sd": 0.289
+    },
+    "roc_auc": {
+     "mean": 0.803,
+     "sd": 0.076
+    },
+    "sensitivity": {
+     "mean": 0.85,
+     "sd": 0.212
+    },
+    "specificity": {
+     "mean": 0.357,
+     "sd": 0.505
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.69,
+    "balanced_accuracy": 0.658,
+    "mcc": 0.331,
+    "sensitivity_per_class": [
+     0.513,
+     0.803
+    ],
+    "specificity_per_class": [
+     0.803,
+     0.513
+    ],
+    "cm": [
+     [
+      20,
+      19
+     ],
+     [
+      12,
+      49
+     ]
+    ],
+    "sensitivity": 0.803,
+    "specificity": 0.513,
+    "precision": 0.721,
+    "npv": 0.625,
+    "f1": 0.76,
+    "roc_auc": 0.706,
+    "pr_auc": 0.821
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 0.656,
+     "balanced_accuracy": 0.5,
+     "mcc": 0.0,
+     "sensitivity_per_class": [
+      0.0,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       21
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.0,
+     "precision": 0.656,
+     "npv": null,
+     "f1": 0.792,
+     "roc_auc": 0.857,
+     "pr_auc": 0.949,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.706,
+     "balanced_accuracy": 0.707,
+     "mcc": 0.408,
+     "sensitivity_per_class": [
+      0.714,
+      0.7
+     ],
+     "specificity_per_class": [
+      0.7,
+      0.714
+     ],
+     "cm": [
+      [
+       20,
+       8
+      ],
+      [
+       12,
+       28
+      ]
+     ],
+     "sensitivity": 0.7,
+     "specificity": 0.714,
+     "precision": 0.778,
+     "npv": 0.625,
+     "f1": 0.737,
+     "roc_auc": 0.75,
+     "pr_auc": 0.875,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 3
+   },
+   "seconds": 24.2
+  },
+  "kapsid_lamin | per_percobaan | svm": {
+   "model": "svm",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.585,
+     "sd": 0.1
+    },
+    "balanced_accuracy": {
+     "mean": 0.469,
+     "sd": 0.044
+    },
+    "mcc": {
+     "mean": -0.118,
+     "sd": 0.167
+    },
+    "roc_auc": {
+     "mean": 0.639,
+     "sd": 0.425
+    },
+    "sensitivity": {
+     "mean": 0.938,
+     "sd": 0.088
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.56,
+    "balanced_accuracy": 0.459,
+    "mcc": -0.183,
+    "sensitivity_per_class": [
+     0.0,
+     0.918
+    ],
+    "specificity_per_class": [
+     0.918,
+     0.0
+    ],
+    "cm": [
+     [
+      0,
+      39
+     ],
+     [
+      5,
+      56
+     ]
+    ],
+    "sensitivity": 0.918,
+    "specificity": 0.0,
+    "precision": 0.589,
+    "npv": 0.0,
+    "f1": 0.718,
+    "roc_auc": 0.534,
+    "pr_auc": 0.747
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 0.656,
+     "balanced_accuracy": 0.5,
+     "mcc": 0.0,
+     "sensitivity_per_class": [
+      0.0,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       21
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.0,
+     "precision": 0.656,
+     "npv": null,
+     "f1": 0.792,
+     "roc_auc": 0.939,
+     "pr_auc": 0.97,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": 0.01
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.515,
+     "balanced_accuracy": 0.438,
+     "mcc": -0.236,
+     "sensitivity_per_class": [
+      0.0,
+      0.875
+     ],
+     "specificity_per_class": [
+      0.875,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       28
+      ],
+      [
+       5,
+       35
+      ]
+     ],
+     "sensitivity": 0.875,
+     "specificity": 0.0,
+     "precision": 0.556,
+     "npv": 0.0,
+     "f1": 0.68,
+     "roc_auc": 0.338,
+     "pr_auc": 0.585,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 10,
+    "clf__gamma": 0.01
+   },
+   "seconds": 0.6
+  },
+  "kapsid_lamin | kfold5_per_sel | logreg": {
+   "model": "logreg",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.9,
+     "sd": 0.061
+    },
+    "balanced_accuracy": {
+     "mean": 0.907,
+     "sd": 0.048
+    },
+    "mcc": {
+     "mean": 0.813,
+     "sd": 0.097
+    },
+    "roc_auc": {
+     "mean": 0.953,
+     "sd": 0.046
+    },
+    "sensitivity": {
+     "mean": 0.868,
+     "sd": 0.127
+    },
+    "specificity": {
+     "mean": 0.946,
+     "sd": 0.074
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.9,
+    "balanced_accuracy": 0.909,
+    "mcc": 0.802,
+    "sensitivity_per_class": [
+     0.949,
+     0.869
+    ],
+    "specificity_per_class": [
+     0.869,
+     0.949
+    ],
+    "cm": [
+     [
+      37,
+      2
+     ],
+     [
+      8,
+      53
+     ]
+    ],
+    "sensitivity": 0.869,
+    "specificity": 0.949,
+    "precision": 0.964,
+    "npv": 0.822,
+    "f1": 0.914,
+    "roc_auc": 0.952,
+    "pr_auc": 0.974
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.89,
+     "mcc": 0.78,
+     "sensitivity_per_class": [
+      0.857,
+      0.923
+     ],
+     "specificity_per_class": [
+      0.923,
+      0.857
+     ],
+     "cm": [
+      [
+       6,
+       1
+      ],
+      [
+       1,
+       12
+      ]
+     ],
+     "sensitivity": 0.923,
+     "specificity": 0.857,
+     "precision": 0.923,
+     "npv": 0.857,
+     "f1": 0.923,
+     "roc_auc": 0.901,
+     "pr_auc": 0.961,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.938,
+     "mcc": 0.899,
+     "sensitivity_per_class": [
+      0.875,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       0,
+       12
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.875,
+     "precision": 0.923,
+     "npv": 1.0,
+     "f1": 0.96,
+     "roc_auc": 0.979,
+     "pr_auc": 0.987,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.917,
+     "mcc": 0.816,
+     "sensitivity_per_class": [
+      1.0,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.8,
+     "f1": 0.909,
+     "roc_auc": 0.906,
+     "pr_auc": 0.956,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.8,
+     "balanced_accuracy": 0.833,
+     "mcc": 0.667,
+     "sensitivity_per_class": [
+      1.0,
+      0.667
+     ],
+     "specificity_per_class": [
+      0.667,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "sensitivity": 0.667,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.667,
+     "f1": 0.8,
+     "roc_auc": 0.979,
+     "pr_auc": 0.988,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.958,
+     "mcc": 0.903,
+     "sensitivity_per_class": [
+      1.0,
+      0.917
+     ],
+     "specificity_per_class": [
+      0.917,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "sensitivity": 0.917,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.889,
+     "f1": 0.957,
+     "roc_auc": 1.0,
+     "pr_auc": 1.0,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 10
+   },
+   "seconds": 1.3
+  },
+  "kapsid_lamin | kfold5_per_sel | rf": {
+   "model": "rf",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.9,
+     "sd": 0.071
+    },
+    "balanced_accuracy": {
+     "mean": 0.902,
+     "sd": 0.055
+    },
+    "mcc": {
+     "mean": 0.812,
+     "sd": 0.119
+    },
+    "roc_auc": {
+     "mean": 0.956,
+     "sd": 0.051
+    },
+    "sensitivity": {
+     "mean": 0.883,
+     "sd": 0.139
+    },
+    "specificity": {
+     "mean": 0.921,
+     "sd": 0.072
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.9,
+    "balanced_accuracy": 0.904,
+    "mcc": 0.796,
+    "sensitivity_per_class": [
+     0.923,
+     0.885
+    ],
+    "specificity_per_class": [
+     0.885,
+     0.923
+    ],
+    "cm": [
+     [
+      36,
+      3
+     ],
+     [
+      7,
+      54
+     ]
+    ],
+    "sensitivity": 0.885,
+    "specificity": 0.923,
+    "precision": 0.947,
+    "npv": 0.837,
+    "f1": 0.915,
+    "roc_auc": 0.949,
+    "pr_auc": 0.975
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.929,
+     "mcc": 0.892,
+     "sensitivity_per_class": [
+      0.857,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.857
+     ],
+     "cm": [
+      [
+       6,
+       1
+      ],
+      [
+       0,
+       13
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.857,
+     "precision": 0.929,
+     "npv": 1.0,
+     "f1": 0.963,
+     "roc_auc": 1.0,
+     "pr_auc": 1.0,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.938,
+     "mcc": 0.899,
+     "sensitivity_per_class": [
+      0.875,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       0,
+       12
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.875,
+     "precision": 0.923,
+     "npv": 1.0,
+     "f1": 0.96,
+     "roc_auc": 0.99,
+     "pr_auc": 0.994,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.854,
+     "mcc": 0.698,
+     "sensitivity_per_class": [
+      0.875,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 0.875,
+     "precision": 0.909,
+     "npv": 0.778,
+     "f1": 0.87,
+     "roc_auc": 0.896,
+     "pr_auc": 0.954,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.8,
+     "balanced_accuracy": 0.833,
+     "mcc": 0.667,
+     "sensitivity_per_class": [
+      1.0,
+      0.667
+     ],
+     "specificity_per_class": [
+      0.667,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "sensitivity": 0.667,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.667,
+     "f1": 0.8,
+     "roc_auc": 0.906,
+     "pr_auc": 0.96,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.958,
+     "mcc": 0.903,
+     "sensitivity_per_class": [
+      1.0,
+      0.917
+     ],
+     "specificity_per_class": [
+      0.917,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "sensitivity": 0.917,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.889,
+     "f1": 0.957,
+     "roc_auc": 0.99,
+     "pr_auc": 0.994,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+   },
+   "seconds": 60.1
+  },
+  "kapsid_lamin | kfold5_per_sel | svm": {
+   "model": "svm",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.83,
+     "sd": 0.045
+    },
+    "balanced_accuracy": {
+     "mean": 0.824,
+     "sd": 0.049
+    },
+    "mcc": {
+     "mean": 0.665,
+     "sd": 0.096
+    },
+    "roc_auc": {
+     "mean": 0.918,
+     "sd": 0.042
+    },
+    "sensitivity": {
+     "mean": 0.835,
+     "sd": 0.133
+    },
+    "specificity": {
+     "mean": 0.814,
+     "sd": 0.162
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.83,
+    "balanced_accuracy": 0.828,
+    "mcc": 0.649,
+    "sensitivity_per_class": [
+     0.821,
+     0.836
+    ],
+    "specificity_per_class": [
+     0.836,
+     0.821
+    ],
+    "cm": [
+     [
+      32,
+      7
+     ],
+     [
+      10,
+      51
+     ]
+    ],
+    "sensitivity": 0.836,
+    "specificity": 0.821,
+    "precision": 0.879,
+    "npv": 0.762,
+    "f1": 0.857,
+    "roc_auc": 0.905,
+    "pr_auc": 0.942
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.8,
+     "balanced_accuracy": 0.747,
+     "mcc": 0.545,
+     "sensitivity_per_class": [
+      0.571,
+      0.923
+     ],
+     "specificity_per_class": [
+      0.923,
+      0.571
+     ],
+     "cm": [
+      [
+       4,
+       3
+      ],
+      [
+       1,
+       12
+      ]
+     ],
+     "sensitivity": 0.923,
+     "specificity": 0.571,
+     "precision": 0.8,
+     "npv": 0.8,
+     "f1": 0.857,
+     "roc_auc": 0.967,
+     "pr_auc": 0.986,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": 0.1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.875,
+     "mcc": 0.802,
+     "sensitivity_per_class": [
+      0.75,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.75
+     ],
+     "cm": [
+      [
+       6,
+       2
+      ],
+      [
+       0,
+       12
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.75,
+     "precision": 0.857,
+     "npv": 1.0,
+     "f1": 0.923,
+     "roc_auc": 0.927,
+     "pr_auc": 0.939,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.854,
+     "mcc": 0.698,
+     "sensitivity_per_class": [
+      0.875,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 0.875,
+     "precision": 0.909,
+     "npv": 0.778,
+     "f1": 0.87,
+     "roc_auc": 0.938,
+     "pr_auc": 0.966,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.8,
+     "balanced_accuracy": 0.833,
+     "mcc": 0.667,
+     "sensitivity_per_class": [
+      1.0,
+      0.667
+     ],
+     "specificity_per_class": [
+      0.667,
+      1.0
+     ],
+     "cm": [
+      [
+       8,
+       0
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "sensitivity": 0.667,
+     "specificity": 1.0,
+     "precision": 1.0,
+     "npv": 0.667,
+     "f1": 0.8,
+     "roc_auc": 0.854,
+     "pr_auc": 0.933,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.8,
+     "balanced_accuracy": 0.812,
+     "mcc": 0.612,
+     "sensitivity_per_class": [
+      0.875,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 0.875,
+     "precision": 0.9,
+     "npv": 0.7,
+     "f1": 0.818,
+     "roc_auc": 0.906,
+     "pr_auc": 0.935,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": 0.1
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 10,
+    "clf__gamma": "scale"
+   },
+   "seconds": 1.5
+  },
+  "lamin | per_percobaan | logreg": {
+   "model": "logreg",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.449,
+     "sd": 0.073
+    },
+    "balanced_accuracy": {
+     "mean": 0.359,
+     "sd": 0.031
+    },
+    "mcc": {
+     "mean": -0.359,
+     "sd": 0.067
+    },
+    "roc_auc": {
+     "mean": 0.187,
+     "sd": 0.154
+    },
+    "sensitivity": {
+     "mean": 0.718,
+     "sd": 0.061
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.43,
+    "balanced_accuracy": 0.352,
+    "mcc": -0.375,
+    "sensitivity_per_class": [
+     0.0,
+     0.705
+    ],
+    "specificity_per_class": [
+     0.705,
+     0.0
+    ],
+    "cm": [
+     [
+      0,
+      39
+     ],
+     [
+      18,
+      43
+     ]
+    ],
+    "sensitivity": 0.705,
+    "specificity": 0.0,
+    "precision": 0.524,
+    "npv": 0.0,
+    "f1": 0.601,
+    "roc_auc": 0.23,
+    "pr_auc": 0.516
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 0.5,
+     "balanced_accuracy": 0.381,
+     "mcc": -0.311,
+     "sensitivity_per_class": [
+      0.0,
+      0.762
+     ],
+     "specificity_per_class": [
+      0.762,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       11
+      ],
+      [
+       5,
+       16
+      ]
+     ],
+     "sensitivity": 0.762,
+     "specificity": 0.0,
+     "precision": 0.593,
+     "npv": 0.0,
+     "f1": 0.667,
+     "roc_auc": 0.078,
+     "pr_auc": 0.506,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__C": 0.01
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.397,
+     "balanced_accuracy": 0.338,
+     "mcc": -0.407,
+     "sensitivity_per_class": [
+      0.0,
+      0.675
+     ],
+     "specificity_per_class": [
+      0.675,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       28
+      ],
+      [
+       13,
+       27
+      ]
+     ],
+     "sensitivity": 0.675,
+     "specificity": 0.0,
+     "precision": 0.491,
+     "npv": 0.0,
+     "f1": 0.568,
+     "roc_auc": 0.296,
+     "pr_auc": 0.554,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__C": 0.01
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 0.01
+   },
+   "seconds": 0.5
+  },
+  "lamin | per_percobaan | rf": {
+   "model": "rf",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.553,
+     "sd": 0.013
+    },
+    "balanced_accuracy": {
+     "mean": 0.446,
+     "sd": 0.024
+    },
+    "mcc": {
+     "mean": -0.206,
+     "sd": 0.038
+    },
+    "roc_auc": {
+     "mean": 0.28,
+     "sd": 0.072
+    },
+    "sensitivity": {
+     "mean": 0.891,
+     "sd": 0.048
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.55,
+    "balanced_accuracy": 0.451,
+    "mcc": -0.202,
+    "sensitivity_per_class": [
+     0.0,
+     0.902
+    ],
+    "specificity_per_class": [
+     0.902,
+     0.0
+    ],
+    "cm": [
+     [
+      0,
+      39
+     ],
+     [
+      6,
+      55
+     ]
+    ],
+    "sensitivity": 0.902,
+    "specificity": 0.0,
+    "precision": 0.585,
+    "npv": 0.0,
+    "f1": 0.71,
+    "roc_auc": 0.39,
+    "pr_auc": 0.557
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 0.562,
+     "balanced_accuracy": 0.429,
+     "mcc": -0.233,
+     "sensitivity_per_class": [
+      0.0,
+      0.857
+     ],
+     "specificity_per_class": [
+      0.857,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       11
+      ],
+      [
+       3,
+       18
+      ]
+     ],
+     "sensitivity": 0.857,
+     "specificity": 0.0,
+     "precision": 0.621,
+     "npv": 0.0,
+     "f1": 0.72,
+     "roc_auc": 0.229,
+     "pr_auc": 0.545,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.544,
+     "balanced_accuracy": 0.463,
+     "mcc": -0.18,
+     "sensitivity_per_class": [
+      0.0,
+      0.925
+     ],
+     "specificity_per_class": [
+      0.925,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       28
+      ],
+      [
+       3,
+       37
+      ]
+     ],
+     "sensitivity": 0.925,
+     "specificity": 0.0,
+     "precision": 0.569,
+     "npv": 0.0,
+     "f1": 0.705,
+     "roc_auc": 0.331,
+     "pr_auc": 0.537,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 5
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 3
+   },
+   "seconds": 24.2
+  },
+  "lamin | per_percobaan | svm": {
+   "model": "svm",
+   "n_folds": 2,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.571,
+     "sd": 0.121
+    },
+    "balanced_accuracy": {
+     "mean": 0.456,
+     "sd": 0.062
+    },
+    "mcc": {
+     "mean": -0.142,
+     "sd": 0.2
+    },
+    "roc_auc": {
+     "mean": 0.194,
+     "sd": 0.06
+    },
+    "sensitivity": {
+     "mean": 0.912,
+     "sd": 0.124
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.54,
+    "balanced_accuracy": 0.443,
+    "mcc": -0.219,
+    "sensitivity_per_class": [
+     0.0,
+     0.885
+    ],
+    "specificity_per_class": [
+     0.885,
+     0.0
+    ],
+    "cm": [
+     [
+      0,
+      39
+     ],
+     [
+      7,
+      54
+     ]
+    ],
+    "sensitivity": 0.885,
+    "specificity": 0.0,
+    "precision": 0.581,
+    "npv": 0.0,
+    "f1": 0.701,
+    "roc_auc": 0.241,
+    "pr_auc": 0.511
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 32,
+     "accuracy": 0.656,
+     "balanced_accuracy": 0.5,
+     "mcc": 0.0,
+     "sensitivity_per_class": [
+      0.0,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       21
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.0,
+     "precision": 0.656,
+     "npv": null,
+     "f1": 0.792,
+     "roc_auc": 0.152,
+     "pr_auc": 0.499,
+     "n_train": 68,
+     "test_group": "1G",
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": 0.1
+     }
+    },
+    {
+     "n": 68,
+     "accuracy": 0.485,
+     "balanced_accuracy": 0.412,
+     "mcc": -0.283,
+     "sensitivity_per_class": [
+      0.0,
+      0.825
+     ],
+     "specificity_per_class": [
+      0.825,
+      0.0
+     ],
+     "cm": [
+      [
+       0,
+       28
+      ],
+      [
+       7,
+       33
+      ]
+     ],
+     "sensitivity": 0.825,
+     "specificity": 0.0,
+     "precision": 0.541,
+     "npv": 0.0,
+     "f1": 0.653,
+     "roc_auc": 0.237,
+     "pr_auc": 0.509,
+     "n_train": 32,
+     "test_group": "S3B",
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 1,
+    "clf__gamma": 0.1
+   },
+   "seconds": 0.6
+  },
+  "lamin | kfold5_per_sel | logreg": {
+   "model": "logreg",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.53,
+     "sd": 0.076
+    },
+    "balanced_accuracy": {
+     "mean": 0.54,
+     "sd": 0.058
+    },
+    "mcc": {
+     "mean": 0.078,
+     "sd": 0.116
+    },
+    "roc_auc": {
+     "mean": 0.613,
+     "sd": 0.125
+    },
+    "sensitivity": {
+     "mean": 0.491,
+     "sd": 0.151
+    },
+    "specificity": {
+     "mean": 0.589,
+     "sd": 0.055
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.53,
+    "balanced_accuracy": 0.541,
+    "mcc": 0.08,
+    "sensitivity_per_class": [
+     0.59,
+     0.492
+    ],
+    "specificity_per_class": [
+     0.492,
+     0.59
+    ],
+    "cm": [
+     [
+      23,
+      16
+     ],
+     [
+      31,
+      30
+     ]
+    ],
+    "sensitivity": 0.492,
+    "specificity": 0.59,
+    "precision": 0.652,
+    "npv": 0.426,
+    "f1": 0.561,
+    "roc_auc": 0.61,
+    "pr_auc": 0.75
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.55,
+     "balanced_accuracy": 0.555,
+     "mcc": 0.105,
+     "sensitivity_per_class": [
+      0.571,
+      0.538
+     ],
+     "specificity_per_class": [
+      0.538,
+      0.571
+     ],
+     "cm": [
+      [
+       4,
+       3
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "sensitivity": 0.538,
+     "specificity": 0.571,
+     "precision": 0.7,
+     "npv": 0.4,
+     "f1": 0.609,
+     "roc_auc": 0.692,
+     "pr_auc": 0.858,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 0.01
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.6,
+     "balanced_accuracy": 0.583,
+     "mcc": 0.167,
+     "sensitivity_per_class": [
+      0.5,
+      0.667
+     ],
+     "specificity_per_class": [
+      0.667,
+      0.5
+     ],
+     "cm": [
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "sensitivity": 0.667,
+     "specificity": 0.5,
+     "precision": 0.667,
+     "npv": 0.5,
+     "f1": 0.667,
+     "roc_auc": 0.552,
+     "pr_auc": 0.73,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.45,
+     "balanced_accuracy": 0.479,
+     "mcc": -0.043,
+     "sensitivity_per_class": [
+      0.625,
+      0.333
+     ],
+     "specificity_per_class": [
+      0.333,
+      0.625
+     ],
+     "cm": [
+      [
+       5,
+       3
+      ],
+      [
+       8,
+       4
+      ]
+     ],
+     "sensitivity": 0.333,
+     "specificity": 0.625,
+     "precision": 0.571,
+     "npv": 0.385,
+     "f1": 0.421,
+     "roc_auc": 0.427,
+     "pr_auc": 0.675,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 0.01
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.45,
+     "balanced_accuracy": 0.479,
+     "mcc": -0.043,
+     "sensitivity_per_class": [
+      0.625,
+      0.333
+     ],
+     "specificity_per_class": [
+      0.333,
+      0.625
+     ],
+     "cm": [
+      [
+       5,
+       3
+      ],
+      [
+       8,
+       4
+      ]
+     ],
+     "sensitivity": 0.333,
+     "specificity": 0.625,
+     "precision": 0.571,
+     "npv": 0.385,
+     "f1": 0.421,
+     "roc_auc": 0.656,
+     "pr_auc": 0.774,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 0.01
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.6,
+     "balanced_accuracy": 0.604,
+     "mcc": 0.204,
+     "sensitivity_per_class": [
+      0.625,
+      0.583
+     ],
+     "specificity_per_class": [
+      0.583,
+      0.625
+     ],
+     "cm": [
+      [
+       5,
+       3
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "sensitivity": 0.583,
+     "specificity": 0.625,
+     "precision": 0.7,
+     "npv": 0.5,
+     "f1": 0.636,
+     "roc_auc": 0.74,
+     "pr_auc": 0.863,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 0.01
+   },
+   "seconds": 1.3
+  },
+  "lamin | kfold5_per_sel | rf": {
+   "model": "rf",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.73,
+     "sd": 0.115
+    },
+    "balanced_accuracy": {
+     "mean": 0.728,
+     "sd": 0.12
+    },
+    "mcc": {
+     "mean": 0.455,
+     "sd": 0.237
+    },
+    "roc_auc": {
+     "mean": 0.799,
+     "sd": 0.089
+    },
+    "sensitivity": {
+     "mean": 0.721,
+     "sd": 0.153
+    },
+    "specificity": {
+     "mean": 0.736,
+     "sd": 0.183
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.73,
+    "balanced_accuracy": 0.732,
+    "mcc": 0.455,
+    "sensitivity_per_class": [
+     0.744,
+     0.721
+    ],
+    "specificity_per_class": [
+     0.721,
+     0.744
+    ],
+    "cm": [
+     [
+      29,
+      10
+     ],
+     [
+      17,
+      44
+     ]
+    ],
+    "sensitivity": 0.721,
+    "specificity": 0.744,
+    "precision": 0.815,
+    "npv": 0.63,
+    "f1": 0.765,
+    "roc_auc": 0.784,
+    "pr_auc": 0.884
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.65,
+     "balanced_accuracy": 0.599,
+     "mcc": 0.206,
+     "sensitivity_per_class": [
+      0.429,
+      0.769
+     ],
+     "specificity_per_class": [
+      0.769,
+      0.429
+     ],
+     "cm": [
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       10
+      ]
+     ],
+     "sensitivity": 0.769,
+     "specificity": 0.429,
+     "precision": 0.714,
+     "npv": 0.5,
+     "f1": 0.741,
+     "roc_auc": 0.868,
+     "pr_auc": 0.942,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.75,
+     "balanced_accuracy": 0.75,
+     "mcc": 0.492,
+     "sensitivity_per_class": [
+      0.75,
+      0.75
+     ],
+     "specificity_per_class": [
+      0.75,
+      0.75
+     ],
+     "cm": [
+      [
+       6,
+       2
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "sensitivity": 0.75,
+     "specificity": 0.75,
+     "precision": 0.818,
+     "npv": 0.667,
+     "f1": 0.783,
+     "roc_auc": 0.76,
+     "pr_auc": 0.868,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 5
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.6,
+     "balanced_accuracy": 0.625,
+     "mcc": 0.25,
+     "sensitivity_per_class": [
+      0.75,
+      0.5
+     ],
+     "specificity_per_class": [
+      0.5,
+      0.75
+     ],
+     "cm": [
+      [
+       6,
+       2
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "sensitivity": 0.5,
+     "specificity": 0.75,
+     "precision": 0.75,
+     "npv": 0.5,
+     "f1": 0.6,
+     "roc_auc": 0.719,
+     "pr_auc": 0.832,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": 5,
+      "clf__min_samples_leaf": 3
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.896,
+     "mcc": 0.792,
+     "sensitivity_per_class": [
+      0.875,
+      0.917
+     ],
+     "specificity_per_class": [
+      0.917,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "sensitivity": 0.917,
+     "specificity": 0.875,
+     "precision": 0.917,
+     "npv": 0.875,
+     "f1": 0.917,
+     "roc_auc": 0.917,
+     "pr_auc": 0.962,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": 5,
+      "clf__min_samples_leaf": 1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.75,
+     "balanced_accuracy": 0.771,
+     "mcc": 0.533,
+     "sensitivity_per_class": [
+      0.875,
+      0.667
+     ],
+     "specificity_per_class": [
+      0.667,
+      0.875
+     ],
+     "cm": [
+      [
+       7,
+       1
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "sensitivity": 0.667,
+     "specificity": 0.875,
+     "precision": 0.889,
+     "npv": 0.636,
+     "f1": 0.762,
+     "roc_auc": 0.729,
+     "pr_auc": 0.873,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 5
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 5
+   },
+   "seconds": 62.1
+  },
+  "lamin | kfold5_per_sel | svm": {
+   "model": "svm",
+   "n_folds": 5,
+   "per_fold_mean_sd": {
+    "accuracy": {
+     "mean": 0.73,
+     "sd": 0.115
+    },
+    "balanced_accuracy": {
+     "mean": 0.713,
+     "sd": 0.107
+    },
+    "mcc": {
+     "mean": 0.443,
+     "sd": 0.235
+    },
+    "roc_auc": {
+     "mean": 0.79,
+     "sd": 0.061
+    },
+    "sensitivity": {
+     "mean": 0.786,
+     "sd": 0.164
+    },
+    "specificity": {
+     "mean": 0.639,
+     "sd": 0.11
+    }
+   },
+   "pooled": {
+    "n": 100,
+    "accuracy": 0.73,
+    "balanced_accuracy": 0.714,
+    "mcc": 0.43,
+    "sensitivity_per_class": [
+     0.641,
+     0.787
+    ],
+    "specificity_per_class": [
+     0.787,
+     0.641
+    ],
+    "cm": [
+     [
+      25,
+      14
+     ],
+     [
+      13,
+      48
+     ]
+    ],
+    "sensitivity": 0.787,
+    "specificity": 0.641,
+    "precision": 0.774,
+    "npv": 0.658,
+    "f1": 0.78,
+    "roc_auc": 0.79,
+    "pr_auc": 0.861
+   },
+   "ci95_pooled": {},
+   "folds": [
+    {
+     "n": 20,
+     "accuracy": 0.75,
+     "balanced_accuracy": 0.709,
+     "mcc": 0.435,
+     "sensitivity_per_class": [
+      0.571,
+      0.846
+     ],
+     "specificity_per_class": [
+      0.846,
+      0.571
+     ],
+     "cm": [
+      [
+       4,
+       3
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "sensitivity": 0.846,
+     "specificity": 0.571,
+     "precision": 0.786,
+     "npv": 0.667,
+     "f1": 0.815,
+     "roc_auc": 0.813,
+     "pr_auc": 0.917,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": 0.1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.8,
+     "balanced_accuracy": 0.792,
+     "mcc": 0.583,
+     "sensitivity_per_class": [
+      0.75,
+      0.833
+     ],
+     "specificity_per_class": [
+      0.833,
+      0.75
+     ],
+     "cm": [
+      [
+       6,
+       2
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "sensitivity": 0.833,
+     "specificity": 0.75,
+     "precision": 0.833,
+     "npv": 0.75,
+     "f1": 0.833,
+     "roc_auc": 0.792,
+     "pr_auc": 0.839,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.55,
+     "balanced_accuracy": 0.542,
+     "mcc": 0.082,
+     "sensitivity_per_class": [
+      0.5,
+      0.583
+     ],
+     "specificity_per_class": [
+      0.583,
+      0.5
+     ],
+     "cm": [
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "sensitivity": 0.583,
+     "specificity": 0.5,
+     "precision": 0.636,
+     "npv": 0.444,
+     "f1": 0.609,
+     "roc_auc": 0.698,
+     "pr_auc": 0.85,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": 0.1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.812,
+     "mcc": 0.707,
+     "sensitivity_per_class": [
+      0.625,
+      1.0
+     ],
+     "specificity_per_class": [
+      1.0,
+      0.625
+     ],
+     "cm": [
+      [
+       5,
+       3
+      ],
+      [
+       0,
+       12
+      ]
+     ],
+     "sensitivity": 1.0,
+     "specificity": 0.625,
+     "precision": 0.8,
+     "npv": 1.0,
+     "f1": 0.889,
+     "roc_auc": 0.865,
+     "pr_auc": 0.916,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 1,
+      "clf__gamma": 0.1
+     }
+    },
+    {
+     "n": 20,
+     "accuracy": 0.7,
+     "balanced_accuracy": 0.708,
+     "mcc": 0.408,
+     "sensitivity_per_class": [
+      0.75,
+      0.667
+     ],
+     "specificity_per_class": [
+      0.667,
+      0.75
+     ],
+     "cm": [
+      [
+       6,
+       2
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "sensitivity": 0.667,
+     "specificity": 0.75,
+     "precision": 0.8,
+     "npv": 0.6,
+     "f1": 0.727,
+     "roc_auc": 0.781,
+     "pr_auc": 0.881,
+     "n_train": 80,
+     "test_group": null,
+     "best_params": {
+      "clf__C": 10,
+      "clf__gamma": "scale"
+     }
+    }
+   ],
+   "most_common_params": {
+    "clf__C": 10,
+    "clf__gamma": "scale"
+   },
+   "seconds": 1.5
+  }
+ }
+}
