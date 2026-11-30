@@ -1,27 +1,249 @@
-\chapter{TINJAUAN PUSTAKA}\label{pustaka}
-% Guideline: landasan teori matematika/sains dasar + state-of-the-art penelitian sejenis.
-% Only cite verified entries in refs.bib (\cite{key}); sources should preferably be <= 20 years old.
+% Dikonversi otomatis dari Google Docs (tab t.52i0hsyuxxgi) dengan scripts/gdoc_tab_to_latex.py.
+% Sejak konversi, revisi bab ini dilakukan di file .tex ini (docs/PANDUAN-GDOCS.md).
+\chapter{TINJAUAN PUSTAKA}\label{tinjauan-pustaka}
 
-\section{Tinjauan Pustaka}\label{tinjauan-pustaka}
-% Penelitian terdahulu: apa yang sudah dilakukan, hasilnya, dan apa yang perlu diteliti lebih lanjut.
-[ISI NANTI]
+\section{Tinjauan Pustaka}\label{tinjauan-pustaka-terdahulu}
+
+Penelitian terdahulu yang berkaitan dengan skripsi ini dikelompokkan menjadi tiga. Kelompok pertama adalah analisis sel berbasis fitur citra dan \textit{machine learning} di luar konteks HIV, yang metodenya paling dekat dengan penelitian ini. Kelompok kedua adalah pemanfaatan pencitraan dan pembelajaran mesin dalam riset HIV. Kelompok ketiga adalah penelitian pemilik dataset yang dipakai dalam skripsi ini. Setelah ketiga kelompok tersebut, dibahas keandalan evaluasi model dan posisi penelitian ini terhadap penelitian terdahulu.
+
+\subsection{Fitur Citra dan \textit{Machine Learning} pada Analisis Sel}\label{fitur-citra-dan-machine-learning-pada-analisis-sel}
+
+Blasi dkk. \cite{blasi2016labelfree} memprediksi fase siklus sel dari citra \textit{brightfield} dan \textit{darkfield} hasil \textit{imaging flow cytometry} (IFC) tanpa pewarna fluoresen. Fitur citra diekstraksi dari kedua kanal tersebut, lalu dipakai untuk melatih model \textit{machine learning} dengan label acuan dari pewarnaan fluoresen. Penulisnya menyatakan bahwa metode ini dapat diterapkan pada platform mikroskopi lain dengan syarat label acuan diukur pada platform mikroskopi yang sama. Syarat tersebut penting bagi skripsi ini, karena data dari alat yang berbeda tidak digabungkan ke dalam satu model.
+
+Hennig dkk. \cite{hennig2017ifcml} menyusun alur analisis terbuka untuk data IFC, yaitu dari citra ke ekstraksi fitur dengan CellProfiler lalu ke klasifikasi dengan \textit{machine learning}. Dalam pendahuluannya disebutkan bahwa analisis data IFC sering dilakukan secara sangat manual dan subjektif dengan \textit{gating} konvensional, sehingga sulit diperbesar skalanya, dan strategi analisis yang berbeda dapat menghasilkan kesimpulan yang bertentangan. Kasus yang dipakai adalah siklus sel, bukan infeksi virus.
+
+Eulenberg dkk. \cite{eulenberg2017deep} memakai \textit{convolutional neural network} dan reduksi dimensi nirlinear untuk merekonstruksi siklus sel Jurkat dari citra IFC. % CEK (mahasiswa): angka "enam kali" dicocokkan ke Eulenberg dkk. (2017).
+Galat prediksinya enam kali lebih kecil daripada pendekatan \textit{boosting} yang memakai fitur citra, dan sel mati terpisah dengan sendirinya tanpa label. Kelemahan pendekatan ini bagi penelitian yang menekankan aspek fisis adalah fitur yang dipelajari jaringan tidak dapat ditafsirkan sebagai besaran fisis tertentu. Doan dkk. \cite{doan2020leukemia} memakai \textit{deep learning} atas citra \textit{brightfield} dan \textit{darkfield} untuk mengenali sel leukemia limfoblastik akut tanpa penanda dengan akurasi lebih dari 88\%% CEK (mahasiswa): angka 88% dicocokkan ke Doan dkk. (2020).
+, dan menyebut cara konvensional sebagai proses yang memerlukan banyak antibodi serta \textit{gating} manual yang melelahkan.
+
+Shetab Boushehri dkk. \cite{shetab2023scifai} mengembangkan scifAI, kerangka terbuka untuk praproses, rekayasa fitur, dan \textit{machine learning} yang dapat dijelaskan (\textit{explainable}) pada data IFC. Kerangka tersebut diuji pada dataset sinaps imunologis sel T berisi lebih dari 2,8 juta citra, yaitu dataset Essig yang juga dipakai dalam skripsi ini \cite{essig2022dataset}. Sasaran penelitian tersebut adalah sinaps imunologis dan respons terhadap antibodi, bukan kondisi sel pada infeksi HIV.
+
+% CEK (mahasiswa): Lippeveld dkk. (2020) dan Chandrasekaran dkk. (2021) belum dibaca; kalimat sengaja umum.
+Pendekatan serupa juga dipakai untuk mengklasifikasi jenis sel darah putih tanpa pewarna \cite{lippeveld2020wbc}. Secara umum, alur analisis sel berbasis citra terdiri atas segmentasi, ekstraksi fitur, normalisasi, dan penanganan efek \textit{batch} sebelum klasifikasi \cite{caicedo2017profiling,chandrasekaran2021profiling}. Seluruh penelitian dalam kelompok ini menunjukkan bahwa fitur citra yang terukur dapat membedakan keadaan sel, tetapi belum ada yang menerapkannya pada kondisi sel T CD4 dalam infeksi HIV.
+
+\subsection{Analisis Citra dalam Riset HIV}\label{analisis-citra-dalam-riset-hiv}
+
+Elfimov dkk. \cite{elfimov2025ifchiv} meninjau pemakaian IFC dalam riset HIV. Penerapan yang didaftarkan dalam tinjauan tersebut berupa perangkat berbasis aturan di perangkat lunak IDEAS, misalnya \textit{spot counting wizard}, \textit{nuclear localization wizard}, serta berbagai \textit{mask} ambang dan kolokalisasi. Contoh pemakaian \textit{machine learning} yang disebut dalam tinjauan itu justru berasal dari luar riset HIV. Dengan demikian, pada riset HIV, data IFC masih dianalisis terutama dengan aturan yang ditetapkan pengguna, bukan dengan pengklasifikasi yang belajar dari data.
+
+Shao dkk. \cite{shao2024hivtarget} memakai \textit{deep learning} (StarDist) untuk menghitung sel sasaran HIV yang memiliki penanda CD3, CD4, dan CCR5 pada jaringan kulup. Akurasinya setara dengan penghitungan manual dan lebih baik daripada metode ambang piksel. Penulisnya menyebut penghitungan manual sebagai baku emas, tetapi melelahkan dan rawan bias operator. Tugas dalam penelitian tersebut adalah menghitung dan menyegmentasi sel, bukan mengklasifikasi kondisi sel. % CEK (mahasiswa): Rey dkk. (2021) belum dibaca.
+Rey dkk. \cite{rey2021temnet} mengklasifikasi morfologi virion HIV-1 pada citra mikroskop elektron transmisi dengan \textit{deep learning}; objek yang diklasifikasi adalah virion, bukan sel, dan modalitasnya bukan mikroskopi optik.
+
+\subsection{Penelitian Sumber Data}\label{penelitian-sumber-data}
+
+Ananth dkk. \cite{ananth2024spatial} memetakan tahap pascamasuk HIV-1 pada sel T CD4 istirahat dengan mikroskopi fluoresensi, termasuk letak kapsid terhadap inti, CPSF6, dan sintesis DNA virus (EdU). % CEK (mahasiswa): kutipan "an arbitrary threshold of 35" dicocokkan ke Ananth dkk. (2024).
+Titik kapsid pada setiap irisan-z dikurasi secara manual di Fiji, dan penulisnya menyebut salah satu ambang yang dipakai sebagai \textit{an arbitrary threshold of 35}. Penelitian tersebut tidak membangun klasifikasi otomatis per sel. Data citranya tersedia sebagai dataset heiDATA \cite{ananth2024dataset}.
+
+Lu dkk. \cite{lu2021latency} menapis 1.806 senyawa % CEK (mahasiswa): angka 1.806 dicocokkan ke Lu dkk. (2021).
+ terhadap fluktuasi ekspresi gen pada sirkuit gen HIV minimal di sel Jurkat dengan mikroskopi fluoresensi \textit{time-lapse}, dan menemukan senyawa yang mendorong sel ke keadaan laten. Sasaran penelitian tersebut adalah menemukan senyawa, bukan membangun pengklasifikasi kondisi sel, sehingga tidak ada evaluasi klasifikasi seperti sensitivitas, spesifisitas, atau AUC lintas \textit{plate}. Datanya tersedia di Illinois Data Bank \cite{lu2022dataset}. Dataset ketiga, Essig, berasal dari penelitian Shetab Boushehri dkk. yang telah dibahas pada II.1.1.
+
+\subsection{Keandalan Evaluasi dan Posisi Penelitian}\label{keandalan-evaluasi-dan-posisi-penelitian}
+
+Kinerja model \textit{machine learning} dapat terlihat lebih baik daripada kenyataannya bila terjadi kebocoran data (\textit{data leakage}), misalnya ketika data latih dan data uji berasal dari kelompok percobaan yang sama. Kapoor dan Narayanan \cite{kapoor2023leakage} menunjukkan bahwa kebocoran semacam ini banyak ditemukan dalam penelitian ilmiah berbasis \textit{machine learning} dan membuat hasilnya terlalu optimistis. Pada data yang berstruktur, misalnya per percobaan, donor, atau \textit{plate}, pembagian data latih dan uji perlu mengikuti struktur tersebut \cite{roberts2017cv}.
+
+Dari ketiga kelompok penelitian di atas, analisis sel dengan fitur citra dan \textit{machine learning} sudah mapan, tetapi belum diterapkan pada kondisi sel T CD4 dalam infeksi HIV. Sebaliknya, analisis citra dalam riset HIV masih berbasis aturan atau kurasi manual, dan penelitian HIV yang memakai pembelajaran mesin menyasar tugas lain, yaitu menghitung sel atau mengklasifikasi virion. Celah yang diisi skripsi ini adalah klasifikasi kondisi sel T CD4 pada infeksi HIV dari citra mikroskopi optik secara otomatis, dengan fitur yang dapat dijelaskan secara fisis, dan dengan validasi pada kelompok percobaan yang tidak dipakai untuk melatih model.
+
+Karena belum ada penelitian terdahulu yang mengerjakan tugas yang sama pada dataset yang sama, penelitian ini tidak mengklaim lebih akurat daripada penelitian lain. Pembandingan kinerja dilakukan di dalam penelitian ini sendiri, yaitu antarmodel dan antarskema validasi. Ringkasan penelitian terdahulu disajikan pada Tabel~\ref{tab:II-1}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Ringkasan penelitian terdahulu}\label{tab:II-1}
+\footnotesize\setstretch{1.0}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash\hsize=0.85\hsize}X|>{\raggedright\arraybackslash\hsize=1.0\hsize}X|>{\raggedright\arraybackslash\hsize=0.95\hsize}X|>{\raggedright\arraybackslash\hsize=0.95\hsize}X|>{\raggedright\arraybackslash\hsize=1.25\hsize}X|}
+\hline
+\textbf{Peneliti} & \textbf{Objek dan data} & \textbf{Metode} & \textbf{Hasil utama} & \textbf{Keterbatasan terhadap penelitian ini} \\ \hline
+Blasi dkk. (2016) \cite{blasi2016labelfree} & Siklus sel, IFC \textit{brightfield} dan \textit{darkfield} & Fitur citra + \textit{machine learning} & Fase siklus sel terprediksi tanpa pewarna & Bukan infeksi virus; berlaku bila label diukur pada platform yang sama \\ \hline
+Hennig dkk. (2017) \cite{hennig2017ifcml} & Siklus sel, IFC & CellProfiler + \textit{machine learning} & Alur analisis IFC terbuka & Bukan infeksi HIV \\ \hline
+Eulenberg dkk. (2017) \cite{eulenberg2017deep} & Siklus sel Jurkat, IFC & \textit{Convolutional neural network} & Galat 6 kali lebih kecil daripada \textit{boosting} atas fitur & Fitur tidak dapat ditafsirkan secara fisis; bukan HIV \\ \hline
+Doan dkk. (2020) \cite{doan2020leukemia} & Leukemia limfoblastik akut, IFC & \textit{Deep learning} & Akurasi lebih dari 88\% tanpa penanda & Penyakit berbeda; tidak ada kondisi laten atau ditekan \\ \hline
+Shetab Boushehri dkk. (2023) \cite{shetab2023scifai} & Sinaps imunologis sel T, IFC (dataset Essig) & Rekayasa fitur + \textit{explainable} \textit{machine learning} & Kerangka scifAI & Sasaran sinaps imunologis, bukan infeksi HIV \\ \hline
+Elfimov dkk. (2025) \cite{elfimov2025ifchiv} & Tinjauan IFC dalam riset HIV & Perangkat berbasis aturan (IDEAS) & Daftar penerapan IFC pada HIV & Belum ada pengklasifikasi kondisi sel berbasis \textit{machine learning} \\ \hline
+Shao dkk. (2024) \cite{shao2024hivtarget} & Sel sasaran HIV di jaringan & \textit{Deep learning} (StarDist) & Hitungan setara penghitungan manual & Menghitung sel, bukan mengklasifikasi kondisi sel \\ \hline
+Ananth dkk. (2024) \cite{ananth2024spatial} & Sel T CD4 istirahat terpapar HIV-1, mikroskopi fluoresensi & Kurasi titik kapsid manual & Peta tahap pascamasuk HIV-1 & Manual; tidak ada klasifikasi otomatis per sel \\ \hline
+Lu dkk. (2021) \cite{lu2021latency} & Sirkuit gen HIV di sel Jurkat, \textit{time-lapse} GFP & Penapisan senyawa atas fluktuasi ekspresi & Senyawa pendorong latensi & Tidak membangun atau mengevaluasi pengklasifikasi \\ \hline
+Penelitian ini & Tiga dataset citra: heiDATA, Essig, Illinois & Fitur fisis citra + \textit{machine learning} klasik & Dibahas di Bab IV & Kelas antardataset tidak dapat digabung dalam satu model \\ \hline
+\end{tabularx}
+\end{table}
 
 \section{Dasar Teori}\label{dasar-teori}
 
-\subsection{Sel T CD4 dan Infeksi HIV}
-[ISI NANTI]
+\subsection{Sel T CD4 dan Infeksi HIV}\label{sel-t-cd4-dan-infeksi-hiv}
 
-\subsection{\textit{Imaging Flow Cytometry}}
-[ISI NANTI]
+Sel T CD4 adalah limfosit yang mengoordinasi respons imun adaptif. Ciri utama perjalanan infeksi HIV adalah berkurangnya jumlah sel T CD4 secara bertahap, sehingga sistem imun melemah hingga tahap AIDS \cite{deeks2015hiv}. HIV-1 masuk ke sel melalui ikatan protein selubung virus pada reseptor CD4 dan koreseptor CCR5 atau CXCR4. Setelah selubung virus melebur dengan membran sel, kapsid dilepaskan ke sitoplasma. Di dalam kapsid, RNA virus ditranskripsi balik menjadi DNA, lalu DNA tersebut masuk ke inti dan diintegrasikan ke genom sel sebagai provirus \cite{engelman2012structural}. Kapsid HIV-1 tersusun atas protein CA dan berbentuk kerucut \cite{briggs2006core}. Ukurannya jauh di bawah batas resolusi mikroskop optik, sehingga pada citra fluoresensi kapsid tampak sebagai titik terang (lihat II.2.2).
 
-\subsection{Morfometri dan Fitur Bio-Optik Sel}
-[ISI NANTI]
+Setelah provirus terintegrasi, sel dapat berada dalam beberapa kondisi. Pada infeksi produktif, gen virus diekspresikan dan virion baru dihasilkan. Pada infeksi laten, provirus ada di dalam genom tetapi tidak atau jarang diekspresikan. Sel laten ini membentuk reservoir yang bertahan walaupun pasien menjalani terapi antiretroviral \cite{finzi1997reservoir,siliciano2011latency}. Ekspresi gen HIV dari promotor LTR berfluktuasi secara stokastik, dan umpan balik positif protein Tat dapat memperbesar fluktuasi tersebut sehingga sel dengan genom yang sama dapat berada pada keadaan ekspresi yang berbeda \cite{weinberger2005stochastic}. Ekspresi tersebut juga dapat dipicu atau ditekan oleh senyawa dari luar \cite{lu2021latency}. Dalam skripsi ini, kondisi sel yang diklasifikasi adalah hidup atau mati, tidak terinfeksi atau terinfeksi, serta aktif, laten, atau ditekan; definisi operasional tiap kelas dijelaskan di Bab III.
 
-\subsection{\textit{Machine Learning} untuk Klasifikasi Citra}
-[ISI NANTI]
+Infeksi HIV juga menyebabkan kematian sel T CD4. Doitsh dkk. \cite{doitsh2014pyroptosis} menunjukkan bahwa sebagian besar sel T CD4 yang mati di jaringan limfoid tidak terinfeksi secara produktif dan mati melalui piroptosis. Mekanisme kematian lain adalah apoptosis \cite{cummins2010apoptosis}. Secara morfologi, sel apoptosis mengecil, kromatinnya memadat, intinya terfragmentasi, membrannya menggelembung, lalu sel pecah menjadi badan apoptotik \cite{elmore2007apoptosis}. Komite nomenklatur kematian sel menyarankan kriteria seperti hilangnya keutuhan membran plasma dan fragmentasi sel untuk menyatakan sel telah mati \cite{kroemer2009classification}. Perubahan bentuk dan struktur internal tersebut menjadi dasar fisis mengapa sel hidup dan sel mati dapat dibedakan dari citra \textit{brightfield}.
 
-\subsection{\textit{Explainable AI} (Grad-CAM)}
-[ISI NANTI]
+Inti sel dibatasi oleh selubung inti. Di bawah membran dalam selubung inti terdapat lamina inti, yaitu jaring protein lamin yang menopang bentuk dan sifat mekanis inti \cite{dechat2008lamins}. Lamin B1 adalah salah satu komponen lamina tersebut. Pada citra fluoresensi, pewarnaan Lamin B1 menandai batas inti sehingga dapat dipakai untuk menyegmentasi inti dan mengukur bentuknya.
 
-\subsection{Metrik Evaluasi}
-[ISI NANTI]
+\subsection{Pembentukan Citra Optik Sel}\label{pembentukan-citra-optik-sel}
+
+Fluoresensi adalah proses ketika molekul fluorofor menyerap foton pada panjang gelombang eksitasi lalu memancarkan foton pada panjang gelombang yang lebih panjang. Selisih panjang gelombang ini memungkinkan cahaya eksitasi dan cahaya emisi dipisahkan dengan filter optik. Karena fluorofor dapat diikatkan secara spesifik pada molekul tertentu, misalnya melalui antibodi atau protein fluoresen seperti GFP, mikroskopi fluoresensi menampilkan letak molekul yang diamati dengan kontras tinggi terhadap latar gelap \cite{lichtman2005fluorescence}. Pada mikroskop \textit{widefield}, seluruh medan pandang disinari dan cahaya dari luar bidang fokus ikut terekam. Mikroskop konfokal memakai lubang jarum (\textit{pinhole}) untuk menolak cahaya dari luar bidang fokus, sehingga sampel dapat dicitrakan per irisan optik dan disusun menjadi \textit{z-stack} \cite{pawley2006handbook}. Sebuah \textit{z-stack} dapat diringkas menjadi satu citra dua dimensi dengan proyeksi intensitas maksimum (\textit{maximum intensity projection}, MIP):
+
+\begin{equation}\label{eq:II-1}
+I_{\mathrm{MIP}}(x,y) = \max_{z} I(x,y,z)
+\end{equation}
+
+\noindent dengan $I(x, y, z)$ adalah intensitas pada posisi lateral $(x, y)$ dan irisan ke-$z$.
+
+Akibat difraksi, cahaya dari sebuah sumber titik tidak terfokus menjadi titik, melainkan menjadi pola cakram Airy yang disebut \textit{point spread function} (PSF). Dua sumber titik masih dapat dibedakan bila jaraknya tidak kurang dari batas Rayleigh \cite{born1999principles}:
+
+\begin{equation}\label{eq:II-2}
+d = \frac{0{,}61\,\lambda}{\mathrm{NA}}
+\end{equation}
+
+\noindent dengan $d$ adalah jarak pisah minimum (m), $\lambda$ adalah panjang gelombang cahaya emisi (m), dan NA adalah \textit{numerical aperture} objektif (tanpa satuan). Untuk $\lambda = 520$~nm dan NA~=~1,4, nilai $d$ sekitar 0,23 \textmu{}m. Objek yang jauh lebih kecil dari $d$, seperti kapsid HIV-1, tampak sebagai satu bercak berukuran PSF. Akibatnya, satu titik terang dapat berasal dari satu kapsid atau beberapa kapsid yang berdekatan, sehingga jumlah titik merupakan batas bawah jumlah kapsid. Agar detail sebesar $d$ terekam, ukuran piksel pada sampel sebaiknya tidak lebih dari setengah $d$ \cite{pawley2006handbook}.
+
+Dalam rezim linear, yaitu tanpa saturasi detektor dan tanpa pemudaran (\textit{photobleaching}) yang berat, intensitas fluoresensi sebanding dengan jumlah fluorofor, intensitas eksitasi, dan efisiensi deteksi. Pengukuran intensitas dipengaruhi oleh latar, derau, penyinaran yang tidak merata, saturasi, dan pemudaran. Oleh karena itu, intensitas hanya dapat dibandingkan secara kuantitatif bila kondisi akuisisi sama \cite{waters2009accuracy}. Konsekuensinya bagi skripsi ini, fitur intensitas lebih rentan terhadap perbedaan antarpercobaan dibandingkan fitur bentuk.
+
+Pada citra \textit{brightfield}, sel disinari cahaya transmisi tanpa pewarna. Sel yang tidak diwarnai hampir transparan, sehingga serapan cahayanya kecil. Kontras terutama berasal dari perbedaan indeks bias antara bagian sel dan medium di sekitarnya, yang menggeser fase cahaya dan tampak sebagai perbedaan intensitas akibat pembiasan dan sedikit pergeseran fokus. Struktur internal sel yang berubah, misalnya ketika sel mati, mengubah pola kontras ini \textbf{[ISI: pustaka kontras \textit{brightfield}, misalnya Murphy dan Davidson, \textit{Fundamentals of Light Microscopy and Electronic Imaging} (2012); verifikasi]}.
+
+\textit{Imaging flow cytometry} menggabungkan laju pengukuran \textit{flow cytometry} dengan pencitraan. Sel dialirkan satu per satu melewati objektif, dan untuk setiap sel direkam beberapa kanal sekaligus, yaitu \textit{brightfield}, \textit{darkfield} (hamburan samping), dan beberapa kanal fluoresensi \cite{basiji2007ifc,barteneva2012ifc}. \textit{Flow cytometry} konvensional hanya menghasilkan nilai intensitas per sel tanpa citra, sedangkan mikroskopi biasa menghasilkan citra dengan laju yang jauh lebih rendah. IFC menghasilkan citra untuk ribuan sel sehingga cocok dianalisis dengan metode otomatis \cite{doan2018ifc}. Pada mikroskopi fluoresensi \textit{time-lapse}, sel yang sama dicitrakan berulang kali sehingga perubahan intensitas reporter, misalnya GFP yang diekspresikan dari promotor HIV, dapat diikuti terhadap waktu \cite{lu2021latency}.
+
+\subsection{Segmentasi Citra Sel}\label{segmentasi-citra-sel}
+
+Segmentasi adalah proses memisahkan objek, misalnya sel atau inti, dari latar citra. Metode segmentasi sel berkembang dari pengambangan intensitas sederhana hingga metode berbasis model dan pembelajaran mesin \cite{meijering2012segmentation}. Metode pengambangan Otsu memilih ambang $t$ yang memaksimumkan varians antarkelas antara piksel latar dan piksel objek \cite{otsu1979threshold}:
+
+\begin{equation}\label{eq:II-3}
+\sigma_B^2(t) = \omega_0(t)\,\omega_1(t)\,\left[\mu_0(t) - \mu_1(t)\right]^2
+\end{equation}
+
+\noindent dengan $\omega _{0}$ dan $\omega _{1}$ adalah proporsi piksel di bawah dan di atas ambang, sedangkan $\mu _{0}$ dan $\mu _{1}$ adalah intensitas rata-rata kedua kelompok piksel tersebut. Inti atau sel yang bersentuhan dapat dipisahkan dengan transformasi \textit{watershed}, yang memperlakukan citra sebagai permukaan topografi dan membagi wilayahnya berdasarkan cekungan \cite{vincent1991watershed}. Bila diterapkan pada transformasi jarak dari \textit{mask} biner, \textit{watershed} memisahkan objek bulat yang saling menempel.
+
+Titik terang berukuran kecil, seperti kapsid, dideteksi dengan operator \textit{Laplacian of Gaussian} (LoG). Citra $I$ dihaluskan dengan fungsi Gauss bersimpangan baku $\sigma$, lalu Laplacian dari hasilnya dikalikan $\sigma ^{2}$ agar tanggapan pada berbagai skala dapat dibandingkan \cite{lindeberg1998scale}:
+
+\begin{equation}\label{eq:II-4}
+\nabla^2_{\mathrm{norm}} L(x,y;\sigma) = \sigma^2 \left( \frac{\partial^2 L}{\partial x^2} + \frac{\partial^2 L}{\partial y^2} \right), \quad L = G_\sigma * I
+\end{equation}
+
+Sebuah titik terdeteksi pada posisi dan skala tempat nilai tersebut mencapai ekstrem, dengan jari-jari titik sekitar $\sqrt{2}\ \sigma$. Kemampuan detektor titik sangat bergantung pada rasio sinyal-derau: makin redup titik terhadap derau latar, makin sulit titik dibedakan dari derau \cite{smal2010spot}. Pada citra \textit{time-lapse}, objek yang terdeteksi di setiap bingkai perlu dihubungkan antarbingkai agar lintasan setiap sel dapat diperoleh \cite{jaqaman2008tracking}.
+
+\subsection{Fitur Fisis Citra Sel}\label{fitur-fisis-citra-sel}
+
+Fitur adalah besaran terukur yang dihitung dari citra setiap sel. Dalam skripsi ini, fitur dikelompokkan menjadi fitur bentuk (morfometri), fitur intensitas, fitur tekstur, fitur titik kapsid, dan fitur lintasan intensitas GFP. Perangkat lunak seperti CellProfiler \cite{carpenter2006cellprofiler} dan pustaka scikit-image \cite{vanderwalt2014skimage} menyediakan perhitungan sebagian besar fitur ini.
+
+Fitur bentuk dihitung dari \textit{mask} biner objek. Luas $A$ adalah jumlah piksel dalam \textit{mask} dikalikan luas satu piksel, dan keliling $P$ adalah panjang batas \textit{mask}. Dari keduanya dihitung sirkularitas, sedangkan soliditas membandingkan luas objek dengan luas \textit{convex hull}-nya, yaitu poligon cembung terkecil yang memuat objek \cite{pincus2007shape}:
+
+\begin{equation}\label{eq:II-5}
+C = \frac{4\pi A}{P^2}, \qquad S = \frac{A}{A_{\mathrm{hull}}}
+\end{equation}
+
+Sirkularitas bernilai 1 untuk lingkaran dan turun bila objek memanjang atau tepinya kasar, sedangkan soliditas turun bila objek berlekuk. Sumbu mayor $a$ dan sumbu minor $b$ diperoleh dari nilai eigen $\lambda_1 \geq \lambda_2$ matriks kovarians posisi piksel dalam \textit{mask}, yaitu $a = 4\sqrt{\lambda_1}$ dan $b = 4\sqrt{\lambda_2}$, dan eksentrisitas dihitung sebagai
+
+\begin{equation}\label{eq:II-6}
+e = \sqrt{1 - \frac{\lambda_2}{\lambda_1}}
+\end{equation}
+
+\noindent yang bernilai 0 untuk lingkaran dan mendekati 1 untuk objek yang sangat memanjang.
+
+Fitur intensitas meliputi rerata, simpangan baku, nilai maksimum, dan jumlah intensitas piksel di dalam \textit{mask}. Rasio intensitas tepi terhadap bagian tengah objek menggambarkan sebaran sinyal, misalnya sinyal lamina yang terkonsentrasi di tepi inti. Sesuai uraian II.2.2, fitur intensitas bergantung pada kondisi akuisisi \cite{waters2009accuracy}.
+
+Fitur tekstur menggambarkan pola tingkat keabuan di dalam objek. Matriks ko-okurensi tingkat keabuan (\textit{gray-level co-occurrence matrix}, GLCM) $P(i, j)$ menyatakan peluang sebuah piksel bernilai $i$ bertetangga dengan piksel bernilai $j$ pada jarak dan arah tertentu. Dari matriks tersebut dihitung, antara lain, kontras, homogenitas, dan energi \cite{haralick1973textural}:
+
+\begin{equation}\label{eq:II-7}
+\begin{gathered}
+\mathrm{Kontras} = \sum_{i,j} P(i,j)\,(i-j)^2, \qquad \mathrm{Homogenitas} = \sum_{i,j} \frac{P(i,j)}{1+(i-j)^2},\\
+\mathrm{Energi} = \sqrt{\sum_{i,j} P(i,j)^2}, \qquad \mathrm{Korelasi} = \sum_{i,j} \frac{(i-\mu_i)(j-\mu_j)\,P(i,j)}{\sigma_i\,\sigma_j}
+\end{gathered}
+\end{equation}
+
+\noindent dengan $\mu_i, \mu_j$ dan $\sigma_i, \sigma_j$ adalah rerata dan simpangan baku tingkat keabuan menurut baris dan kolom matriks $P$. Tekstur yang kasar memberi kontras tinggi, sedangkan tekstur halus dan seragam memberi homogenitas dan energi tinggi. Korelasi mengukur seberapa linear hubungan tingkat keabuan piksel yang bertetangga. Selain itu, dalam penelitian ini dipakai gradien RMS sebagai ukuran banyaknya perubahan kecerahan yang tajam di dalam sel:
+
+\begin{equation}\label{eq:II-8}
+G_{\mathrm{RMS}} = \sqrt{\frac{1}{N} \sum_{(x,y)\in M} \left[ \left(\frac{\partial I}{\partial x}\right)^2 + \left(\frac{\partial I}{\partial y}\right)^2 \right]}
+\end{equation}
+
+\noindent dengan $M$ adalah \textit{mask} sel dan $N$ adalah jumlah pikselnya. Pada citra \textit{brightfield}, isi sel yang terfragmentasi menghasilkan banyak batas indeks bias kecil sehingga nilai $G_{\mathrm{RMS}}$ cenderung lebih besar.
+
+Fitur titik kapsid dihitung dari kanal fluoresensi yang menandai protein kapsid virus, yaitu jumlah titik kapsid di dalam \textit{mask} inti dan di cincin sekitar inti. Fitur lintasan intensitas GFP dihitung dari citra \textit{time-lapse}. Setiap sel menghasilkan deret intensitas reporter $I(t_k)$ dengan $k = 1, \ldots, T$, sehingga fiturnya berupa statistik deret waktu, yaitu rerata dan simpangan baku intensitas, intensitas awal dan akhir (rerata empat bingkai pertama dan empat bingkai terakhir), rasio intensitas akhir terhadap awal, kemiringan regresi linear terhadap waktu (satuan intensitas per jam), simpangan baku residu setelah tren linear dihapus, koefisien variasi, dan autokorelasi lag satu dari residu:
+
+\begin{equation}\label{eq:II-9}
+\mathrm{CV} = \frac{\sigma_I}{\bar{I}}, \qquad \rho_1 = \frac{\sum_k (r_k - \bar{r})(r_{k+1} - \bar{r}')}{(T-1)\,\sigma_r\,\sigma_{r'}}
+\end{equation}
+
+\noindent dengan $\sigma _{I}$ dan $\bar{I}$ adalah simpangan baku dan rerata intensitas, $r_{k}$ adalah sisa terhadap garis tren, dan $T$ adalah jumlah bingkai. Koefisien variasi mengukur besar fluktuasi relatif, sedangkan autokorelasi $\rho _{1}$ mengukur seberapa lama fluktuasi bertahan. Kedua besaran ini berkaitan dengan fluktuasi stokastik ekspresi gen HIV yang dijelaskan pada II.2.1 \cite{weinberger2005stochastic}.
+
+Kemiringan dan rasio intensitas akhir terhadap awal dapat ditafsirkan dengan model sederhana dinamika reporter. Bila reporter diproduksi dengan laju $k_{\mathrm{p}}$ dan terdegradasi atau terencerkan oleh pembelahan sel dengan konstanta laju $\gamma$, perubahan intensitasnya terhadap waktu memenuhi \textbf{[ISI: pustaka model produksi--degradasi, misalnya Alon, \textit{An Introduction to Systems Biology}; verifikasi]}
+\begin{equation}\label{eq:reporter}
+\frac{dI}{dt} = k_{\mathrm{p}} - \gamma I
+\end{equation}
+\noindent dengan $I$ adalah intensitas reporter (satuan intensitas sembarang), $k_{\mathrm{p}}$ adalah laju produksi (satuan intensitas per jam), dan $\gamma$ adalah konstanta laju degradasi dan pengenceran (per jam). Kemiringan lintasan yang positif berarti produksi melebihi degradasi, kemiringan negatif berarti degradasi melebihi produksi, dan intensitas mendekati nilai tunak $k_{\mathrm{p}}/\gamma$ bila keduanya seimbang. Dengan demikian, perlakuan yang mengaktifkan atau menekan ekspresi gen HIV tampak sebagai perubahan tanda dan besar kemiringan lintasan. Rincian rumus seluruh fitur yang dipakai disajikan di Bab III dan Lampiran A.
+
+\subsection{\textit{Machine Learning} untuk Klasifikasi}\label{machine-learning-untuk-klasifikasi}
+
+Klasifikasi terawasi adalah proses mempelajari fungsi $f$ yang memetakan vektor fitur $\mathbf{x}$ ke label kelas $y$ dari sekumpulan contoh berlabel. Sebelum dipakai, setiap fitur distandardisasi menjadi $z = (x - \mu)/\sigma$, dengan $\mu$ dan $\sigma$ dihitung hanya dari data latih. Model yang terlalu sederhana memiliki bias tinggi, sedangkan model yang terlalu rumit memiliki varians tinggi dan cenderung menghafal data latih \cite{hastie2009elements,james2013islr}. Penelitian ini memakai \textit{machine learning} klasik atas fitur yang dirumuskan secara eksplisit, bukan \textit{deep learning}, agar setiap keputusan model dapat dikaitkan dengan besaran fisis citra dan karena jumlah sel berlabel terbatas.
+
+Regresi logistik memodelkan peluang sebuah sel termasuk kelas positif sebagai fungsi sigmoid dari kombinasi linear fitur \cite{cox1958logistic,hastie2009elements}:
+
+\begin{equation}\label{eq:II-10}
+p(y=1 \mid \mathbf{x}) = \frac{1}{1 + \exp\left[-(\beta_0 + \boldsymbol{\beta}^{\mathsf{T}}\mathbf{x})\right]}
+\end{equation}
+
+\noindent dengan $\beta _{0}$ dan $\beta$ adalah koefisien yang ditaksir dari data latih. Untuk lebih dari dua kelas, fungsi sigmoid diganti dengan fungsi \textit{softmax}. Besar dan tanda koefisien menunjukkan arah pengaruh setiap fitur terhadap peluang kelas.
+
+\textit{Random forest} adalah kumpulan pohon keputusan. Setiap pohon dilatih pada sampel \textit{bootstrap} dari data latih, dan pada setiap percabangan hanya sebagian fitur yang dipilih secara acak sebagai calon pemisah. Prediksi akhir ditentukan dengan suara terbanyak dari seluruh pohon \cite{breiman2001rf}. Percabangan dipilih untuk menurunkan ketidakmurnian simpul, misalnya indeks Gini
+
+\begin{equation}\label{eq:II-11}
+G = 1 - \sum_{c=1}^{K} p_c^2
+\end{equation}
+
+\noindent dengan $p_{c}$ adalah proporsi sampel kelas $c$ pada simpul dan $K$ adalah jumlah kelas. Pengacakan sampel dan fitur membuat pohon-pohon tersebut berbeda satu sama lain sehingga varians prediksi gabungannya lebih kecil daripada varians satu pohon.
+
+\textit{Support vector machine} (SVM) mencari bidang pemisah yang memaksimumkan margin antara dua kelas. Pada versi margin lunak, kesalahan klasifikasi diizinkan dengan penalti $C$ \cite{cortes1995svm}:
+
+\begin{equation}\label{eq:II-12}
+\begin{aligned}
+&\min_{\mathbf{w},b,\xi} \; \frac{1}{2}\lVert\mathbf{w}\rVert^2 + C\sum_{i=1}^{n}\xi_i\\
+&\text{dengan} \quad y_i\left(\mathbf{w}^{\mathsf{T}}\phi(\mathbf{x}_i) + b\right) \ge 1 - \xi_i,\; \xi_i \ge 0
+\end{aligned}
+\end{equation}
+
+\noindent dengan $\phi$ adalah pemetaan fitur yang dihitung secara tidak langsung melalui fungsi kernel, misalnya kernel basis radial. Nilai $C$ dan parameter kernel adalah hiperparameter yang harus dipilih dari data latih.
+
+Kepentingan setiap fitur dapat diukur dengan permutasi: nilai satu fitur pada data uji diacak, lalu penurunan kinerja model dicatat. Makin besar penurunannya, makin penting fitur tersebut bagi model \cite{breiman2001rf}. Altmann dkk. \cite{altmann2010permutation} memakai permutasi label untuk memperoleh distribusi nol dari nilai kepentingan, sehingga dapat diuji apakah kepentingan sebuah fitur lebih besar daripada yang diharapkan secara kebetulan.
+
+\subsection{Validasi Model}\label{validasi-model}
+
+Untuk menilai kemampuan model pada data baru, data dibagi menjadi data latih, data validasi, dan data uji. Pada validasi silang \textit{k-fold}, data dibagi menjadi $k$ bagian; model dilatih pada $k - 1$ bagian dan diuji pada satu bagian sisanya, lalu proses diulang hingga setiap bagian pernah menjadi data uji \cite{james2013islr}. Taksiran kinerjanya adalah rata-rata dari $k$ pengujian:
+
+\begin{equation}\label{eq:II-13}
+\mathrm{CV}_{(k)} = \frac{1}{k}\sum_{j=1}^{k} m_j
+\end{equation}
+
+\noindent dengan $m_{j}$ adalah nilai metrik pada bagian uji ke-$j$. Bila hiperparameter dipilih berdasarkan kinerja pada data yang sama dengan data uji, taksiran kinerja menjadi bias ke atas. Oleh karena itu, pemilihan hiperparameter dilakukan di dalam data latih saja melalui validasi silang bersarang (\textit{nested cross-validation}) \cite{varma2006bias}.
+
+Pada data biologis, sel-sel dari percobaan, donor, atau \textit{plate} yang sama cenderung lebih mirip satu sama lain daripada sel dari kelompok lain, karena dipengaruhi kondisi preparasi dan akuisisi yang sama. Perbedaan sistematis antarkelompok ini disebut efek \textit{batch} \cite{leek2010batch}. Bila sel dari satu kelompok tersebar di data latih dan data uji, model dapat mengenali ciri kelompok dan bukan ciri kondisi sel, sehingga kinerjanya terlalu optimistis \cite{kapoor2023leakage}. Validasi silang berkelompok mengatasi hal ini dengan menempatkan seluruh sel dari satu kelompok pada bagian yang sama, misalnya dengan skema \textit{leave-one-group-out} \cite{roberts2017cv}.
+
+Untuk memeriksa apakah kinerja model lebih baik daripada kebetulan, dapat dilakukan uji permutasi: label kelas diacak, model dilatih dan diuji ulang berkali-kali, lalu kinerja model asli dibandingkan dengan sebaran kinerja dari label acak. Prinsip permutasi label yang sama dipakai Altmann dkk. untuk menguji kepentingan fitur \cite{altmann2010permutation}. Ketidakpastian sebuah metrik dapat dinyatakan dengan selang kepercayaan \textit{bootstrap}, yaitu dengan mengambil sampel ulang data uji dengan pengembalian dan menghitung metrik pada setiap sampel ulang \cite{efron1993bootstrap}.
+
+\subsection{Metrik Evaluasi}\label{metrik-evaluasi}
+
+Hasil klasifikasi biner dirangkum dalam matriks konfusi yang berisi jumlah positif benar (TP), negatif benar (TN), positif palsu (FP), dan negatif palsu (FN). Kelas positif adalah kondisi yang ingin dideteksi, misalnya sel terinfeksi atau sel mati. Sensitivitas dan spesifisitas menyatakan proporsi sel positif dan sel negatif yang dikenali dengan benar \cite{altman1994sensitivity}:
+
+\begin{equation}\label{eq:II-14}
+\mathrm{Sensitivitas} = \frac{TP}{TP + FN}, \qquad \mathrm{Spesifisitas} = \frac{TN}{TN + FP}
+\end{equation}
+
+Kedua metrik ini menjawab langsung berapa sel positif yang terlewat (FN) dan berapa sel negatif yang salah dianggap positif (FP), dan keduanya tidak bergantung pada proporsi kelas.
+
+Akurasi, yaitu proporsi seluruh prediksi yang benar, dapat menyesatkan bila jumlah sel antarkelas timpang. \textit{Balanced accuracy} mengatasi hal ini dengan merata-ratakan sensitivitas dan spesifisitas, atau merata-ratakan \textit{recall} setiap kelas pada klasifikasi multikelas \cite{brodersen2010balanced}. Koefisien korelasi Matthews (MCC) memakai keempat sel matriks konfusi dan bernilai antara $-1$ dan $+1$, dengan 0 berarti setara tebakan acak \cite{chicco2020mcc}:
+
+\begin{equation}\label{eq:II-15}
+\mathrm{MCC} = \frac{TP\cdot TN - FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}
+\end{equation}
+
+\noindent Chicco dan Jurman menunjukkan bahwa MCC lebih informatif daripada skor F1 dan akurasi, karena F1 tidak memperhitungkan TN. Untuk klasifikasi lebih dari dua kelas, MCC dihitung dengan bentuk umumnya yang memakai seluruh matriks konfusi $K \times K$ dan tetap bernilai 0 untuk tebakan acak \textbf{[ISI: pustaka MCC multikelas, misalnya Gorodkin (2004); verifikasi]}.
+
+Metrik di atas dihitung pada satu ambang keputusan. Kurva \textit{receiver operating characteristic} (ROC) menggambarkan pasangan laju positif benar dan laju positif palsu untuk semua ambang, dan luas di bawah kurvanya (AUC) sama dengan peluang sebuah sel positif yang dipilih acak diberi skor lebih tinggi daripada sel negatif yang dipilih acak \cite{fawcett2006roc}. Nilai AUC 0,5 berarti setara tebakan acak. Pada klasifikasi multikelas, AUC dihitung untuk setiap kelas terhadap gabungan kelas lainnya (\textit{one-vs-rest}), lalu dirata-ratakan tanpa pembobotan sehingga diperoleh AUC makro \cite{fawcett2006roc}. Pada data dengan kelas positif yang jarang, kurva \textit{precision-recall} lebih informatif, tetapi garis dasarnya sama dengan proporsi kelas positif sehingga nilainya tidak dapat dibandingkan langsung antardataset dengan proporsi kelas yang berbeda \cite{saito2015prc}.
+
+Kesesuaian dua pelabelan pada sel yang sama, misalnya label pewarna dan label ahli, diukur dengan kappa Cohen, yang mengoreksi kesesuaian yang terjadi karena kebetulan \textbf{[ISI: pustaka kappa, misalnya Cohen (1960); verifikasi]}:
+\begin{equation}\label{eq:kappa}
+\kappa = \frac{p_o - p_e}{1 - p_e}
+\end{equation}
+\noindent dengan $p_o$ adalah proporsi sel dengan label yang sama dan $p_e$ adalah proporsi kesamaan yang diharapkan secara kebetulan dari sebaran label masing-masing. Nilai $\kappa = 1$ berarti kesesuaian sempurna dan $\kappa = 0$ berarti setara kebetulan.
+
+Besar perbedaan sebuah fitur antara dua kelas, tanpa melibatkan model, dinyatakan dengan ukuran efek Cohen's $d$ \textbf{[ISI: pustaka ukuran efek, misalnya Cohen (1988); verifikasi]}:
+\begin{equation}\label{eq:cohen-d}
+d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\mathrm{gab}}}, \qquad s_{\mathrm{gab}} = \sqrt{\frac{(n_1 - 1)\,s_1^2 + (n_2 - 1)\,s_2^2}{n_1 + n_2 - 2}}
+\end{equation}
+\noindent dengan $\bar{x}_1$ dan $\bar{x}_2$ adalah rerata fitur pada kedua kelas, $s_1$ dan $s_2$ adalah simpangan bakunya, serta $n_1$ dan $n_2$ adalah jumlah sel pada setiap kelas. Nilai $|d|$ sekitar 0,2, 0,5, dan 0,8 lazim disebut efek kecil, sedang, dan besar.

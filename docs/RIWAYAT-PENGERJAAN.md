@@ -855,3 +855,12 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   intensitas GFP"; Batasan 6 (proyeksi z / lintasan); contoh Blasi ganda dihapus; "CD4+" -> "CD4". Compile manual (pdflatex+bibtex+
   makeindex; latexmk butuh Perl yang tidak terpasang): 30 hlm, 0 error. **Menunggu mahasiswa:** cek "sel T CD4 memori" (Essig) ke paper
   Shetab Boushehri dkk.; judul Indonesia "Sel CD4" -> "Sel T CD4" saat surat ganti judul.
+- 2026-11-30 (lanjutan): **Bab II dikonversi ke LaTeX** (`thesis/bab2-tinjauan-pustaka.tex`; tab Docs Bab II dibekukan) dengan
+  `scripts/gdoc_tab_to_latex.py` yang diperluas (persamaan -> equation + label eq:II-n, tabel -> tabularx, gambar -> figure dari URL
+  repo, rujukan "Tabel/Gambar/Persamaan X.n" -> \ref karena template menomori 2.1/(2.3), simbol Yunani/subskrip -> math).
+  Revisi tinjauan (semua nomor disetujui): fitur lintasan GFP lengkap 9 fitur (awal/akhir 4 bingkai, kemiringan per jam, sd residu);
+  kategori "titik kapsid" & "lintasan intensitas GFP"; AUC makro one-vs-rest + MCC multikelas; rujukan "Bab III dan Lampiran A";
+  persamaan baru dI/dt = k_p - gamma*I, korelasi GLCM, kappa Cohen, Cohen's d; kalimat "negatif palsu lebih merugikan" dihapus;
+  tanda [ISI: pustaka] untuk brightfield (Murphy & Davidson), model reporter (Alon), MCC multikelas (Gorodkin), kappa (Cohen 1960),
+  d (Cohen 1988) — semua wajib diverifikasi mahasiswa; komentar % CEK untuk angka Eulenberg/Doan/Lu/Ananth dan 3 paper belum dibaca.
+  packages.tex + array,tabularx. Compile 51 hlm, 0 error (sisa: ref fig:III-2 menunggu Bab III).
