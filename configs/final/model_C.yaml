@@ -21,6 +21,6 @@ permutation: {n: 100, model: logreg}   # fast model; RF/SVM x 100 permutations x
 importance: {n_repeats: 10, max_test: 3000}
 notes:
   - "Semua sel sumur kontrol dari ke-7 plate (pilot B8 dibatasi 20 sel per sumur)."
-  - "Lintasan intensitas berasal dari analisis citra penulis (NIS Elements); ekstraksi sendiri pada sumur kontrol yang tersedia cocok dengan lintasan penulis (r = 0,985, results/illinois-own)."
+  - "Lintasan intensitas berasal dari analisis citra penulis (NIS Elements); ekstraksi sendiri dari citra mentah sumur demo K16 (DiversitySet3 Plate2, 404 lintasan) cocok dengan rata-rata sumur penulis (r = 0,985, results/pilot-illinois/demo)."
   - "Fitur N_* (lintasan noise penulis) tidak dipakai karena membawa rata-rata sumur (kebocoran)."
   - "SVM dilatih pada subsampel 6.000 sel per lipatan; uji permutasi memakai regresi logistik."

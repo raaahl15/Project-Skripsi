@@ -136,7 +136,7 @@ def table_latex(tbl, caption, label) -> str:
         cells = []
         for c in r["tableCells"]:
             txt = " ".join(para_latex(x["paragraph"]) for x in c["content"] if "paragraph" in x).strip()
-            cells.append(r"\textbf{%s}" % txt if ri == 0 and txt else txt)
+            cells.append(r"\textbf{%s}" % txt if ri == 0 and txt and not txt.startswith(r"\textbf{") else txt)
         L.append(" & ".join(cells) + r" \\ \hline")
     L += [r"\end{tabularx}", r"\end{table}", ""]
     return "\n".join(L)

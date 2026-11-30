@@ -864,3 +864,11 @@ Tampilan visual PDF belum diperiksa (renderer PDF tidak tersedia); pengguna dimi
   tanda [ISI: pustaka] untuk brightfield (Murphy & Davidson), model reporter (Alon), MCC multikelas (Gorodkin), kappa (Cohen 1960),
   d (Cohen 1988) — semua wajib diverifikasi mahasiswa; komentar % CEK untuk angka Eulenberg/Doan/Lu/Ananth dan 3 paper belum dibaca.
   packages.tex + array,tabularx. Compile 51 hlm, 0 error (sisa: ref fig:III-2 menunggu Bab III).
+- 2026-11-30 (lanjutan): **Bab III dikonversi ke LaTeX** (`thesis/bab3-pelaksanaan-penelitian.tex`; tab Docs dibekukan) + revisi
+  tinjauan (semua disetujui): r = 0,985 dari sumur demo K16 (results/pilot-illinois/demo), juga diperbaiki di
+  configs/final/model_C.yaml dan results/final/model_C/README.md; jumlah Essig exp3 823 (518/305), exp4 432 (273/159), total 2.173
+  (paragraf + Tabel 3.1); metrik utama III.3 = balanced accuracy + ROC AUC (target >= 0,80), MCC/sens/spes pendukung; kalimat
+  pemilihan model terbaik (MCC tertinggi, ROC AUC penentu seri; sesuai src/final/run.py); laptop dipakai untuk uji pendahuluan;
+  "9 fitur lintasan intensitas GFP" + satuan kemiringan; rujukan ke Gambar 4.3 & IV.2.2; % CEK ImageStreamX 60x & "sel T CD4 memori".
+  Parameter metode dicocokkan ke kode (grid, 200 pohon, LoG 0,08 sigma 1-3, cincin 1,5 um, soliditas 0,88, bootstrap 1000,
+  permutasi 100/200, seed 42, 413 sumur) — sesuai. Compile 61 hlm, 0 error (sisa ref fig:IV-3 menunggu Bab IV).

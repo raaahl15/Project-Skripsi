@@ -39,7 +39,7 @@ Selisih antara skema per kelompok dan *k-fold* per sel menunjukkan besar kebocor
 
 ## Catatan protokol
 - Semua sel sumur kontrol dari ke-7 plate (pilot B8 dibatasi 20 sel per sumur).
-- Lintasan intensitas berasal dari analisis citra penulis (NIS Elements); ekstraksi sendiri pada sumur kontrol yang tersedia cocok dengan lintasan penulis (r = 0,985, results/illinois-own).
+- Lintasan intensitas berasal dari analisis citra penulis (NIS Elements); ekstraksi sendiri dari citra mentah sumur demo K16 (DiversitySet3 Plate2, 404 lintasan) cocok dengan rata-rata sumur penulis (r = 0,985, results/pilot-illinois/demo).
 - Fitur N_* (lintasan noise penulis) tidak dipakai karena membawa rata-rata sumur (kebocoran).
 - SVM dilatih pada subsampel 6.000 sel per lipatan; uji permutasi memakai regresi logistik.
 - Lapisan dalam: GridSearchCV (skor balanced accuracy), berkelompok bila data latih memuat ≥ 3 kelompok.

@@ -1,33 +1,124 @@
+% Dikonversi otomatis dari Google Docs (tab t.8pos2clou1fl) dengan scripts/gdoc_tab_to_latex.py.
+% Sejak konversi, revisi bab ini dilakukan di file .tex ini (docs/PANDUAN-GDOCS.md).
 \chapter{PELAKSANAAN PENELITIAN}\label{pelaksanaan-penelitian}
-% Structure follows template-kampus/Bab3.tex. The guideline also calls this chapter
-% "Metodologi Penelitian" (alir penelitian, algoritma, setup) - confirm the title with the advisor.
 
-\section{Alat dan Bahan Penelitian}\label{alat-bahan}
-% Spesifikasi perangkat keras/lunak dan bahan (dataset) yang digunakan.
-[ISI NANTI]
+\section{Alat dan Bahan Penelitian}\label{alat-dan-bahan-penelitian}
 
-\section{Tata Laksana Penelitian}\label{tata-laksana}
-% Rangkaian logis penyelesaian masalah: langkah kerja dan/atau algoritma penelitian.
+\subsection{Alat}\label{alat}
 
-\subsection{Alur Penelitian}
-[ISI NANTI]
+Pengolahan data dan pelatihan model final dijalankan di Google Colab dengan \textit{runtime} CPU. Data mentah, tabel fitur per sel, dan model terlatih disimpan di Google Drive, sedangkan kode program, berkas konfigurasi, dan hasil evaluasi disimpan di repositori GitHub. Uji pendahuluan berskala kecil dijalankan di komputer jinjing, sedangkan seluruh run final dijalankan di Google Colab. Pembagian ini dipilih karena data Essig berukuran puluhan gigabita per percobaan, melebihi kapasitas penyimpanan dan memori komputer jinjing, dan agar setiap hasil dapat dijalankan ulang dari kode dan data yang sama.
 
-\subsection{Dataset}
-[ISI NANTI]
+Perangkat lunak yang dipakai adalah bahasa pemrograman Python dengan pustaka NumPy dan pandas untuk pengolahan data tabel, scikit-image untuk segmentasi dan ekstraksi fitur citra \cite{vanderwalt2014skimage}, tifffile dan h5py untuk membaca berkas citra TIFF dan HDF5, scikit-learn untuk \textit{machine learning} \cite{pedregosa2011sklearn}, serta Matplotlib untuk visualisasi. Versi scikit-learn (1.9.1) dan scikit-image (0.26.0) dikunci karena memengaruhi hasil, sedangkan versi pustaka lainnya dicatat secara otomatis pada setiap eksekusi.
 
-\subsection{Praproses Data}
-[ISI NANTI]
+\subsection{Bahan}\label{bahan}
 
-\subsection{Ekstraksi Fitur}
-[ISI NANTI]
+Bahan penelitian berupa data citra sekunder dari tiga repositori publik; tidak ada pengambilan citra baru. Ketiga dataset dipilih karena masing-masing memuat label kondisi sel yang berbeda, sehingga bersama-sama mencakup kondisi hidup atau mati, terinfeksi atau tidak terinfeksi, serta aktif, laten, atau ditekan. Ringkasan ketiga dataset disajikan pada Tabel~\ref{tab:III-1}.
 
-\subsection{Model Klasifikasi}
-[ISI NANTI]
+Dataset heiDATA \cite{ananth2024dataset} berasal dari penelitian Ananth dkk. \cite{ananth2024spatial} dan berisi citra mikroskopi fluoresensi konfokal sel T CD4 primer dalam keadaan istirahat yang dipaparkan pada HIV-1. Setiap citra berupa \textit{z-stack} 16 bit berukuran 512 $\times$ 512 piksel dengan ukuran piksel 0,133 \textmu{}m dan memuat kanal Lamin B1, kanal kapsid HIV-1 (CA), serta kanal lain sesuai percobaan. Dataset terdiri atas 14 bidang pandang dari beberapa percobaan dengan kondisi terpapar HIV-1 dengan Vpx (+Vpx), terpapar HIV-1 tanpa Vpx ($-$Vpx), dan kontrol tanpa virus (Mock). Hanya percobaan 1G dan S3B yang memiliki kondisi Mock sekaligus kanal kapsid, sehingga kedua percobaan tersebut yang dipakai untuk Model B. Dataset ini berlisensi CC BY 4.0.
 
-\subsection{Skema Pelatihan dan Pembagian Data}
-[ISI NANTI]
+Dataset Essig \cite{essig2022dataset} berasal dari penelitian Shetab Boushehri dkk. \cite{shetab2023scifai} dan berisi citra \textit{imaging flow cytometry} sel T CD4 memori dari donor sehat yang direkam dengan ImageStreamX Mark II pada perbesaran 60$\times$.% CEK (mahasiswa): "sel T CD4 memori" dan ImageStreamX Mark II 60x dicocokkan ke Shetab Boushehri dkk. (2023).
+ Setiap sel disimpan sebagai berkas HDF5 yang berisi citra multikanal, \textit{mask} untuk setiap kanal, dan pada sebagian sel label dari ahli (sel T hidup atau sel mati). Data terbagi dalam empat percobaan (exp1 sampai exp4) dengan donor yang berbeda. Percobaan 1 memuat 702 sel berlabel ahli (354 hidup dan 348 mati) percobaan 2 memuat 216 sel berlabel ahli (137 hidup dan 79 mati), percobaan 3 memuat 823 sel berlabel ahli (518 hidup dan 305 mati), dan percobaan 4 memuat 432 sel berlabel ahli (273 hidup dan 159 mati), sehingga seluruhnya berjumlah 2.173 sel. Dalam penelitian ini hanya kanal \textit{brightfield} yang dipakai sebagai masukan model, sedangkan kanal pewarna Live-Dead hanya dipakai untuk memeriksa label.
 
-\section{Rencana Analisis Hasil}\label{rencana-analisis}
-% Bagaimana hasil diolah sesuai tujuan: ringkasan tabel/gambar/statistik, uji perbedaan/korelasi,
-% evaluasi model dan Explainable AI.
-[ISI NANTI]
+Dataset Illinois \cite{lu2022dataset} berasal dari penelitian Lu dkk. \cite{lu2021latency} dan berisi citra mikroskopi fluoresensi \textit{widefield} \textit{time-lapse} sel Jurkat yang membawa sirkuit gen HIV minimal dengan reporter GFP. Citra direkam setiap 15 menit dengan ukuran piksel 0,646 \textmu{}m pada 7 plate yang masing-masing berisi 384 sumur. Setiap plate memiliki sumur kontrol, yaitu kolom 1 yang diberi TNF-$\alpha$ untuk memicu ekspresi gen HIV, kolom 2 dan 23 tanpa perlakuan, serta kolom 24 yang diberi alsterpaullone untuk menekan ekspresi. Dataset menyediakan lintasan intensitas GFP per sel hasil analisis citra penulisnya untuk seluruh sumur, serta citra mentah yang ukurannya ratusan gigabita per plate. Penelitian ini memakai lintasan intensitas seluruh sel pada sumur kontrol ke-7 plate, yaitu 32.253 sel pada 413 sumur. Citra mentah hanya diolah pada satu sumur demo untuk memeriksa bahwa intensitas hasil ekstraksi sendiri sesuai dengan lintasan dari penulis.
+
+\begin{table}[!htbp]
+\centering
+\caption{Ringkasan dataset penelitian}\label{tab:III-1}
+\footnotesize\setstretch{1.0}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{Dataset} & \textbf{Objek sel} & \textbf{Modalitas citra} & \textbf{Kondisi yang dipakai} & \textbf{Jumlah sel} & \textbf{Kelompok validasi} \\ \hline
+heiDATA \cite{ananth2024dataset} & Sel T CD4 primer istirahat & Mikroskopi fluoresensi konfokal, \textit{z-stack}, 0,133 \textmu{}m/piksel & Terpapar HIV-1 (+Vpx, $-$Vpx) dan Mock & 100 (percobaan 1G dan S3B) & 2 percobaan \\ \hline
+Essig \cite{essig2022dataset} & Sel T CD4 memori donor sehat & \textit{Imaging flow cytometry}, kanal \textit{brightfield} & Hidup dan mati & 2.173 berlabel ahli (exp1 702, exp2 216, exp3 823, exp4 432) & 4 percobaan, donor \\ \hline
+Illinois \cite{lu2022dataset} & Sel Jurkat dengan sirkuit gen HIV dan reporter GFP & Mikroskopi fluoresensi \textit{widefield} \textit{time-lapse}, 0,646 \textmu{}m/piksel & TNF-$\alpha$, tanpa perlakuan, alsterpaullone & 32.253 (413 sumur kontrol) & 7 plate \\ \hline
+\end{tabularx}
+\end{table}
+
+\section{Tata Laksana Penelitian}\label{tata-laksana-penelitian}
+
+\subsection{Alur Penelitian}\label{alur-penelitian}
+
+Penelitian dilaksanakan melalui tahapan studi pustaka, pemilihan dataset, praproses dan segmentasi citra, ekstraksi fitur fisis, penetapan kelas, pelatihan dan validasi model, evaluasi dan tafsiran fisis, serta penulisan. Diagram alir tahapan tersebut disajikan pada Gambar~\ref{fig:III-1}.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.70\textwidth]{alur-penelitian.png}
+\caption{Diagram alir penelitian}\label{fig:III-1}
+\end{figure}
+
+Klasifikasi kondisi sel disusun sebagai kerangka bertingkat yang terdiri atas tiga model (Gambar~\ref{fig:III-2}). Pada tahap pertama, Model A membedakan sel hidup dan sel mati dari citra \textit{brightfield}. Sel hidup diteruskan ke tahap kedua, yaitu Model B yang membedakan sel tidak terinfeksi dan sel terinfeksi dari citra fluoresensi kapsid. Sel terinfeksi diteruskan ke tahap ketiga, yaitu Model C yang membedakan keadaan ekspresi gen HIV menjadi aktif, laten, atau ditekan dari lintasan intensitas reporter GFP. Dengan demikian, kerangka ini menghasilkan lima keluaran akhir: mati, tidak terinfeksi, aktif, laten, dan ditekan.
+
+Setiap dataset hanya memuat label untuk satu tahap. Oleh karena itu, setiap model dilatih dan diuji di dalam datasetnya sendiri. Sebelum ketiga tahap tersebut terdapat tahap pengarah yang mengirim citra ke model yang sesuai berdasarkan modalitasnya. Pada pemeriksaan awal, asal dataset dapat ditebak dengan akurasi 0,99 sampai 1,00 dari fitur yang sama (results/b8), sehingga tahap ini hanya berperan sebagai pengarah dan tidak dilaporkan sebagai kemampuan membedakan kondisi sel. Pengujian rantai utuh pada satu citra yang sama belum dapat dilakukan karena belum ada dataset yang memuat seluruh label, dan hal ini dicatat sebagai batasan penelitian.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.77\textwidth]{pipeline-bertingkat.png}
+\caption{Kerangka klasifikasi bertingkat kondisi sel T CD4}\label{fig:III-2}
+\end{figure}
+
+\subsection{Praproses dan Segmentasi Citra}\label{praproses-dan-segmentasi-citra}
+
+Pada data heiDATA, setiap \textit{z-stack} diringkas menjadi citra dua dimensi dengan proyeksi intensitas maksimum (Persamaan~(\ref{eq:II-1})), lalu intensitasnya dinormalisasi berdasarkan persentil. Inti sel disegmentasi dari kanal Lamin B1 dengan urutan transformasi logaritma, penghalusan Gauss ($\sigma$ = 1,5 piksel), pengambangan lokal yang dikombinasikan dengan ambang Otsu, operasi morfologi, dan transformasi \textit{watershed} pada peta jarak untuk memisahkan inti yang bersentuhan. Objek dengan diameter setara di luar rentang 3 sampai 12 \textmu{}m, soliditas di bawah 0,88, atau terpotong tepi citra dibuang. Segmentasi ini menghasilkan 209 inti dari 14 bidang pandang.
+
+Titik kapsid HIV-1 dideteksi pada kanal CA dengan operator \textit{Laplacian of Gaussian} ($\sigma$ = 1 sampai 3 piksel, ambang 0,08). Sebelum deteksi, intensitas kanal CA dinormalisasi dengan skala yang sama untuk seluruh bidang pandang dalam satu percobaan, bukan per citra. Keputusan ini diambil setelah pemeriksaan kualitas menunjukkan bahwa normalisasi per citra meregangkan derau latar pada citra Mock, yang tidak mengandung virus, sehingga derau tersebut terdeteksi sebagai titik palsu.
+
+Pada data Essig, hanya kanal \textit{brightfield} yang diolah. \textit{Mask} sel diambil dari dataset, dan intensitas latar ditaksir sebagai median intensitas di luar seluruh \textit{mask}. Nilai intensitas sel kemudian dinyatakan relatif terhadap latar tersebut. Untuk memeriksa ketergantungan pada \textit{mask} bawaan, \textit{mask} juga dibuat sendiri dari magnitudo gradien Gauss, ambang Otsu, dan operasi morfologi.
+
+Pada data Illinois, fitur dihitung dari lintasan intensitas GFP per sel yang disediakan penulis dataset untuk jendela waktu jam ke-1 sampai ke-19 (72 bingkai). Untuk memeriksa lintasan tersebut, intensitas sel juga diekstraksi sendiri dari citra mentah pada sumur demo K16 (DiversitySet3 Plate2, 404 lintasan lengkap) melalui koreksi \textit{vignetting}, pengambangan berbasis simpangan median absolut derau, \textit{watershed}, dan pelacakan tetangga terdekat antarbingkai. Rata-rata intensitas sumur hasil ekstraksi sendiri sesuai dengan data penulis ($r = 0{,}985$; results/pilot-illinois/demo).
+
+\subsection{Ekstraksi Fitur}\label{ekstraksi-fitur}
+
+Dari setiap sel diekstraksi fitur fisis yang rumus, satuan, dan arti fisisnya dijelaskan pada II.2.4 dan Lampiran A. Pada data heiDATA diekstraksi 13 fitur, terdiri atas 11 fitur inti (luas, keliling, diameter setara, sumbu mayor dan minor, eksentrisitas, soliditas, sirkularitas, rerata dan simpangan baku intensitas Lamin B1, serta rasio intensitas tepi terhadap tengah) dan 2 fitur kapsid (jumlah titik kapsid di dalam inti dan di cincin selebar 1,5 \textmu{}m di luar inti). Fitur kapsid merupakan sinyal optik langsung dari virus, sedangkan fitur inti menggambarkan bentuk dan sebaran lamina inti.
+
+Pada data Essig diekstraksi 19 fitur dari kanal \textit{brightfield}, yaitu fitur bentuk, statistik intensitas relatif terhadap latar, rasio intensitas tepi terhadap bagian dalam sel, empat fitur tekstur GLCM, dan gradien RMS. Fitur-fitur ini menggambarkan perubahan struktur internal sel yang tampak sebagai perubahan pola indeks bias. Seluruh sel berlabel ahli diekstraksi, ditambah 400 sel tanpa label yang diambil acak untuk setiap pasangan donor dan kondisi. Sel tanpa label hanya dipakai untuk menentukan ambang pewarna Live-Dead bila suatu percobaan tidak memiliki cukup label ahli.
+
+Pada data Illinois diekstraksi 9 fitur lintasan intensitas GFP per sel, yaitu rerata, simpangan baku, koefisien variasi, kemiringan regresi linear (satuan intensitas per jam), intensitas awal dan akhir (rerata empat bingkai pertama dan terakhir), rasio akhir terhadap awal, simpangan baku residu terhadap tren, dan autokorelasi residu pada jeda satu bingkai. Fitur ini menggambarkan tingkat, arah, dan fluktuasi ekspresi gen HIV. Fitur dari lintasan \textit{noise} bawaan penulis tidak dipakai karena lintasan tersebut dihitung dengan mengurangkan rata-rata sumur, sehingga membawa informasi tingkat sumur ke setiap sel dan menimbulkan kebocoran.
+
+\subsection{Definisi Kelas}\label{definisi-kelas}
+
+Kelas pada setiap model ditetapkan dari kondisi percobaan yang tercatat pada dataset. Definisi biologis, definisi operasional, sumber data, dan kelompok validasi setiap kelas disajikan pada Tabel~\ref{tab:III-2}. Pada model dua kelas, kelas positif adalah kondisi yang tidak boleh terlewat, yaitu sel mati pada Model A dan sel terinfeksi pada Model B.
+
+\begin{table}[!htbp]
+\centering
+\caption{Definisi kelas pada setiap model}\label{tab:III-2}
+\footnotesize\setstretch{1.0}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{Model} & \textbf{Kelas} & \textbf{Definisi biologis} & \textbf{Definisi operasional (label pada data)} & \textbf{Dataset} \\ \hline
+A & Hidup & Membran sel utuh dan sel aktif secara metabolik & Label ahli sel T hidup & Essig \\ \hline
+A & Mati & Membran rusak dan struktur sel terfragmentasi & Label ahli sel mati & Essig \\ \hline
+B & Tidak terinfeksi & Sel tidak terpapar virus & Kondisi Mock (perlakuan tiruan tanpa virus) & heiDATA \\ \hline
+B & Terinfeksi & Virus masuk ke sel; kapsid berada di dalam atau di sekitar inti & Kondisi terpapar HIV-1 (+Vpx dan $-$Vpx) & heiDATA \\ \hline
+C & Aktif & Gen HIV di dalam sel diekspresikan & Sumur TNF-$\alpha$ (kolom 1) & Illinois \\ \hline
+C & Laten & Gen HIV ada di dalam sel tetapi tidak atau jarang diekspresikan & Sumur tanpa perlakuan (kolom 2 dan 23) & Illinois \\ \hline
+C & Ditekan & Ekspresi gen HIV ditahan oleh senyawa & Sumur alsterpaullone (kolom 24) & Illinois \\ \hline
+\end{tabularx}
+\end{table}
+
+Beberapa batasan definisi perlu dicatat. Pertama, label pada heiDATA adalah kondisi paparan, bukan konfirmasi infeksi pada setiap sel, sehingga sel terpapar yang tidak memperlihatkan kapsid di inti tetap berlabel terinfeksi. Pada percobaan S3B, sebagian sel terpapar diberi efavirenz sebelum infeksi sebagai kontrol negatif transkripsi balik \cite{ananth2024spatial}; sel tersebut tetap termasuk kelas terinfeksi karena kapsidnya tetap masuk ke inti. Kedua, pada data Illinois semua sel membawa sirkuit gen HIV, sehingga kelas aktif berarti ekspresi gen yang dipicu, bukan sel yang baru terinfeksi. Ketiga, alsterpaullone adalah senyawa pendorong latensi dalam penelitian Lu dkk. \cite{lu2021latency}, bukan obat antiretroviral klinis.
+
+Pada data Essig, label ahli dipakai bila suatu percobaan memiliki sedikitnya 50 sel berlabel untuk setiap kelas. Bila tidak, label diturunkan dari kanal pewarna Live-Dead dengan ambang Otsu yang dihitung dari sampel acak percobaan tersebut. Kesesuaian label pewarna dengan label ahli diperiksa pada setiap percobaan yang memiliki keduanya. Kanal Live-Dead tidak pernah dipakai sebagai fitur, sehingga model hanya belajar dari citra \textit{brightfield}.
+
+\subsection{Model Klasifikasi}\label{model-klasifikasi}
+
+Tiga model \textit{machine learning} klasik dibandingkan, yaitu regresi logistik, \textit{random forest}, dan \textit{support vector machine} (SVM) dengan kernel basis radial (II.2.5). Setiap model disusun sebagai rangkaian pengolahan yang terdiri atas pengisian nilai kosong dengan median, standardisasi fitur (untuk regresi logistik dan SVM), dan pengklasifikasi dengan bobot kelas seimbang agar kelas yang lebih sedikit tidak diabaikan. Seluruh langkah ini dihitung hanya dari data latih pada setiap lipatan.
+
+Hiperparameter yang dipilih melalui pencarian grid adalah $C = 0{,}01$; 0,1; 1; atau 10 untuk regresi logistik; kedalaman maksimum tanpa batas atau 5 dan jumlah sampel minimum daun 1, 3, atau 5 untuk \textit{random forest} dengan 200 pohon; serta $C = 0{,}1$; 1; atau 10 dan $\gamma$ = \textit{scale}, 0,01, atau 0,1 untuk SVM. Kelas prediksi ditentukan dari peluang kelas terbesar. Untuk SVM, peluang kelas diperoleh dengan melatih ulang model terbaik menggunakan kalibrasi Platt setelah pencarian hiperparameter. Pada Model C, SVM dilatih dengan subsampel 6.000 sel per lipatan yang proporsi kelasnya sama dengan data latih, karena waktu pelatihan SVM kernel basis radial meningkat sangat cepat terhadap jumlah sampel; pengujian tetap dilakukan pada seluruh sel uji.
+
+\subsection{Skema Pelatihan dan Validasi}\label{skema-pelatihan-dan-validasi}
+
+Kinerja setiap model diukur dengan validasi silang bersarang. Pada lapisan luar, data dibagi berdasarkan kelompok percobaan dengan skema \textit{leave-one-group-out}: satu kelompok menjadi data uji dan kelompok lainnya menjadi data latih, lalu proses diulang hingga setiap kelompok pernah menjadi data uji. Kelompok yang dipakai adalah percobaan untuk Model A (dengan donor sebagai skema tambahan), percobaan untuk Model B (dua lipatan), dan plate untuk Model C (tujuh lipatan). Dengan skema ini, model selalu diuji pada percobaan, donor, atau plate yang tidak pernah dilihat saat pelatihan, sehingga efek \textit{batch} tidak ikut menaikkan kinerja \cite{roberts2017cv,kapoor2023leakage}.
+
+Pada lapisan dalam, hiperparameter dipilih hanya dari data latih dengan pencarian grid dan validasi silang tiga lipatan yang dinilai dengan \textit{balanced accuracy} \cite{varma2006bias}. Bila data latih memuat sedikitnya tiga kelompok, lipatan dalam juga dibagi per kelompok; bila tidak, seperti pada Model B, lipatan dalam dibagi secara bertingkat per kelas. Sebagai pembanding, seluruh model juga dievaluasi dengan validasi silang \textit{k-fold} lima lipatan per sel tanpa memperhatikan kelompok. Selisih kinerja antara kedua skema dipakai sebagai ukuran besarnya kebocoran efek \textit{batch}. Di antara ketiga algoritma, model terbaik setiap tahap ditetapkan sebagai model dengan MCC tertinggi pada gabungan lipatan uji skema utama, dan ROC AUC dipakai sebagai penentu bila MCC sama.
+
+Untuk memastikan kinerja model bukan hasil kebetulan, dilakukan uji permutasi label: label kelas diacak di dalam setiap kelompok, model dengan hiperparameter tetap dilatih dan diuji ulang dengan skema yang sama, lalu \textit{balanced accuracy} model asli dibandingkan dengan sebaran dari label acak. Uji ini diulang 100 kali untuk Model A dan C serta 200 kali untuk Model B. Pada Model C, uji permutasi memakai regresi logistik karena pengulangan dengan \textit{random forest} atau SVM pada lebih dari 30 ribu sel memerlukan waktu yang terlalu lama. Selang kepercayaan 95\% setiap metrik dihitung dengan \textit{bootstrap} persentil sebanyak 1.000 kali atas gabungan prediksi lipatan uji \cite{efron1993bootstrap}.
+
+Ketahanan hasil terhadap pilihan praproses diperiksa melalui 28 variasi pengaturan detektor kapsid (ambang, skala, lebar cincin, dan persentil normalisasi) pada Model B, penggunaan \textit{mask} buatan sendiri pada Model A, dan perbandingan intensitas hasil ekstraksi sendiri dengan lintasan penulis pada Model C. Seluruh eksekusi memakai \textit{seed} 42. Setiap eksekusi diberi kode unik yang memuat waktu dan versi kode, serta menyimpan berkas konfigurasi, versi pustaka, dan log, sehingga setiap angka pada Bab IV dapat ditelusuri ke eksekusi yang menghasilkannya.
+
+\section{Rencana Analisis Hasil}\label{rencana-analisis-hasil}
+
+Metrik utama adalah \textit{balanced accuracy}, yang tidak bias terhadap ketidakseimbangan kelas, dan ROC AUC, dengan target ROC AUC minimal 0,80 pada kelompok data yang tidak dipakai melatih (Tujuan 2). Metrik pendukung adalah koefisien korelasi Matthews serta sensitivitas dan spesifisitas setiap kelas, yang menyatakan secara langsung berapa sel yang terlewat dan berapa sel yang salah dianggap sebagai kelas tersebut. Semua metrik disertai matriks konfusi gabungan seluruh lipatan uji dan selang kepercayaan 95\%. Akurasi dan skor F1 tidak dijadikan metrik utama karena dapat menyesatkan pada data dengan kelas timpang \cite{chicco2020mcc}.
+
+Hasil dianalisis dengan membandingkan ketiga model pada skema validasi yang sama, serta membandingkan skema berkelompok dengan skema \textit{k-fold} per sel untuk menilai pengaruh efek \textit{batch}. Kepentingan fitur dihitung dengan permutasi pada data uji setiap lipatan \cite{breiman2001rf,altmann2010permutation}, lalu fitur yang paling berpengaruh ditafsirkan secara fisis berdasarkan mekanisme pembentukan kontrasnya, yaitu sinyal fluoresensi kapsid, struktur indeks bias pada citra \textit{brightfield}, dan dinamika ekspresi reporter GFP.
+
+Kesalahan klasifikasi dianalisis dengan memeriksa matriks konfusi dan contoh sel yang salah diklasifikasikan untuk mencari penyebabnya, misalnya sel ganda, sel terpotong, citra buram, atau sel terpapar yang tidak memperlihatkan kapsid (Gambar~\ref{fig:IV-3} dan IV.2.2). Karena belum ada penelitian terdahulu yang mengerjakan tugas yang sama pada dataset yang sama, kinerja tidak dibandingkan secara langsung dengan penelitian lain, melainkan dibahas terhadap keterbatasan metode berbasis aturan dan kurasi manual yang diuraikan pada II.1.
