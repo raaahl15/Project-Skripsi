@@ -36,6 +36,14 @@
   paket `nd2` (.venv), TIFF heiDATA dengan `tifffile`. Essig: ImageStreamX Mk II 5 laser 60× (paper) + TDI-CCD, NA 0,9, 0,3 µm/px (situs
   Cytek); heiDATA: UltraVIEW VoX *spinning disk*, 100× minyak, z 0,2 µm (paper), kamera/NA tidak dilaporkan; Illinois: Nikon Ti, Plan Apo
   10×/0,45, Flash4.0, 470/530 nm, 100 ms, 192 bingkai/48 jam (metadata). Bahan B9 §3 (tabel + analisis Nyquist/TDI) dan Latihan 13–13d.
+- **Revisi naskah dari B8 (malam):** semua jawaban B8 dimasukkan ke LaTeX → PDF 105 hlm (dari 97), 0 error, peringatan lama saja.
+  Bab II.2.2: rantai pembentukan citra, persamaan SNR sensor (`eq:snr-sensor`), ADC, Δx = p/M (`eq:piksel-sampel`), Nyquist, TDI, *spinning
+  disk*. II.2.6: peran latih/validasi/uji, *overfitting*, validasi silang = metode bukan algoritma, bersarang. II.2.7: memilih metrik dari
+  FP/FN + contoh akurasi menyesatkan. Bab III: Tabel 3.2 rantai citra per dataset + analisis Nyquist (Illinois di bawah Nyquist, alasannya);
+  III.2.6 peran data + pemilihan algoritma pada data uji diakui; **III.2.7 Pertimbangan Rekayasa + Tabel 3.4**; III.3 alasan metrik per
+  model. Bab IV.2.2 FN/FP tiap model (A 129 FN/72 FP; B 0 FP/16 FN; C laten 0,695); IV.2.6 keterbatasan ketujuh (selisih antaralgoritma
+  A 0,000–0,005, B 0,041–0,049, C 0,011–0,040) & kedelapan; V.2 saran ketujuh. Pustaka web baru `cytek2026imagestream` (refs-kandidat).
+  Nomor tabel Bab III bergeser: definisi kelas kini Tabel 3.3. Bahan B9 §0a = peta pertanyaan B8 → lokasi di naskah.
 - **Berikutnya:** latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
 
 ---

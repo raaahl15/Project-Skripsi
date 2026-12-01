@@ -68,7 +68,7 @@ tulis" [konteks perlu konfirmasi: catatan pembimbing?]. Ditutup dengan "apakah s
 | WO-20 | **Alasan keputusan rekayasa** (akurasi, waktu, biaya) ditulis eksplisit di naskah: ML klasik vs *deep learning*, fitur fisis, skema validasi, algoritma, metrik | B9 |
 | (WO-15) | Lanjutan: (1) validasi = **metode** (validasi silang bersarang), bukan algoritma; (2) alasan metrik dari **FP vs FN**, bukan nilai tertinggi | B9 / ujian |
 
-## 5. Revisi (→ naskah)
+## 5. Revisi (→ naskah) — **sudah dimasukkan 1 Des 2026**; peta lokasi jawaban: Bahan B9 §0a
 - **Bab II.2 (Pembentukan Citra Optik Sel)**: sudah ada fluoresensi, PSF, batas Rayleigh, linearitas intensitas; **belum ada sensor/kamera**
   (foton → elektron, derau, digitalisasi) dan rantai akuisisi per alat (IFC Essig, konfokal heiDATA, *time-lapse* Illinois) → WO-19.
 - **Bab III**: subbab/tabel "pertimbangan rekayasa" (alternatif, kriteria akurasi–waktu–biaya, pilihan) → WO-20. Contoh yang sudah ada:

@@ -27,3 +27,5 @@ Keempat, dari sisi optika, fitur dapat dikembangkan dari \textit{z-stack} tiga d
 Kelima, penyaringan kualitas objek sebelum klasifikasi, misalnya membuang sel ganda, sel yang terpotong di tepi citra, dan citra kabur, perlu diuji untuk mengurangi kesalahan Model A, karena sebagian kesalahan berasal dari kualitas objek dan bukan dari kondisi sel (IV.2.2).
 
 Keenam, model perlu divalidasi pada data dari laboratorium atau alat pencitraan lain untuk mengetahui sejauh mana fitur yang dipelajari bertahan terhadap perbedaan kondisi akuisisi.
+
+Ketujuh, pemilihan algoritma sebaiknya dilakukan sepenuhnya di lapisan validasi, misalnya dengan menjadikan jenis algoritma sebagai bagian dari pencarian hiperparameter pada lapisan dalam, sehingga data uji hanya dipakai untuk mengukur kinerja akhir. Ambang keputusan setiap model juga perlu ditetapkan pada lapisan validasi sesuai jenis kesalahan yang paling merugikan, misalnya untuk menaikkan sensitivitas kelas mati pada Model A dan kelas laten pada Model C.

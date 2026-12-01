@@ -2,7 +2,9 @@
 Terakhir diperbarui: 2026-12-01
 
 ## Posisi saat ini
-- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, 97 hlm, 0 error); B8 selesai → revisi WO-19/WO-20 + latihan lisan.
+- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, **105 hlm**, 0 error) — revisi B8 sudah masuk (1 Des): II.2.2 sensor &
+  rantai citra, II.2.6 peran latih/validasi/uji, II.2.7 metrik dari FP/FN, Tabel 3.2 akuisisi, III.2.7 + Tabel 3.4 keputusan rekayasa,
+  III.3, IV.2.2, IV.2.6, V.2. Peta jawaban: Bahan B9 §0a. Drive `draf-pdf/Draf Skripsi - 2026-12-01.pdf`.
 - Minggu ke-14 dari ±16 minggu semester (asumsi mulai 1 Sep 2026).
 - **Jadwal resmi** (`docs/JADWAL-UJIAN-2026.md`): draf PDF **9 Des** · hardcopy **11 Des** · ujian **21–23 Des 2026**;
   syarat **≥ 12 catatan SIMASTER dinilai pembimbing**.
@@ -24,8 +26,8 @@ Terakhir diperbarui: 2026-12-01
 ## Berikutnya (maks. 3)
 1. **Untuk B9 (Kamis 3 / Jumat 4 Des):** mahasiswa hafal jawaban validasi (metode bersarang, bukan algoritma) & metrik dari FP/FN (`B8.../HASIL.md` §8);
    siapkan Bahan + Latihan B9.
-2. **Naskah:** WO-19 (sensor & rantai akuisisi per dataset, Bab II/III) dan WO-20 (tabel keputusan rekayasa, Bab III); periksa
-   pemilihan "model terbaik" pada lipatan uji (Bab III.2.6).
+2. **Mahasiswa:** baca bagian naskah yang baru (peta Bahan B9 §0a) dan 3 komentar `% CEK` baru (SNR sensor, TDI, piksel Flash4.0);
+   B9: putuskan apakah algoritma dipilih ulang di lapisan validasi (perlu run Colab ulang).
 3. **Mahasiswa:** isi SIMASTER B3, B4, B8; verifikasi pustaka → `refs.bib` (masih kosong).
 
 ## Blocker / pertanyaan terbuka

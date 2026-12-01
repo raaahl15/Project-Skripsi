@@ -22,12 +22,24 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | 5 | Yang belum terekam di B8: kerangka 3 model, judul + surat ganti judul, Intisari | Mohon konfirmasi | Bahan B8 §0 |
 | 6 | **Jadwal B10–B12** (perlu 12 catatan SIMASTER dinilai sebelum 9 Des) | Usulan: Senin 7, Selasa 8, Rabu 9 Des pagi | Jadwal resmi DTNTF |
 
+## 0a. Peta jawaban B8 di naskah (draf PDF 1 Des 2026, 105 hlm)
+Setiap pertanyaan/arahan B8 sekarang punya jawaban tertulis di naskah:
+
+| Arahan / pertanyaan B8 | Lokasi di naskah | Isi singkat |
+|---|---|---|
+| Keputusan rekayasa (akurasi, waktu, biaya) harus ada di laporan | **III.2.7 Pertimbangan Rekayasa, Tabel 3.4** | 9 keputusan: sumber citra, fitur vs *deep learning*, model bertingkat, pembagian per kelompok, algoritma Model C (+0,040 bAcc vs 23–25 menit), subsampel SVM, permutasi logreg, lintasan Illinois, Colab |
+| Bagaimana citra dihasilkan (pembeda dengan Informatika) | **II.2.2** (rantai, sensor & SNR Pers. baru, ADC, Δx = p/M, Nyquist, TDI, *spinning disk*); **III.1.2, Tabel 3.2** (rantai per dataset) + analisis Nyquist | Spesifikasi terverifikasi dari paper + metadata |
+| Beda latih, validasi, uji | **II.2.6** (peran tiap data, *overfitting*) | Latih = parameter; validasi = pilih model, cegah *overfitting*; uji = sekali di akhir |
+| Validasinya pakai apa / kenapa metode itu | **II.2.6** (validasi silang = metode, bukan algoritma; alasan bisa dipakai); **III.2.6** (peran data di penelitian ini, lapisan dalam) | Validasi silang bersarang per kelompok |
+| Kenapa metrik itu (FP vs FN) | **II.2.7** (pilih dari kesalahan paling merugikan, contoh akurasi menyesatkan); **III.3** (FP/FN per model); **IV.2.2** (angka FN/FP tiap model) | FN lebih merugikan → sensitivitas diutamakan; bAcc = rata-rata sensitivitas; ROC AUC |
+| (Kai) Pemilihan algoritma memakai data uji | **III.2.6** (diakui terbuka); **IV.2.6** keterbatasan ketujuh; **V.2** saran ketujuh | Selisih antaralgoritma kecil; perbaikan = pilih di lapisan dalam (keputusan B9 §0.2) |
+
 ## 1. Laporan Work Order dari Bimbingan 8
 | WO | Tugas | Status | Ringkasan |
 |---|---|---|---|
-| WO-15 | Latih/validasi/uji & metrik "di luar kepala" | 🔄 | Jawaban baru: validasi = metode (validasi silang bersarang per kelompok); metrik dipilih dari FP/FN (§2, LATIHAN A–B) |
-| WO-19 | Rantai pembentukan citra | 🔄 | Spesifikasi akuisisi 3 dataset **terverifikasi** dari paper + metadata berkas (§3); naskah Bab II/III menyusul |
-| WO-20 | Alasan keputusan rekayasa | 🔄 | Kerangka tabel §4; data waktu dari `metrics.json` |
+| WO-15 | Latih/validasi/uji & metrik "di luar kepala" | ✅ naskah | II.2.6, II.2.7, III.2.6, III.3, IV.2.2 diperbarui; latihan lisan LATIHAN A–B |
+| WO-19 | Rantai pembentukan citra | ✅ naskah | II.2.2 (sensor, SNR, Δx = p/M, Nyquist, TDI) + Tabel 3.2 (rantai per dataset, terverifikasi) |
+| WO-20 | Alasan keputusan rekayasa | ✅ naskah | III.2.7 + Tabel 3.4 |
 
 ## 2. Metrik dari sudut FP/FN (data uji, model terbaik saat ini)
 | Model | Kelas positif | FN (terlewat) | FP (salah tuduh) | Mana lebih mahal | Hasil |
@@ -91,7 +103,7 @@ segmentasi → **fitur fisis** → model ML.
 | Colab + Drive | laptop | data Essig puluhan GB per percobaan | Bab III.1.1 |
 
 ## 5. Yang dibawa
-- Bahan ini + `LATIHAN.md` (latihan lisan); PDF draf skripsi terbaru bila revisi WO-19/WO-20 sudah masuk.
+- Bahan ini + `LATIHAN.md` (latihan lisan); **PDF draf skripsi 1 Des 2026** (105 hlm) dengan revisi B8 (peta §0a).
 
 ## 6. Isian SIMASTER (draf, diisi setelah bimbingan)
 [ISI setelah bimbingan: ringkasan satu paragraf dari HASIL.md]
