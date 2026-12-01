@@ -1,74 +1,97 @@
 == Model A: hidup vs mati (Essig, brightfield) | n=2173 | per kelas={'hidup': 1282, 'mati': 891}
 -- brightfield | per_percobaan (4 lipatan) | logreg
-      fold 1/4 bAcc=0.8830362361192285 AUC=0.9303282680693552 params={'clf__C': 10}
-      fold 2/4 bAcc=0.9773630231913517 AUC=0.9987064584680773 params={'clf__C': 10}
-      fold 3/4 bAcc=0.8876036458003671 AUC=0.9434394581935565 params={'clf__C': 10}
-      fold 4/4 bAcc=0.8805031446540881 AUC=0.9549381436173889 params={'clf__C': 10}
-   pooled bAcc=0.895 MCC=0.794 AUC=0.942 (21.2 s)
+      fold 1/4 validasi=0.9002436604293639 bAcc_uji=0.8830362361192285 AUC=0.9303282680693552 params={'clf__C': 10}
+      fold 2/4 validasi=0.8817676732298927 bAcc_uji=0.9773630231913517 AUC=0.9987064584680773 params={'clf__C': 10}
+      fold 3/4 validasi=0.8990199215058432 bAcc_uji=0.8876036458003671 AUC=0.9434394581935565 params={'clf__C': 10}
+      fold 4/4 validasi=0.9214353431624883 bAcc_uji=0.8805031446540881 AUC=0.9549381436173889 params={'clf__C': 10}
 -- brightfield | per_percobaan (4 lipatan) | rf
-      fold 1/4 bAcc=0.8913159945451004 AUC=0.9511737775180207 params={'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
-      fold 2/4 bAcc=0.9610551603067541 AUC=0.9969047399057563 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 3/4 bAcc=0.9013924931957719 AUC=0.9632160263307805 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 4/4 bAcc=0.8870689059368304 AUC=0.9377058999700509 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-   pooled bAcc=0.9 MCC=0.804 AUC=0.957 (136.3 s)
+      fold 1/4 validasi=0.8995534446246133 bAcc_uji=0.8913159945451004 AUC=0.9511737775180207 params={'clf__max_depth': 5, 'clf__min_samples_leaf': 1}
+      fold 2/4 validasi=0.8942378449500131 bAcc_uji=0.9610551603067541 AUC=0.9969047399057563 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 3/4 validasi=0.9049810882652171 bAcc_uji=0.9013924931957719 AUC=0.9632160263307805 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 4/4 validasi=0.9229641604806383 bAcc_uji=0.8870689059368304 AUC=0.9377058999700509 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
 -- brightfield | per_percobaan (4 lipatan) | svm
-      fold 1/4 bAcc=0.8985729592830702 AUC=0.9512955386713423 params={'clf__C': 10, 'clf__gamma': 'scale'}
-      fold 2/4 bAcc=0.9683544303797469 AUC=0.9981520835258246 params={'clf__C': 1, 'clf__gamma': 0.1}
-      fold 3/4 bAcc=0.9024653459079688 AUC=0.9548041015254131 params={'clf__C': 10, 'clf__gamma': 0.1}
-      fold 4/4 bAcc=0.8561407146312807 AUC=0.9400787891353928 params={'clf__C': 10, 'clf__gamma': 'scale'}
-   pooled bAcc=0.9 MCC=0.808 AUC=0.955 (36.7 s)
+      fold 1/4 validasi=0.9025933065430495 bAcc_uji=0.8985729592830702 AUC=0.9512955386713423 params={'clf__C': 10, 'clf__gamma': 'scale'}
+      fold 2/4 validasi=0.8848373500032188 bAcc_uji=0.9683544303797469 AUC=0.9981520835258246 params={'clf__C': 1, 'clf__gamma': 0.1}
+      fold 3/4 validasi=0.8992123720438056 bAcc_uji=0.9024653459079688 AUC=0.9548041015254131 params={'clf__C': 10, 'clf__gamma': 0.1}
+      fold 4/4 validasi=0.9243467334392793 bAcc_uji=0.8561407146312807 AUC=0.9400787891353928 params={'clf__C': 10, 'clf__gamma': 'scale'}
+-- brightfield | per_percobaan | pilih (algoritma dipilih per lipatan dari skor validasi lapisan dalam)
+      fold 1/4 terpilih=svm validasi={'logreg': 0.9002, 'rf': 0.8996, 'svm': 0.9026} bAcc_uji=0.8985729592830702
+      fold 2/4 terpilih=rf validasi={'logreg': 0.8818, 'rf': 0.8942, 'svm': 0.8848} bAcc_uji=0.9610551603067541
+      fold 3/4 terpilih=rf validasi={'logreg': 0.899, 'rf': 0.905, 'svm': 0.8992} bAcc_uji=0.9013924931957719
+      fold 4/4 terpilih=svm validasi={'logreg': 0.9214, 'rf': 0.923, 'svm': 0.9243} bAcc_uji=0.8561407146312807
+   pooled bAcc=0.895 MCC=0.794 AUC=0.942 (26.3 s)
+   pooled bAcc=0.9 MCC=0.804 AUC=0.957 (160.3 s)
+   pooled bAcc=0.9 MCC=0.808 AUC=0.955 (44.4 s)
+   pooled bAcc=0.898 MCC=0.8 AUC=0.955 (21.8 s) terpilih={'svm': 2, 'rf': 2}
 -- brightfield | per_donor (8 lipatan) | logreg
-      fold 1/8 bAcc=0.8749729261425168 AUC=0.9247527254349867 params={'clf__C': 1}
-      fold 2/8 bAcc=0.8689189189189189 AUC=0.9375375375375375 params={'clf__C': 1}
-      fold 3/8 bAcc=0.9810126582278481 AUC=0.9990760417629123 params={'clf__C': 1}
-      fold 4/8 bAcc=0.8903793753929994 AUC=0.9400265492908545 params={'clf__C': 10}
-      fold 5/8 bAcc=0.872155328115593 AUC=0.9529199277543648 params={'clf__C': 1}
-      fold 6/8 bAcc=0.8785616438356164 AUC=0.9442465753424657 params={'clf__C': 1}
-      fold 7/8 bAcc=0.8842915214866435 AUC=0.962253193960511 params={'clf__C': 0.1}
-      fold 8/8 bAcc=0.8777777777777778 AUC=0.9680399500624219 params={'clf__C': 1}
-   pooled bAcc=0.892 MCC=0.79 AUC=0.942 (4.6 s)
+      fold 1/8 validasi=0.9022378906993288 bAcc_uji=0.8749729261425168 AUC=0.9247527254349867 params={'clf__C': 1}
+      fold 2/8 validasi=0.8980230567271551 bAcc_uji=0.8689189189189189 AUC=0.9375375375375375 params={'clf__C': 1}
+      fold 3/8 validasi=0.885311372090719 bAcc_uji=0.9810126582278481 AUC=0.9990760417629123 params={'clf__C': 1}
+      fold 4/8 validasi=0.8960027016008344 bAcc_uji=0.8903793753929994 AUC=0.9400265492908545 params={'clf__C': 10}
+      fold 5/8 validasi=0.8980424955676058 bAcc_uji=0.872155328115593 AUC=0.9529199277543648 params={'clf__C': 1}
+      fold 6/8 validasi=0.8949419931491303 bAcc_uji=0.8785616438356164 AUC=0.9442465753424657 params={'clf__C': 1}
+      fold 7/8 validasi=0.8933598236050253 bAcc_uji=0.8842915214866435 AUC=0.962253193960511 params={'clf__C': 0.1}
+      fold 8/8 validasi=0.8953200022361422 bAcc_uji=0.8777777777777778 AUC=0.9680399500624219 params={'clf__C': 1}
 -- brightfield | per_donor (8 lipatan) | rf
-      fold 1/8 bAcc=0.8943036603855317 AUC=0.9615190238971915 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 2/8 bAcc=0.9042792792792793 AUC=0.947072072072072 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 3/8 bAcc=0.9610551603067541 AUC=0.9969047399057563 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 4/8 bAcc=0.9026409557744708 AUC=0.9600503039195138 params={'clf__max_depth': 5, 'clf__min_samples_leaf': 5}
-      fold 5/8 bAcc=0.8965683323299217 AUC=0.9704394942805539 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-      fold 6/8 bAcc=0.8685616438356164 AUC=0.9595890410958904 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 7/8 bAcc=0.914924506387921 AUC=0.9462833914053426 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
-      fold 8/8 bAcc=0.9 AUC=0.9617977528089887 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-   pooled bAcc=0.906 MCC=0.82 AUC=0.961 (151.7 s)
+      fold 1/8 validasi=0.9102979059324646 bAcc_uji=0.8943036603855317 AUC=0.9615190238971915 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 2/8 validasi=0.9069083242920319 bAcc_uji=0.9042792792792793 AUC=0.947072072072072 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 3/8 validasi=0.8976960314916322 bAcc_uji=0.9610551603067541 AUC=0.9969047399057563 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 4/8 validasi=0.8996969585127624 bAcc_uji=0.9026409557744708 AUC=0.9600503039195138 params={'clf__max_depth': 5, 'clf__min_samples_leaf': 5}
+      fold 5/8 validasi=0.9058315697241447 bAcc_uji=0.8965683323299217 AUC=0.9704394942805539 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
+      fold 6/8 validasi=0.9064313245242204 bAcc_uji=0.8685616438356164 AUC=0.9595890410958904 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 7/8 validasi=0.9030581067820838 bAcc_uji=0.914924506387921 AUC=0.9462833914053426 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
+      fold 8/8 validasi=0.909282477530617 bAcc_uji=0.9 AUC=0.9617977528089887 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
 -- brightfield | per_donor (8 lipatan) | svm
-      fold 1/8 bAcc=0.8781405674680529 AUC=0.9496606743195437 params={'clf__C': 1, 'clf__gamma': 'scale'}
-      fold 2/8 bAcc=0.8865990990990991 AUC=0.9426426426426426 params={'clf__C': 10, 'clf__gamma': 'scale'}
-      fold 3/8 bAcc=0.9746835443037974 AUC=0.9981520835258246 params={'clf__C': 1, 'clf__gamma': 'scale'}
-      fold 4/8 bAcc=0.8958289666736533 AUC=0.9465520855166633 params={'clf__C': 10, 'clf__gamma': 0.01}
-      fold 5/8 bAcc=0.9085791691751957 AUC=0.9641782059000602 params={'clf__C': 10, 'clf__gamma': 0.01}
-      fold 6/8 bAcc=0.8667123287671232 AUC=0.945890410958904 params={'clf__C': 1, 'clf__gamma': 0.1}
-      fold 7/8 bAcc=0.884581881533101 AUC=0.9663182346109175 params={'clf__C': 10, 'clf__gamma': 'scale'}
-      fold 8/8 bAcc=0.8555555555555556 AUC=0.9528089887640449 params={'clf__C': 1, 'clf__gamma': 0.1}
-   pooled bAcc=0.896 MCC=0.805 AUC=0.951 (18.0 s)
+      fold 1/8 validasi=0.9062082839973084 bAcc_uji=0.8781405674680529 AUC=0.9496606743195437 params={'clf__C': 1, 'clf__gamma': 'scale'}
+      fold 2/8 validasi=0.9076826574657564 bAcc_uji=0.8865990990990991 AUC=0.9426426426426426 params={'clf__C': 10, 'clf__gamma': 'scale'}
+      fold 3/8 validasi=0.8893213059545282 bAcc_uji=0.9746835443037974 AUC=0.9981520835258246 params={'clf__C': 1, 'clf__gamma': 'scale'}
+      fold 4/8 validasi=0.8968447067007701 bAcc_uji=0.8958289666736533 AUC=0.9465520855166633 params={'clf__C': 10, 'clf__gamma': 0.01}
+      fold 5/8 validasi=0.9037024416785719 bAcc_uji=0.9085791691751957 AUC=0.9641782059000602 params={'clf__C': 10, 'clf__gamma': 0.01}
+      fold 6/8 validasi=0.8987751875956667 bAcc_uji=0.8667123287671232 AUC=0.945890410958904 params={'clf__C': 1, 'clf__gamma': 0.1}
+      fold 7/8 validasi=0.8956077002198352 bAcc_uji=0.884581881533101 AUC=0.9663182346109175 params={'clf__C': 10, 'clf__gamma': 'scale'}
+      fold 8/8 validasi=0.9021158998301955 bAcc_uji=0.8555555555555556 AUC=0.9528089887640449 params={'clf__C': 1, 'clf__gamma': 0.1}
+-- brightfield | per_donor | pilih (algoritma dipilih per lipatan dari skor validasi lapisan dalam)
+      fold 1/8 terpilih=rf validasi={'logreg': 0.9022, 'rf': 0.9103, 'svm': 0.9062} bAcc_uji=0.8943036603855317
+      fold 2/8 terpilih=svm validasi={'logreg': 0.898, 'rf': 0.9069, 'svm': 0.9077} bAcc_uji=0.8865990990990991
+      fold 3/8 terpilih=rf validasi={'logreg': 0.8853, 'rf': 0.8977, 'svm': 0.8893} bAcc_uji=0.9610551603067541
+      fold 4/8 terpilih=rf validasi={'logreg': 0.896, 'rf': 0.8997, 'svm': 0.8968} bAcc_uji=0.9026409557744708
+      fold 5/8 terpilih=rf validasi={'logreg': 0.898, 'rf': 0.9058, 'svm': 0.9037} bAcc_uji=0.8965683323299217
+      fold 6/8 terpilih=rf validasi={'logreg': 0.8949, 'rf': 0.9064, 'svm': 0.8988} bAcc_uji=0.8685616438356164
+      fold 7/8 terpilih=rf validasi={'logreg': 0.8934, 'rf': 0.9031, 'svm': 0.8956} bAcc_uji=0.914924506387921
+      fold 8/8 terpilih=rf validasi={'logreg': 0.8953, 'rf': 0.9093, 'svm': 0.9021} bAcc_uji=0.9
+   pooled bAcc=0.892 MCC=0.79 AUC=0.942 (3.7 s)
+   pooled bAcc=0.906 MCC=0.82 AUC=0.961 (167.9 s)
+   pooled bAcc=0.896 MCC=0.805 AUC=0.951 (19.1 s)
+   pooled bAcc=0.904 MCC=0.816 AUC=0.959 (0.1 s) terpilih={'rf': 7, 'svm': 1}
 -- brightfield | kfold5_per_sel (5 lipatan) | logreg
-      fold 1/5 bAcc=0.9252284352730293 AUC=0.9688060158265204 params={'clf__C': 10}
-      fold 2/5 bAcc=0.8984282778822192 AUC=0.9400821929786211 params={'clf__C': 1}
-      fold 3/5 bAcc=0.8938765712290503 AUC=0.9496552025139664 params={'clf__C': 1}
-      fold 4/5 bAcc=0.8890010533707865 AUC=0.9463000351123595 params={'clf__C': 1}
-      fold 5/5 bAcc=0.8892424508426966 AUC=0.9476167485955056 params={'clf__C': 1}
-   pooled bAcc=0.899 MCC=0.807 AUC=0.95 (5.0 s)
+      fold 1/5 validasi=0.8939489370037252 bAcc_uji=0.9252284352730293 AUC=0.9688060158265204 params={'clf__C': 10}
+      fold 2/5 validasi=0.895533232683861 bAcc_uji=0.8984282778822192 AUC=0.9400821929786211 params={'clf__C': 1}
+      fold 3/5 validasi=0.9006946401330538 bAcc_uji=0.8938765712290503 AUC=0.9496552025139664 params={'clf__C': 1}
+      fold 4/5 validasi=0.9023710824177179 bAcc_uji=0.8890010533707865 AUC=0.9463000351123595 params={'clf__C': 1}
+      fold 5/5 validasi=0.9028790952312526 bAcc_uji=0.8892424508426966 AUC=0.9476167485955056 params={'clf__C': 1}
 -- brightfield | kfold5_per_sel (5 lipatan) | rf
-      fold 1/5 bAcc=0.9358195252043895 AUC=0.9787959603025401 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
-      fold 2/5 bAcc=0.9163642722861015 AUC=0.9662374852446115 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
-      fold 3/5 bAcc=0.9058899266759777 AUC=0.9506590432960894 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
-      fold 4/5 bAcc=0.8853362008426966 AUC=0.9662262991573034 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-      fold 5/5 bAcc=0.9052405196629214 AUC=0.9624078300561798 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
-   pooled bAcc=0.91 MCC=0.827 AUC=0.964 (89.7 s)
+      fold 1/5 validasi=0.9010025831866301 bAcc_uji=0.9358195252043895 AUC=0.9787959603025401 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
+      fold 2/5 validasi=0.904562886052456 bAcc_uji=0.9163642722861015 AUC=0.9662374852446115 params={'clf__max_depth': None, 'clf__min_samples_leaf': 1}
+      fold 3/5 validasi=0.9083164911534233 bAcc_uji=0.9058899266759777 AUC=0.9506590432960894 params={'clf__max_depth': None, 'clf__min_samples_leaf': 5}
+      fold 4/5 validasi=0.9110665511300381 bAcc_uji=0.8853362008426966 AUC=0.9662262991573034 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
+      fold 5/5 validasi=0.9141420503355683 bAcc_uji=0.9052405196629214 AUC=0.9624078300561798 params={'clf__max_depth': None, 'clf__min_samples_leaf': 3}
 -- brightfield | kfold5_per_sel (5 lipatan) | svm
-      fold 1/5 bAcc=0.9308464128011192 AUC=0.9747081712062257 params={'clf__C': 10, 'clf__gamma': 0.1}
-      fold 2/5 bAcc=0.9092379661609759 AUC=0.9639749923490578 params={'clf__C': 10, 'clf__gamma': 0.1}
-      fold 3/5 bAcc=0.9047769727653632 AUC=0.9601737081005588 params={'clf__C': 10, 'clf__gamma': 'scale'}
-      fold 4/5 bAcc=0.8903397120786517 AUC=0.9613325140449438 params={'clf__C': 1, 'clf__gamma': 0.1}
-      fold 5/5 bAcc=0.8972963483146068 AUC=0.9506232443820225 params={'clf__C': 10, 'clf__gamma': 0.01}
-   pooled bAcc=0.907 MCC=0.825 AUC=0.962 (9.5 s)
-== model terbaik (skema utama, MCC gabungan): svm
+      fold 1/5 validasi=0.8987576554397915 bAcc_uji=0.9308464128011192 AUC=0.9747081712062257 params={'clf__C': 10, 'clf__gamma': 0.1}
+      fold 2/5 validasi=0.9114184519312915 bAcc_uji=0.9092379661609759 AUC=0.9639749923490578 params={'clf__C': 10, 'clf__gamma': 0.1}
+      fold 3/5 validasi=0.9111474184758662 bAcc_uji=0.9047769727653632 AUC=0.9601737081005588 params={'clf__C': 10, 'clf__gamma': 'scale'}
+      fold 4/5 validasi=0.9068769487216013 bAcc_uji=0.8903397120786517 AUC=0.9613325140449438 params={'clf__C': 1, 'clf__gamma': 0.1}
+      fold 5/5 validasi=0.9075335293640737 bAcc_uji=0.8972963483146068 AUC=0.9506232443820225 params={'clf__C': 10, 'clf__gamma': 0.01}
+-- brightfield | kfold5_per_sel | pilih (algoritma dipilih per lipatan dari skor validasi lapisan dalam)
+      fold 1/5 terpilih=rf validasi={'logreg': 0.8939, 'rf': 0.901, 'svm': 0.8988} bAcc_uji=0.9358195252043895
+      fold 2/5 terpilih=svm validasi={'logreg': 0.8955, 'rf': 0.9046, 'svm': 0.9114} bAcc_uji=0.9092379661609759
+      fold 3/5 terpilih=svm validasi={'logreg': 0.9007, 'rf': 0.9083, 'svm': 0.9111} bAcc_uji=0.9047769727653632
+      fold 4/5 terpilih=rf validasi={'logreg': 0.9024, 'rf': 0.9111, 'svm': 0.9069} bAcc_uji=0.8853362008426966
+      fold 5/5 terpilih=rf validasi={'logreg': 0.9029, 'rf': 0.9141, 'svm': 0.9075} bAcc_uji=0.9052405196629214
+   pooled bAcc=0.899 MCC=0.807 AUC=0.95 (6.1 s)
+   pooled bAcc=0.91 MCC=0.827 AUC=0.964 (94.5 s)
+   pooled bAcc=0.907 MCC=0.825 AUC=0.962 (11.3 s)
+   pooled bAcc=0.908 MCC=0.825 AUC=0.965 (0.1 s) terpilih={'rf': 3, 'svm': 2}
+== model utama: algoritma dipilih di lapisan validasi per lipatan ['svm', 'rf', 'rf', 'svm']
 -- uji permutasi label (svm, 100 kali)
       permutation 10/100
       permutation 20/100
@@ -81,5 +104,5 @@
       permutation 90/100
       permutation 100/100
    p = 0.0099 (teramati 0.898, nol rata-rata 0.502)
-   model akhir disimpan: /content/drive/MyDrive/Project-Skripsi/models/20261130-0727-05a877f/model_A_svm.joblib
-== selesai dalam 9.4 menit -> results/final/model_A
+   model akhir disimpan: /content/drive/MyDrive/Project-Skripsi/models/20261201-0836-a147350/model_A_svm.joblib
+== selesai dalam 10.9 menit -> results/final/model_A
