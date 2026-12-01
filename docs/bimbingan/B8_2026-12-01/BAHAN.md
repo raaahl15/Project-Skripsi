@@ -1,4 +1,4 @@
-# Bahan Bimbingan 8 — [tanggal]
+# Bahan Bimbingan 8 — 1 Des 2026
 Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM**
 
 > Disusun 30 Nov 2026 (berbantuan AI, wajib ditinjau dan dikuasai mahasiswa). Usulan jadwal: **Selasa, 1 Des 2026** (belum dikonfirmasi).
@@ -8,7 +8,7 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | Kolom | Isi |
 |---|---|
 | Bimbingan ke- | 8 |
-| Tanggal | [tanggal] |
+| Tanggal | Selasa, 1 Des 2026 (hasil: `HASIL.md`) |
 | Tercatat di SIMASTER | [ ] |
 
 ## 0. Keputusan yang diminta (urut prioritas)
@@ -67,4 +67,4 @@ Diuji pada kelompok yang **tidak dipakai melatih** (percobaan / donor / *plate*)
 2. Apakah keterbatasan (Model B hanya 100 sel/2 percobaan; Illinois = Jurkat, bukan sel primer) perlu ditambah eksperimen, atau cukup dibahas?
 
 ## 6. Isian SIMASTER (draf, diisi setelah bimbingan)
-[ISI setelah bimbingan: ringkasan satu paragraf dari HASIL.md]
+Sudah diisi → `HASIL.md` §7.

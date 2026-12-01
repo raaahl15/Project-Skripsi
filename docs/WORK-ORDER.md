@@ -2,7 +2,7 @@
 Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
 Judul (Simaster, ditetapkan bimbingan 4): *Klasifikasi Kondisi Sel CD4 pada Infeksi HIV Berdasarkan Citra Imaging Flow Cytometry
 Menggunakan Machine Learning*
-Terakhir diperbarui: **2026-11-26**
+Terakhir diperbarui: **2026-12-01**
 
 > Dokumen ini ditunjukkan saat bimbingan: (1) arahan dari setiap bimbingan, (2) status eksekusinya, (3) bukti/keluaran.
 > Diperbarui setiap selesai bimbingan (tambah WO baru) dan setiap ada progres (ubah status & bukti).
@@ -15,10 +15,10 @@ Terakhir diperbarui: **2026-11-26**
 | Indikator | Nilai |
 |---|---|
 | Minggu semester (asumsi mulai 1 Sep 2026) | **Minggu ke-11 dari 16** (panduan: minggu 7–10 = pengambilan data tahap akhir) |
-| Bimbingan formal tercatat | **7** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
-| Jeda sejak bimbingan terakhir | B7 26 Nov 2026; bimbingan berikutnya: **[ISI NANTI]** |
+| Bimbingan formal tercatat | **8** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov, 1 Des) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
+| Jeda sejak bimbingan terakhir | B8 1 Des 2026; bimbingan berikutnya: **B9 Rabu 2 Des** ("ketemu saya besok") |
 | Ujian (RESMI) | Draf PDF **9 Des** · hardcopy **11 Des** · ujian **21–23 Des 2026** · syarat **≥ 12 catatan SIMASTER dinilai pembimbing** → `docs/JADWAL-UJIAN-2026.md` |
-| Status WO | ✅ 4 · 🔄 13 · ⏳ 0 · ➖ 1 (total 18) |
+| Status WO | ✅ 4 · 🔄 13 · ⏳ 2 · ➖ 1 (total 20) |
 
 ## Daftar Work Order
 
@@ -42,6 +42,15 @@ Terakhir diperbarui: **2026-11-26**
 | WO-16 | B7 · 26 Nov | **Kuasai latar belakang** sebagai cerita utuh: cara identifikasi sel terinfeksi selama ini, prosedur (pewarnaan, alat, citra/grafik & arti sumbu), masalahnya | 🔄 | Cerita 5 babak + jawaban 30 detik → `docs/work-order/WO-16.md`; bukti kurasi manual & "arbitrary threshold" dari PDF Ananth 2024 yang sudah dibaca | Mahasiswa perlu menghafal; 5 pustaka pendukung belum dibaca |
 | WO-17 | B7 · 26 Nov | **Tinjauan metode terdahulu** + kekurangannya → posisi penelitian; banding pada dataset yang sama bila klaim lebih baik | 🔄 | 8 paper akses terbuka dibaca; tabel 3 kelompok + paragraf posisi penelitian + sikap atas klaim "lebih baik" → `docs/work-order/WO-17.md` | Celah ditopang Elfimov 2025 (IFC-HIV masih berbasis aturan) & Hennig 2017 ("highly manual and subjective"); mahasiswa wajib baca sendiri 3 paper penopang |
 | WO-18 | B7 · 26 Nov | **Kelas 4 kondisi** (tidak terinfeksi, aktif, laten, ditekan obat): definisi + sumber data, model multikelas | 🔄 | Definisi 7 kelas dalam 3 model bertingkat (Gambar III.2) + sumber & jumlah sel → `docs/work-order/WO-18.md`; EFV di heiDATA S3B diperiksa lewat paper Ananth 2024 → kontrol negatif praperlakuan, bukan kelas "ditekan obat" | Illinois tidak punya kelas tidak terinfeksi (hanya heiDATA Mock) → risiko model mengenali dataset; konfirmasi di B8 |
+| WO-19 | B8 · 1 Des | **Rantai pembentukan citra** (objek → optik → sensor → sinyal → rekonstruksi → citra → fitur → ML) per dataset, di naskah & lisan = pembeda Teknik Fisika | ⏳ | → `docs/work-order/WO-19.md` | Bab II belum membahas sensor/kamera |
+| WO-20 | B8 · 1 Des | **Alasan keputusan rekayasa** (akurasi, waktu, biaya) ditulis eksplisit di naskah | ⏳ | → `docs/work-order/WO-20.md` | Termasuk cek pemilihan "model terbaik" pada lipatan uji (Bab III.2.6) |
+
+## Hasil Bimbingan 8 (1 Des 2026) — rincian: `docs/bimbingan/B8_2026-12-01/HASIL.md`
+1. Setiap **keputusan rekayasa** (akurasi, waktu, biaya) harus dijelaskan alasannya di laporan → WO-20.
+2. Pembeda dengan Informatika/Elektro: tahu **bagaimana citra dihasilkan** (sensor → sinyal → citra) → WO-19.
+3. **Latih / validasi / uji** diluruskan; validasi adalah **metode**, bukan *random forest* (lanjutan WO-15).
+4. **Metrik** dipilih dari pertimbangan **FP vs FN**, bukan "nilainya paling tinggi" (lanjutan WO-15).
+5. B9 **besok (2 Des)**: harus sudah paham dan lancar. Keputusan Bahan B8 §0 (kelas, judul, intisari, format) tidak terekam [konfirmasi].
 
 ## Hasil Bimbingan 7 (26 Nov 2026) — rincian: `docs/bimbingan/B7_2026-11-26/HASIL.md`
 1. **Kelas:** 4 kondisi — tidak terinfeksi, terinfeksi (aktif), laten, ditekan obat → model 4 kelas; data dinilai cukup [ucapan akhir perlu konfirmasi] → WO-18.

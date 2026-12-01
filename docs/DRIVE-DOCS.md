@@ -27,9 +27,9 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 | B6 - 2026-11-09 | Materi WO-15 Metrik Evaluasi | 1CNf8u3hnusuBW759oRiX9j_zHeY2J4eEd3aMLbR7kFg | docs/materi/WO-15-metrik-evaluasi.md |
 | B7 - 2026-11-26 | Bahan Bimbingan 7 | 1OAsOOippS2x5aiKj4_zeoMZJGxgdoY81R76twf4HHUk | docs/bimbingan/B7_2026-11-26/BAHAN.md |
 | B7 - 2026-11-26 | Hasil Bimbingan 7 | 15kh77FgyZv0zlup89Lge6QkHnIwa_grb-JH8-QGeZ5k | docs/bimbingan/B7_2026-11-26/HASIL.md |
-| B8 - belum dijadwalkan | Bahan Bimbingan 8 | 1_Umgl7FeCNwvKP-xft1p7l27CMX3AinKFQzyl_S3Ars | docs/bimbingan/B8_belum-dijadwalkan/BAHAN.md |
-| B8 - belum dijadwalkan | Hasil Bimbingan 8 | 1Q_jX0WgNblUZYxDW6YhjV1Kf7llEjwFCTT4Qjd3c1SY | docs/bimbingan/B8_belum-dijadwalkan/HASIL.md |
-| B8 - belum dijadwalkan | Latihan Tanya-Jawab B8 | 1_QDKDh68H1fFjg3DVoKb_QG5GH65NDwoTM9DAuOYzgs | docs/bimbingan/B8_belum-dijadwalkan/LATIHAN.md |
+| B8 - 2026-12-01 | Bahan Bimbingan 8 | 1_Umgl7FeCNwvKP-xft1p7l27CMX3AinKFQzyl_S3Ars | docs/bimbingan/B8_2026-12-01/BAHAN.md |
+| B8 - 2026-12-01 | Hasil Bimbingan 8 | 1Q_jX0WgNblUZYxDW6YhjV1Kf7llEjwFCTT4Qjd3c1SY | docs/bimbingan/B8_2026-12-01/HASIL.md |
+| B8 - 2026-12-01 | Latihan Tanya-Jawab B8 | 1_QDKDh68H1fFjg3DVoKb_QG5GH65NDwoTM9DAuOYzgs | docs/bimbingan/B8_2026-12-01/LATIHAN.md |
 | B9 - belum dijadwalkan | Bahan Bimbingan 9 | 1o-6DtTRF1Cja-xJTgU1pDBoR99wlmy0XmKafyGz6SBY | docs/bimbingan/B9_belum-dijadwalkan/BAHAN.md |
 | B9 - belum dijadwalkan | Hasil Bimbingan 9 | 1FDcD6vAMfRHl0X_2sAIouCv3mv1tWcrqBuN7mMOvESs | docs/bimbingan/B9_belum-dijadwalkan/HASIL.md |
 | B10 - belum dijadwalkan | Bahan Bimbingan 10 | 1ycUSJRjoaCqjOQx-89rbyXNuVMlXyt59k-psOUQcIUQ | docs/bimbingan/B10_belum-dijadwalkan/BAHAN.md |
@@ -57,6 +57,8 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 | Work Order | WO-16 Latar belakang sebagai cerita utuh | 1nPGpA2yvabHEmvmNm4L7_YzIG5FSFC1NgEK2P4AsFJ4 | docs/work-order/WO-16.md |
 | Work Order | WO-17 Tinjauan metode terdahulu | 10ipOPxNQYlvHt8qVHqp5_RqGZxCoh39tSR5NgGkcZxs | docs/work-order/WO-17.md |
 | Work Order | WO-18 Kelas kondisi sel | 1zVhhCMy3FCjoEYccm72GEV7uxcD3wn9r1St7b_7g1PA | docs/work-order/WO-18.md |
+| Work Order | WO-19 Rantai pembentukan citra | 1romktpt9rq87mKMXdr4fygT_QKcQQAWFsbs5v9h1TKI | docs/work-order/WO-19.md |
+| Work Order | WO-20 Alasan keputusan rekayasa | 1QaG9OdIIPDGm8J6bFdmfb3eMZwXMx43afMrWBC_JQow | docs/work-order/WO-20.md |
 
 Link dokumen: `https://docs.google.com/document/d/<Doc ID>/edit`
 

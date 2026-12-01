@@ -1,14 +1,15 @@
 # STATUS (update di akhir setiap sesi)
-Terakhir diperbarui: 2026-11-30
+Terakhir diperbarui: 2026-12-01
 
 ## Posisi saat ini
-- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, 97 hlm, 0 error) — menunggu tinjauan mahasiswa lalu pembimbing (B8).
-- Minggu ke-13 dari ±16 minggu semester (asumsi mulai 1 Sep 2026).
+- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, 97 hlm, 0 error); B8 selesai → revisi WO-19/WO-20 + latihan lisan.
+- Minggu ke-14 dari ±16 minggu semester (asumsi mulai 1 Sep 2026).
 - **Jadwal resmi** (`docs/JADWAL-UJIAN-2026.md`): draf PDF **9 Des** · hardcopy **11 Des** · ujian **21–23 Des 2026**;
   syarat **≥ 12 catatan SIMASTER dinilai pembimbing**.
-- Bimbingan terlaksana: **7** (B1–B7). SIMASTER tercatat: B1, B2, B5, B6, B7 (5); B3 & B4 isian siap, belum dimasukkan.
-  **B8 diundur** (semula 30 Nov). Folder B8–B12 disiapkan (`docs/bimbingan/B<n>_belum-dijadwalkan/`, Drive `bimbingan/`),
-  usulan: B8 1 Des · B9 2 Des · B10 4 Des · B11 7 Des · B12 8 Des.
+- Bimbingan terlaksana: **8** (B1–B8; B8 = 1 Des, `docs/bimbingan/B8_2026-12-01/HASIL.md`). SIMASTER tercatat: B1, B2, B5, B6, B7 (5);
+  B3, B4, B8 isian siap, belum dimasukkan. **B9 besok, Rabu 2 Des** (kata pembimbing). Usulan berikutnya: B10 4 Des · B11 7 Des · B12 8 Des.
+- B8: pembimbing meminta alasan keputusan rekayasa (akurasi/waktu/biaya) & rantai pembentukan citra di naskah; jawaban lisan
+  latih/validasi/uji ("validasi pakai *random forest*") dan alasan metrik ("nilainya paling tinggi") **belum diterima**.
 
 ## Sudah selesai
 - **Run ML final Colab** `20261130-0059-d6d0b24` (diulang identik `20261130-0727-05a877f`), `results/final/README.md`:
@@ -20,9 +21,11 @@ Terakhir diperbarui: 2026-11-30
 - Gambar 3.1 & 3.2 (`thesis/figures/`), konverter `scripts/gdoc_tab_to_latex.py`; rapi-rapi repo/Drive 30 Nov (lihat RIWAYAT).
 
 ## Berikutnya (maks. 3)
-1. **Mahasiswa:** baca seluruh PDF; sesuaikan bagian pribadi (kata pengantar, persembahan, motto); cek 11 komentar `% CEK`.
-2. **Mahasiswa:** masukkan B3 & B4 ke SIMASTER; jadwalkan B8–B12 dengan pembimbing (perlu 12 dinilai sebelum 9 Des).
-3. **Mahasiswa:** verifikasi pustaka → pindahkan dari `refs-kandidat.bib` ke `refs.bib` (masih kosong); cari NIP pembimbing.
+1. **Untuk B9 (2 Des):** mahasiswa hafal jawaban validasi (metode bersarang, bukan algoritma) & metrik dari FP/FN (`B8.../HASIL.md` §8);
+   siapkan Bahan + Latihan B9.
+2. **Naskah:** WO-19 (sensor & rantai akuisisi per dataset, Bab II/III) dan WO-20 (tabel keputusan rekayasa, Bab III); periksa
+   pemilihan "model terbaik" pada lipatan uji (Bab III.2.6).
+3. **Mahasiswa:** isi SIMASTER B3, B4, B8; verifikasi pustaka → `refs.bib` (masih kosong).
 
 ## Blocker / pertanyaan terbuka
 - Persetujuan pembimbing atas desain 3 model bertingkat, judul baru (surat ganti judul), dan Intisari (Abstract menyusul).

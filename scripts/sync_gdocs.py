@@ -40,10 +40,13 @@ SYNC = [  # (repo markdown, Drive folder, Google Doc title)
     ("docs/work-order/WO-16.md", "Work Order", "WO-16 Latar belakang sebagai cerita utuh"),
     ("docs/work-order/WO-17.md", "Work Order", "WO-17 Tinjauan metode terdahulu"),
     ("docs/work-order/WO-18.md", "Work Order", "WO-18 Kelas kondisi sel"),
-    # B8-B12 (prepared 30 Nov 2026; rename folder "B<n> - belum dijadwalkan" -> "B<n> - <YYYY-MM-DD>" once the date is set)
+    ("docs/work-order/WO-19.md", "Work Order", "WO-19 Rantai pembentukan citra"),
+    ("docs/work-order/WO-20.md", "Work Order", "WO-20 Alasan keputusan rekayasa"),
+    *[(f"docs/bimbingan/B8_2026-12-01/{f}.md", "B8 - 2026-12-01", t)
+      for f, t in (("BAHAN", "Bahan Bimbingan 8"), ("HASIL", "Hasil Bimbingan 8"), ("LATIHAN", "Latihan Tanya-Jawab B8"))],
+    # B9-B12 (prepared 30 Nov 2026; rename folder "B<n> - belum dijadwalkan" -> "B<n> - <YYYY-MM-DD>" once the date is set)
     *[(f"docs/bimbingan/B{n}_belum-dijadwalkan/{f}.md", f"B{n} - belum dijadwalkan", f"{t} Bimbingan {n}")
-      for n in range(8, 13) for f, t in (("BAHAN", "Bahan"), ("HASIL", "Hasil"))],
-    ("docs/bimbingan/B8_belum-dijadwalkan/LATIHAN.md", "B8 - belum dijadwalkan", "Latihan Tanya-Jawab B8"),
+      for n in range(9, 13) for f, t in (("BAHAN", "Bahan"), ("HASIL", "Hasil"))],
 ]
 CSS = ("body{font-family:Arial,sans-serif;font-size:11pt;line-height:1.4}table{border-collapse:collapse}"
        "th,td{border:1px solid #9FB3CF;padding:4px 6px;vertical-align:top}th{background:#E6F0FA}"
