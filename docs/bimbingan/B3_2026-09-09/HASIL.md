@@ -25,17 +25,22 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **N
 ## Arahan berikutnya & jadwal
 - Bimbingan berikutnya: 2026-09-23.
 
-## Isian SIMASTER (dicatat 26 Nov 2026, isi asli B3) — salin ke form
+## Isian SIMASTER (isi asli B3; disiapkan 26 Nov, dirapikan 1 Des 2026) — salin ke form
 > B3 terjadi sebelum persetujuan judul sehingga belum tercatat. Dicatat untuk memenuhi syarat ≥ 12 catatan (`docs/JADWAL-UJIAN-2026.md`).
+> Tanggal = hari dimasukkan ke SIMASTER (sesuaikan bila berbeda).
 
 | Kolom form | Isi |
 |---|---|
-| Dosen Pembimbing | Nopriadi, S.T., M.Sc. |
-| Tanggal | 26 November 2026 [sesuaikan] |
-| Topik Bimbingan | Penyesuaian judul dan arah penelitian: ekstraksi fitur fisis/bio-optik sel CD4 |
+| Dosen Pembimbing | Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM |
+| Tanggal | 1 Desember 2026 [sesuaikan] |
+| Topik Bimbingan | Penyesuaian judul dan arah penelitian: ekstraksi fitur fisis/bio-optik sel T CD4 |
 | Dokumen | `docs/bimbingan/B3_2026-09-09/Fitur-Citra_Rahul.pdf` (±330 KB; dari `docs/materi/WO-14-fitur-heidata.md`) |
 
 **Catatan Bimbingan** (teks polos):
 ```
-Mahasiswa mengajukan usulan judul tentang pemodelan pemrosesan sinyal bio-optik dan klasifikasi sel CD4+ akibat induksi protein HIV-1 menggunakan deep learning berbasis imaging flow cytometry. Pembimbing menilai judul tersebut terlalu sulit untuk jenjang S1 dan menyarankan judul yang lebih sederhana tentang klasifikasi kondisi sel CD4 pada citra imaging flow cytometry. Pembimbing menegaskan bahwa tugas penelitian bukan sekadar membuat program untuk menghasilkan akurasi terbaik, tetapi mengetahui karakteristik fisik atau bio-optik yang membedakan sel normal, terinfeksi, dan mati, sehingga diperlukan ekstraksi fitur yang tidak dapat dilakukan oleh deep learning. Tindak lanjut: menyesuaikan judul sesuai saran pembimbing dan mengidentifikasi fitur fisis/bio-optik pembeda kondisi sel; dokumen terlampir berisi definisi, rumus, dan arti fisis fitur citra yang kini digunakan.
+1. Mahasiswa mengajukan usulan judul tentang pemodelan pemrosesan sinyal bio-optik dan klasifikasi sel CD4+ akibat induksi protein HIV-1 menggunakan deep learning berbasis imaging flow cytometry.
+2. Pembimbing menilai judul tersebut terlalu sulit untuk jenjang S1 dan menyarankan judul yang lebih sederhana tentang klasifikasi kondisi sel CD4 pada citra imaging flow cytometry.
+3. Pembimbing menegaskan bahwa tugas penelitian bukan sekadar membuat program untuk menghasilkan akurasi terbaik, tetapi mengetahui karakteristik fisik atau bio-optik yang membedakan sel normal, terinfeksi, dan mati.
+4. Karena itu diperlukan ekstraksi fitur yang dapat ditafsirkan secara fisis, sesuatu yang tidak dapat dilakukan oleh deep learning.
+Tindak lanjut: menyesuaikan judul sesuai saran pembimbing dan mengidentifikasi fitur fisis/bio-optik pembeda kondisi sel. Dokumen terlampir berisi definisi, rumus, dan arti fisis fitur citra yang kini digunakan.
 ```

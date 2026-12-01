@@ -1,5 +1,5 @@
 # STATUS (update di akhir setiap sesi)
-Terakhir diperbarui: 2026-11-30
+Terakhir diperbarui: 2026-12-01
 
 ## Posisi saat ini
 - Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, 97 hlm, 0 error) — menunggu tinjauan mahasiswa lalu pembimbing (B8).
@@ -11,6 +11,7 @@ Terakhir diperbarui: 2026-11-30
   usulan: B8 1 Des · B9 2 Des · B10 4 Des · B11 7 Des · B12 8 Des.
 
 ## Sudah selesai
+- Isian SIMASTER B3 dirapikan (1 Des) dan draf isian B8 disiapkan dari Bahan B8 (`B8_belum-dijadwalkan/BAHAN.md` §6; sesuaikan setelah bimbingan)
 - **Run ML final Colab** `20261130-0059-d6d0b24` (diulang identik `20261130-0727-05a877f`), `results/final/README.md`:
   A ROC AUC 0,955 · B 0,838 · C 0,910; semua uji permutasi p < 0,01.
 - **Naskah LaTeX** (30 Nov): Bab I–V ditinjau per bab lalu dikonversi; Intisari (188 kata), Abstract (185 kata), Lampiran A (rumus
