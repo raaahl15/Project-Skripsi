@@ -16,7 +16,7 @@ Terakhir diperbarui: **2026-12-01**
 |---|---|
 | Minggu semester (asumsi mulai 1 Sep 2026) | **Minggu ke-11 dari 16** (panduan: minggu 7–10 = pengambilan data tahap akhir) |
 | Bimbingan formal tercatat | **8** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov, 1 Des) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
-| Jeda sejak bimbingan terakhir | B8 1 Des 2026; bimbingan berikutnya: **B9 Rabu 2 Des** ("ketemu saya besok") |
+| Jeda sejak bimbingan terakhir | B8 1 Des 2026; bimbingan berikutnya: **B9 Kamis 3 / Jumat 4 Des** |
 | Ujian (RESMI) | Draf PDF **9 Des** · hardcopy **11 Des** · ujian **21–23 Des 2026** · syarat **≥ 12 catatan SIMASTER dinilai pembimbing** → `docs/JADWAL-UJIAN-2026.md` |
 | Status WO | ✅ 4 · 🔄 13 · ⏳ 2 · ➖ 1 (total 20) |
 
@@ -50,7 +50,7 @@ Terakhir diperbarui: **2026-12-01**
 2. Pembeda dengan Informatika/Elektro: tahu **bagaimana citra dihasilkan** (sensor → sinyal → citra) → WO-19.
 3. **Latih / validasi / uji** diluruskan; validasi adalah **metode**, bukan *random forest* (lanjutan WO-15).
 4. **Metrik** dipilih dari pertimbangan **FP vs FN**, bukan "nilainya paling tinggi" (lanjutan WO-15).
-5. B9 **besok (2 Des)**: harus sudah paham dan lancar. Keputusan Bahan B8 §0 (kelas, judul, intisari, format) tidak terekam [konfirmasi].
+5. B9 **Kamis 3 / Jumat 4 Des**: harus sudah paham dan lancar. Keputusan Bahan B8 §0 (kelas, judul, intisari, format) tidak terekam [konfirmasi].
 
 ## Hasil Bimbingan 7 (26 Nov 2026) — rincian: `docs/bimbingan/B7_2026-11-26/HASIL.md`
 1. **Kelas:** 4 kondisi — tidak terinfeksi, terinfeksi (aktif), laten, ditekan obat → model 4 kelas; data dinilai cukup [ucapan akhir perlu konfirmasi] → WO-18.

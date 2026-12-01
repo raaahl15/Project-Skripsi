@@ -1,4 +1,4 @@
-﻿# Riwayat Pengerjaan
+# Riwayat Pengerjaan
 
 > Log setiap sesi pengerjaan (oleh pengguna maupun agent). **Wajib ditambah di akhir setiap sesi.**
 > Entri terbaru di paling atas. Perubahan *sistem* juga dicatat di `MASTER-SKRIPSI-SETUP.md` bagian 10.
@@ -22,13 +22,13 @@
   (parafrase, keputusan, WO, isian SIMASTER §7, catatan jawaban §8).
 - **Isi B8:** (1) keputusan rekayasa (akurasi, waktu, biaya) wajib dijelaskan di laporan; (2) pembeda dengan Informatika = tahu rantai
   pembentukan citra (objek → sensor → sinyal → citra → model); (3) latih/validasi/uji diluruskan — validasi adalah metode, bukan *random
-  forest*; (4) metrik dipilih dari FP vs FN, bukan "nilainya paling tinggi"; (5) B9 besok, harus lancar. Keputusan Bahan §0 tidak terekam.
+  forest*; (4) metrik dipilih dari FP vs FN, bukan "nilainya paling tinggi"; (5) harus lancar di B9 (pembimbing: "besok"; dikonfirmasi mahasiswa: Kamis 3 atau Jumat 4 Des). Keputusan Bahan §0 tidak terekam.
 - **Catatan Kai:** Bab III.2.6 memilih algoritma terbaik dengan MCC pada lipatan uji — bertentangan dengan definisi pembimbing (pemilihan
   model = validasi) → diperiksa di WO-20.
 - **File/Drive berubah:** folder `docs/bimbingan/B8_belum-dijadwalkan` → `B8_2026-12-01` (Drive `B8 - 2026-12-01`, ID dokumen tetap);
   `HASIL.md`, `BAHAN.md` (tanggal); `WO-19.md`, `WO-20.md` baru (Google Doc baru, ID di `DRIVE-DOCS.md`); `WO-15.md`, `WO-18.md`
   (tanggapan B8); `WORK-ORDER.md`; `scripts/sync_gdocs.py`; `DRIVE-DOCS.md`; `STATUS.md`. Google Docs disinkron.
-- **Berikutnya:** Bahan + Latihan B9 (2 Des); WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
+- **Berikutnya:** Bahan + Latihan B9 (Kamis 3 / Jumat 4 Des); WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
 
 ---
 

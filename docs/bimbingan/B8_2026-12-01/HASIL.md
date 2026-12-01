@@ -79,7 +79,7 @@ tulis" [konteks perlu konfirmasi: catatan pembimbing?]. Ditutup dengan "apakah s
 - **Bab II.2.7 / III.3**: alasan metrik ditulis dari sudut FP/FN pada tiap model (lihat §8).
 
 ## 6. Jadwal bimbingan berikutnya
-- B9: **Rabu, 2 Des 2026** ("ketemu saya besok", sesuai usulan jadwal) — materi: latih/validasi/uji, metode validasi, metrik dari FP/FN,
+- B9: **Kamis 3 Des atau Jumat 4 Des 2026** (dikonfirmasi mahasiswa 1 Des; di rekaman pembimbing menyebut "besok") — materi: latih/validasi/uji, metode validasi, metrik dari FP/FN,
   rantai pembentukan citra, harus dijawab lancar. Target ≥ 12 catatan SIMASTER dinilai sebelum 9 Des.
 
 ## 7. Isian SIMASTER — salin ke form
