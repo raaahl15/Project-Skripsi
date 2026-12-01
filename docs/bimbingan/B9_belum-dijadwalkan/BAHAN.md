@@ -26,7 +26,7 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | WO | Tugas | Status | Ringkasan |
 |---|---|---|---|
 | WO-15 | Latih/validasi/uji & metrik "di luar kepala" | 🔄 | Jawaban baru: validasi = metode (validasi silang bersarang per kelompok); metrik dipilih dari FP/FN (§2, LATIHAN A–B) |
-| WO-19 | Rantai pembentukan citra | 🔄 | Kerangka §3; naskah Bab II (sensor) menyusul |
+| WO-19 | Rantai pembentukan citra | 🔄 | Spesifikasi akuisisi 3 dataset **terverifikasi** dari paper + metadata berkas (§3); naskah Bab II/III menyusul |
 | WO-20 | Alasan keputusan rekayasa | 🔄 | Kerangka tabel §4; data waktu dari `metrics.json` |
 
 ## 2. Metrik dari sudut FP/FN (data uji, model terbaik saat ini)
@@ -40,19 +40,46 @@ Mengapa bukan akurasi: kelas timpang. Contoh Model C: model yang selalu menjawab
 tetapi *balanced accuracy* 0,33 (setara tebak acak 3 kelas). *Balanced accuracy* = rata-rata sensitivitas tiap kelas, jadi FN setiap
 kelas dihitung setara walau ukurannya berbeda. ROC AUC tidak bergantung ambang, sehingga ambang dapat digeser untuk menurunkan FN.
 
-## 3. Rantai pembentukan citra (draf, untuk WO-19)
-Objek (sel + penanda) → interaksi cahaya (*brightfield*: penyerapan & beda indeks bias; fluoresensi: eksitasi → emisi) → optik
-(objektif, NA → PSF, batas Rayleigh) → filter → **sensor** (foton → muatan listrik; derau tembak & baca; saturasi) → digitalisasi
-(ADC, 16 bit di heiDATA) → rekonstruksi/pengolahan (*z-stack* → MIP; pelacakan sel *time-lapse*) → citra → segmentasi → **fitur
-fisis** → model ML.
+## 3. Rantai pembentukan citra (WO-19) — **terverifikasi 1 Des 2026**
+Rantai umum: objek (sel + penanda) → interaksi cahaya (*brightfield*: serapan & beda indeks bias; fluoresensi: eksitasi → emisi) →
+lensa objektif (NA → PSF, batas Rayleigh d = 0,61λ/NA) → filter (memisahkan panjang gelombang) → **sensor** (foton → fotoelektron;
+derau tembak, derau baca, saturasi) → digitalisasi (ADC) → rekonstruksi (*z-stack* → MIP; *time-lapse* → lintasan per sel) → citra →
+segmentasi → **fitur fisis** → model ML.
 
-| Dataset | Alat | Sumber kontras | Data akuisisi (Bab III.1) |
+### 3a. Spesifikasi akuisisi per dataset
+| Tahap rantai | **Essig** (Model A) | **heiDATA** (Model B) | **Illinois** (Model C) |
 |---|---|---|---|
-| Essig | *Imaging flow cytometry* ImageStreamX Mk II, 60× [cek ke paper] | *Brightfield* (serap + fase) | sel per berkas HDF5, multikanal |
-| heiDATA | Mikroskop konfokal fluoresensi | Fluoresensi Lamin B1, kapsid CA | *z-stack* 16 bit, 512×512, 0,133 µm/piksel |
-| Illinois | Mikroskop *widefield* fluoresensi *time-lapse* | GFP reporter | tiap 15 menit, 0,646 µm/piksel |
+| Objek & penanda | Sel T CD4 memori + sel B-LCL; kanal *brightfield* tanpa pewarna (pewarna lain hanya untuk cek label) | Sel T CD4 primer istirahat, difiksasi; antibodi anti-kapsid (CA) & anti-Lamin B1 + antibodi sekunder Alexa Fluor | Sel Jurkat hidup dengan sirkuit gen HIV minimal + reporter **GFP** |
+| Instrumen | Amnis **ImageStreamX Mark II** (*imaging flow cytometer*): sel mengalir satu per satu | PerkinElmer **UltraVIEW VoX** 3D ***spinning disk confocal*** | **Nikon Ti** (*widefield* fluoresensi), fokus dijaga *Perfect Focus System* |
+| Sumber cahaya | 5 laser: 405, 488, 561, 592, 640 nm; *brightfield* = cahaya transmisi | Laser kanal 405, 488, 568, 640 nm | Spectra/Aura multi-garis; yang aktif **470 nm** (daya 22%); emisi GFP **530 nm** |
+| Objektif | **60×, NA 0,9** | **100× imersi minyak** (NA tidak disebut di paper) | **Plan Apo λ 10×, NA 0,45**, udara (n = 1) |
+| Sensor | **CCD mode TDI** (*time-delay integration*), 2 kamera, hingga 12 kanal | Kamera (jenis tidak disebut di paper) | Kamera **Flash4.0** (sCMOS), *binning* 1×1, eksposur **100 ms** |
+| Digitalisasi & ukuran piksel | **0,3 µm/piksel** | 16 bit, 512×512, **0,133 µm/piksel** | 16 bit, 2048×2044, **0,646 µm/piksel** |
+| Rekonstruksi | Satu citra per sel per kanal (HDF5) | *z-stack* 31–36 irisan, jarak **0,2 µm** → MIP (Pers. 2.1) | 192 bingkai selama 48 jam (**tiap 15 menit**) → pelacakan sel → lintasan intensitas GFP |
+| Fitur fisis (Lampiran A) | Bentuk, tekstur, gradien *brightfield* (batas indeks bias) | Jumlah titik kapsid (deteksi LoG σ 1–3 piksel ≈ ukuran PSF) di inti & tepi inti | Kemiringan & fluktuasi intensitas GFP (dI/dt = k_p − γI) |
+| Sumber | Shetab Boushehri dkk. 2023 (Methods); situs Cytek (TDI-CCD, NA, piksel) | Ananth dkk. 2024 (Methods); metadata TIFF dataset | **Metadata berkas ND2** sumur demo (`WellK16`, direkam 29 Okt 2017) |
 
-Jenis detektor tiap alat (kamera CCD/sCMOS, PMT konfokal) **belum diverifikasi** dari paper sumber → diisi setelah dicek (aturan 7).
+### 3b. Analisis fisis (bahan jawaban "di mana Teknik Fisikanya")
+- **Kecocokan sensor–optik (Illinois):** piksel kamera Flash4.0 6,5 µm ÷ perbesaran 10× = 0,65 µm, sama dengan kalibrasi metadata
+  0,646 µm → ukuran piksel di sampel = ukuran piksel sensor / perbesaran. [6,5 µm = spesifikasi umum ORCA-Flash4.0, belum dirujuk]
+- **Resolusi vs sampling (Illinois):** d = 0,61 × 530 nm / 0,45 ≈ **0,72 µm**; Nyquist menuntut piksel ≤ d/2 ≈ 0,36 µm, tetapi piksel
+  0,646 µm → **di bawah Nyquist**. Tidak masalah untuk tujuan ini karena fiturnya intensitas rata-rata seluruh sel (diameter sel jauh
+  lebih besar dari piksel), bukan detail di dalam sel. Pilihan 10× = keputusan rekayasa: medan pandang luas → banyak sel per sumur
+  selama 48 jam (384 sumur × 7 *plate*).
+- **Resolusi (heiDATA):** objektif 100× minyak; bila NA ≈ 1,4 (contoh di Bab II, NA asli tidak disebut) dan emisi ≈ 600 nm, d ≈ 0,26 µm
+  → piksel 0,133 µm ≈ d/2, **memenuhi Nyquist**. Kapsid HIV (~0,1 µm) < d → tampak sebagai bercak PSF; jumlah titik = batas bawah jumlah
+  kapsid. *Spinning disk* = banyak lubang jarum berputar → menolak cahaya di luar fokus seperti konfokal tetapi lebih cepat; irisan
+  0,2 µm lalu MIP.
+- **TDI-CCD (Essig):** sel bergerak dalam aliran; muatan di CCD digeser sinkron dengan kecepatan sel, sehingga sinyal terkumpul lebih
+  lama **tanpa kabur gerak**. *Brightfield* tanpa pewarna → kontras dari serapan dan beda indeks bias (sel mati: membran rusak,
+  struktur internal berubah → tekstur/gradien berbeda).
+- **Derau & efek *batch*:** intensitas bergantung daya laser/LED, eksposur, dan efisiensi deteksi → antar-percobaan berbeda → alasan
+  validasi per percobaan/*plate* dan alasan fitur intensitas Lamin B1 bocor (0,73 → 0,45).
+
+### 3c. Yang masih perlu dirujuk sebelum masuk naskah
+- Spesifikasi Cytek (TDI-CCD, NA 0,9, 0,3 µm/piksel) → tambahkan sebagai pustaka web (situs pabrikan), atau cukup "60×" sesuai paper.
+- Jenis kamera & NA heiDATA tidak disebut di paper → **jangan disebut**; tulis "objektif 100× imersi minyak".
+- Metadata ND2 Illinois = data primer dari dataset [@lu2022dataset] → boleh dikutip sebagai "metadata berkas citra".
 
 ## 4. Keputusan rekayasa — contoh isi tabel (WO-20)
 | Keputusan | Alternatif | Pertimbangan | Bukti |

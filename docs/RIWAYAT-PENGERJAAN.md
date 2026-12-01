@@ -32,6 +32,10 @@
   rantai pembentukan citra, tabel keputusan rekayasa, jadwal B10–B12) dan `LATIHAN.md` baru (16 soal: latih/validasi/uji, FP/FN per model dengan
   angka `metrics.json`, pembentukan citra, keputusan rekayasa). Waktu run per algoritma diambil dari `metrics.json` (C: RF 1.466 s vs logreg 146 s).
   Google Doc baru: Latihan Tanya-Jawab B9.
+- **Verifikasi rantai pembentukan citra (WO-19):** teks paper diekstrak dengan `pdftotext` (MiKTeX); metadata ND2 Illinois dibaca dengan
+  paket `nd2` (.venv), TIFF heiDATA dengan `tifffile`. Essig: ImageStreamX Mk II 5 laser 60× (paper) + TDI-CCD, NA 0,9, 0,3 µm/px (situs
+  Cytek); heiDATA: UltraVIEW VoX *spinning disk*, 100× minyak, z 0,2 µm (paper), kamera/NA tidak dilaporkan; Illinois: Nikon Ti, Plan Apo
+  10×/0,45, Flash4.0, 470/530 nm, 100 ms, 192 bingkai/48 jam (metadata). Bahan B9 §3 (tabel + analisis Nyquist/TDI) dan Latihan 13–13d.
 - **Berikutnya:** latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
 
 ---

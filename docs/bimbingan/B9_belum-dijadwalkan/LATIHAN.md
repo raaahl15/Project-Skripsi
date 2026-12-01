@@ -74,9 +74,25 @@ PSF → jumlah titik = batas bawah jumlah kapsid; intensitas fluoresensi sebandi
 bergantung kondisi akuisisi → fitur intensitas rentan efek *batch*, sehingga validasi dibagi per percobaan; kemiringan GFP = laju produksi
 − degradasi (dI/dt = k_p − γI).
 
-**13. Alatnya apa saja?** Essig: *imaging flow cytometry* (ImageStreamX Mk II, 60×), heiDATA: konfokal fluoresensi (0,133 µm/piksel),
-Illinois: *widefield* fluoresensi *time-lapse* (0,646 µm/piksel, tiap 15 menit). Jenis sensor tiap alat: **cek dulu di paper** sebelum
-diucapkan.
+**13. Alatnya apa saja?** (terverifikasi; rincian Bahan B9 §3a)
+- **Essig**: ImageStreamX Mark II, *imaging flow cytometer*, objektif 60× (NA 0,9), 5 laser, sensor **CCD mode TDI**, 0,3 µm/piksel.
+- **heiDATA**: *spinning disk confocal* PerkinElmer UltraVIEW VoX, objektif 100× minyak, *z-stack* jarak 0,2 µm, 16 bit, 0,133 µm/piksel.
+  Jenis kamera tidak disebut di paper — kalau ditanya, jawab "tidak dilaporkan di paper sumber".
+- **Illinois**: Nikon Ti *widefield*, Plan Apo 10× NA 0,45, eksitasi 470 nm, emisi GFP 530 nm, kamera sCMOS Flash4.0, eksposur 100 ms,
+  16 bit, 0,646 µm/piksel, 192 bingkai selama 48 jam (tiap 15 menit).
+
+**13a. Kenapa ukuran piksel Illinois 0,646 µm?** Piksel sensor (6,5 µm) dibagi perbesaran objektif (10×) ≈ 0,65 µm.
+
+**13b. Apakah citranya cukup tajam? (Nyquist)** Illinois: d = 0,61 × 530 / 0,45 ≈ 0,72 µm; Nyquist perlu piksel ≤ 0,36 µm, padahal
+0,646 µm → di bawah Nyquist. Tidak masalah karena fiturnya intensitas rata-rata **seluruh sel**, bukan detail dalam sel; 10× dipilih agar
+medan pandang luas dan banyak sel terpantau 48 jam. heiDATA: piksel 0,133 µm ≈ setengah batas resolusi objektif minyak 100× → cukup untuk
+titik kapsid (bercak PSF).
+
+**13c. Apa itu TDI?** Pada *imaging flow cytometry* sel bergerak; CCD menggeser muatan sinkron dengan kecepatan sel, jadi cahaya dari sel
+yang sama terus dijumlahkan → sinyal lebih kuat tanpa kabur gerak.
+
+**13d. Kenapa *spinning disk*?** Banyak lubang jarum berputar → cahaya di luar bidang fokus ditolak (seperti konfokal) tetapi seluruh medan
+tercitra cepat oleh kamera; irisan 0,2 µm lalu digabung dengan proyeksi intensitas maksimum.
 
 ## D. Keputusan rekayasa (B8: akurasi, waktu, biaya)
 **14. Kenapa *random forest* di Model C?** *Balanced accuracy* 0,776 vs regresi logistik 0,736, tetapi butuh ±10× lebih lama (1.466 s vs
