@@ -2,7 +2,9 @@
 Terakhir diperbarui: 2026-12-01
 
 ## Posisi saat ini
-- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, **105 hlm**, 0 error) — revisi B8 sudah masuk (1 Des): II.2.2 sensor &
+- **Run Colab baru `20261201-0836-a147350`** (1 Des): algoritma dipilih di lapisan validasi. A 0,898/0,955 · B 0,820/0,828 ·
+  C 0,773/0,907 (bAcc/ROC AUC), p < 0,01. Bab III.2.6, IV, V, Intisari, Abstract, Lampiran B sudah memakai angka ini (PDF 107 hlm).
+- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, **107 hlm**, 0 error) — revisi B8 sudah masuk (1 Des): II.2.2 sensor &
   rantai citra, II.2.6 peran latih/validasi/uji, II.2.7 metrik dari FP/FN, Tabel 3.2 akuisisi, III.2.7 + Tabel 3.4 keputusan rekayasa,
   III.3, IV.2.2, IV.2.6, V.2. Peta jawaban: Bahan B9 §0a. Drive `draf-pdf/Draf Skripsi - 2026-12-01.pdf`.
 - Minggu ke-14 dari ±16 minggu semester (asumsi mulai 1 Sep 2026).
@@ -27,7 +29,7 @@ Terakhir diperbarui: 2026-12-01
 1. **Untuk B9 (Kamis 3 / Jumat 4 Des):** mahasiswa hafal jawaban validasi (metode bersarang, bukan algoritma) & metrik dari FP/FN (`B8.../HASIL.md` §8);
    siapkan Bahan + Latihan B9.
 2. **Mahasiswa:** baca bagian naskah yang baru (peta Bahan B9 §0a) dan 3 komentar `% CEK` baru (SNR sensor, TDI, piksel Flash4.0);
-   B9: putuskan apakah algoritma dipilih ulang di lapisan validasi (perlu run Colab ulang).
+   B9: laporkan pemilihan algoritma di lapisan validasi (sudah dijalankan) dan minta persetujuan.
 3. **Mahasiswa:** isi SIMASTER B3, B4, B8; verifikasi pustaka → `refs.bib` (masih kosong).
 
 ## Blocker / pertanyaan terbuka

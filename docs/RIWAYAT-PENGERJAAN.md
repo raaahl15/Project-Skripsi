@@ -51,7 +51,17 @@
   akhir memakai algoritma yang paling sering terpilih; README per model mencantumkan algoritma terpilih per lipatan. `report.py`:
   kolom "Algoritma". Uji cepat lokal Model B (100 sel = data penuh; bootstrap 50, permutasi 5): `pilih` bAcc 0,820, ROC AUC 0,828
   (terpilih rf 1/2, logreg 1/2) vs cara lama rf 0,869/0,838. **Angka naskah menunggu run Colab** (perkiraan ±80 menit: A 9, B 8, C 62).
-- **Berikutnya:** pengguna menjalankan notebook Colab (Run all) → Kai memperbarui Bab III.2.6, IV, V, Intisari, Abstract; latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
+- **Run Colab `20261201-0836-a147350`** (pengguna, ±80 menit; B 5,8 · C 63,7 · A 10,9 menit) di-push ke GitHub (`035f300`). Metrik per
+  algoritma identik dengan run 30 Nov. Model utama `pilih`: A 0,898 [0,88–0,91] / MCC 0,800 / AUC 0,955 (SVM 2, RF 2); B 0,820 [0,76–0,88] /
+  0,639 / 0,828 (RF uji 1G; S3B skor validasi seri 0,976 → regresi logistik, sensitivitas S3B 0,45); C 0,773 / 0,627 / 0,907 (RF 6, SVM 1).
+  Permutasi: A SVM 0,898 vs nol p95 0,521; B logreg 0,787 vs 0,571; C logreg 0,736 vs 0,329; semua p < 0,01.
+- **Naskah diperbarui dengan angka baru:** III.2.6 (cara pemilihan, bukan lagi pengakuan), III.2.6 permutasi, Tabel 3.4 (+baris pemilihan
+  algoritma; Lamin 0,42–0,52), IV.1.2–IV.1.4 (baris "model utama", algoritma terpilih per lipatan di Tabel 4.4/4.6/4.8, matriks konfusi
+  baru: A FN 122/FP 87, B FN 22, C laten 0,704), Tabel 4.5 & 4.10 (B selisih skema 0,049 dijelaskan = letak ambang, bukan *batch*),
+  IV.2.2–IV.2.6 (paragraf baru perbandingan pilih vs cara lama: optimisme 0,002/0,049/0,003; keterbatasan ketujuh diganti permutasi tanpa
+  pemilihan ulang), V.1 & V.2, Intisari (190 kata) & Abstract (191 kata), Lampiran B (run ID). Fitur terpenting Model B kini perinuklear
+  0,234 ≈ inti 0,223. PDF 107 hlm, 0 error; Tabel 4.4/4.6/4.8 dirapikan. Bahan & Latihan B9 diperbarui (soal 5, 5a, 8).
+- **Berikutnya:** latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
 
 ---
 

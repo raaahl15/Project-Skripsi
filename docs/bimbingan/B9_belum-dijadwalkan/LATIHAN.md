@@ -29,9 +29,16 @@ logistik adalah **model yang divalidasi**, bukan metode validasinya.
 Model terlalu menyesuaikan data latih (termasuk deraunya) sehingga gagal pada data baru. Dicegah dengan memilih pengaturan berdasarkan
 skor **validasi**, membatasi kerumitan model (mis. kedalaman pohon, parameter C SVM), dan menguji pada kelompok yang tidak dilihat.
 
-**5. (Jebakan) Model terbaik kamu pilih pakai data apa?**
-Jawaban jujur saat ini: algoritma terbaik dipilih dari MCC pada gabungan lipatan uji — ini **sedang diperbaiki** menjadi dipilih di lapisan
-dalam (validasi), sesuai definisi Bapak (Bahan B9 §0.2). Jangan dijawab seolah sudah benar.
+**5. Model (algoritma) kamu pilih pakai data apa?**
+"Pakai **data validasi**, bukan data uji. Di setiap lipatan luar, ketiga algoritma dicari hiperparameternya di lapisan dalam; algoritma dengan
+*balanced accuracy* validasi tertinggi dipilih, lalu baru diuji sekali pada kelompok uji. Kalau skornya sama, dipilih yang lebih sederhana."
+Hasilnya: Model A SVM 2 + RF 2 lipatan; Model B RF (uji 1G) + regresi logistik (uji S3B, skor validasi ketiganya sama 0,976); Model C RF 6 + SVM 1.
+Sebelumnya (sampai 30 Nov) algoritma dipilih dari data uji; setelah diperbaiki angkanya turun sedikit (A 0,900 → 0,898; B 0,869 → 0,820;
+C 0,776 → 0,773). Selisih itu = optimisme kalau memilih pakai data uji — bukti kenapa data uji tidak boleh ikut memilih.
+
+**5a. Kenapa Model B turun paling banyak?** Data latih tiap lipatan sangat kecil (32 sel 1G). Validasi tidak bisa membedakan algoritma
+(skor sama), dipilih regresi logistik; ambang yang dipelajari dari 1G (sel terpapar punya banyak titik, median 11–18) terlalu tinggi untuk
+S3B (median 2,5–3) → sensitivitas S3B 0,45. ROC AUC ketiga algoritma tetap sama (0,812) — masalahnya letak ambang, bukan urutan skor.
 
 ## B. Metrik (B8: "karena nilainya paling tinggi" → ditolak)
 **6. Apa itu FP dan FN?** Kelas positif = kondisi yang ingin dideteksi.
@@ -46,11 +53,11 @@ dalam (validasi), sesuai definisi Bapak (Bahan B9 §0.2). Jangan dijawab seolah 
 - *Balanced accuracy* = rata-rata sensitivitas tiap kelas → FN tiap kelas dihitung setara.
 
 **8. Di kasusmu, mana yang lebih berbahaya, FP atau FN?** (pegang satu contoh per model)
-- **A (positif = mati)**: FN lebih mahal — sel mati yang lolos sebagai hidup ikut dianalisis infeksinya. Sensitivitas mati 0,855 (129 dari
-  891 terlewat), spesifisitas 0,944.
+- **A (positif = mati)**: FN lebih mahal — sel mati yang lolos sebagai hidup ikut dianalisis infeksinya. Sensitivitas mati 0,863 (122 dari
+  891 terlewat), spesifisitas 0,932 (87 dari 1.282).
 - **B (positif = terinfeksi)**: FN lebih mahal — sel terinfeksi terlewat tidak diteruskan ke tahap berikutnya. Spesifisitas 1,000 (tidak ada
-  FP), sensitivitas 0,738 (16 dari 61 terlewat; sebagian sel terpapar memang tidak membawa kapsid di inti, karena labelnya paparan).
-- **C**: yang paling penting adalah sel **laten** (reservoir yang tidak terlihat obat); sensitivitas laten 0,695 — terendah, ini kelemahan
+  FP), sensitivitas 0,639 (22 dari 61 terlewat; 15 di antaranya sama sekali tanpa kapsid → label paparan, bukan infeksi per sel).
+- **C**: yang paling penting adalah sel **laten** (reservoir yang tidak terlihat obat); sensitivitas laten 0,704 — terendah, ini kelemahan
   yang diakui.
 
 **9. Jadi metrik utamamu apa dan kenapa?**

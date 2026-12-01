@@ -10,7 +10,9 @@
 - Metode: fitur fisis yang dapat ditafsirkan + ML klasik (regresi logistik, *random forest*, SVM); validasi bersarang per kelompok
   (percobaan/donor/*plate*) + pembanding *k-fold* per sel; uji permutasi label; CI *bootstrap*. Bukan *deep learning* (aturan 18).
 - Metrik utama: *balanced accuracy* dan ROC AUC (target ≥ 0,80); pendukung: MCC, sensitivitas, spesifisitas per kelas.
-- Hasil final (run Colab `20261130-0059-d6d0b24`, diulang identik `20261130-0727-05a877f`): `results/final/README.md`.
+- Hasil final (run Colab `20261201-0836-a147350`; **algoritma dipilih per lipatan di lapisan validasi**, kunci hasil `pilih`;
+  metrik per algoritma identik dengan run `20261130-0059-d6d0b24` dan `20261130-0727-05a877f`): `results/final/README.md`.
+  A 0,898/AUC 0,955 · B 0,820/0,828 · C 0,773/0,907 (bAcc/ROC AUC), semua permutasi p < 0,01.
 - Mahasiswa: Rahul Ghulam Hidayatulloh — NIM 23/519760/TK/57266
 - Dosen pembimbing: Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM (NIP 197311192002121002; NIDN 0019117304) | mengizinkan penggunaan AI di semua tahapan (aturan 15). Pembimbing pendamping: tidak ada (`-`).
 - Naskah: **LaTeX** di `thesis/` (template resmi DTNTF `skripsidtntf.cls` + `skripsi.bst`; salinan asli `thesis/template-kampus/`).

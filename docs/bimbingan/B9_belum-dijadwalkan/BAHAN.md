@@ -4,7 +4,7 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 > Disusun 1 Des 2026 (Claude Code, wajib ditinjau dan dikuasai mahasiswa). Tanggal: Kamis 3 atau Jumat 4 Des (belum pasti).
 > Setelah tanggal pasti: ganti nama folder menjadi `B9_<YYYY-MM-DD>` dan folder Drive menjadi `B9 - <YYYY-MM-DD>`.
 > Fokus: **menjawab lancar tiga hal yang belum diterima di B8** (validasi, metrik dari FP/FN, pembentukan citra). Latihan: `LATIHAN.md`.
-> Angka dari `results/final/model_*/metrics.json` (run `20261130-0727-05a877f`).
+> Angka dari `results/final/model_*/metrics.json` (run `20261201-0836-a147350`, algoritma dipilih di lapisan validasi).
 
 | Kolom | Isi |
 |---|---|
@@ -16,13 +16,13 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | # | Pertanyaan | Usulan mahasiswa | Dasar |
 |---|---|---|---|
 | 1 | **Metrik utama dari FP/FN**: sensitivitas & spesifisitas per kelas (langsung mengukur FN dan FP), dirangkum *balanced accuracy*; ROC AUC pendukung | Ya; kelas paling kritis per model di §2 | B8 §2e, WO-15 |
-| 2 | **Pemilihan algoritma lewat validasi, bukan data uji.** Saat ini "model terbaik" dipilih dari MCC pada lipatan uji (Bab III.2.6) | Algoritma ikut dipilih di **lapisan dalam (validasi)**, lalu run Colab diulang; ketiga algoritma tetap dilaporkan sebagai pembanding | Definisi validasi pembimbing B8 §2d |
+| 2 | **Laporan: algoritma sekarang dipilih di lapisan validasi** (sudah dikerjakan 1 Des, run Colab `20261201-0836`). Hasil: A 0,898 / AUC 0,955; B 0,820 / 0,828; C 0,773 / 0,907 (semua AUC ≥ 0,80, p < 0,01). Selisih dengan cara lama (pilih dari data uji) = besar optimisme: A 0,002, B 0,049, C 0,003 | Mohon persetujuan cara ini | Definisi validasi pembimbing B8 §2d; Bab III.2.6, IV.2.3 |
 | 3 | **Rantai pembentukan citra** (Gambar baru Bab II/III) sudah cukup sebagai sisi Teknik Fisika? | Ya (§3) | WO-19 |
 | 4 | **Tabel keputusan rekayasa** (akurasi–waktu–biaya) di Bab III | Ya (contoh §4) | WO-20 |
 | 5 | Yang belum terekam di B8: kerangka 3 model, judul + surat ganti judul, Intisari | Mohon konfirmasi | Bahan B8 §0 |
 | 6 | **Jadwal B10–B12** (perlu 12 catatan SIMASTER dinilai sebelum 9 Des) | Usulan: Senin 7, Selasa 8, Rabu 9 Des pagi | Jadwal resmi DTNTF |
 
-## 0a. Peta jawaban B8 di naskah (draf PDF 1 Des 2026, 105 hlm)
+## 0a. Peta jawaban B8 di naskah (draf PDF 1 Des 2026, 107 hlm)
 Setiap pertanyaan/arahan B8 sekarang punya jawaban tertulis di naskah:
 
 | Arahan / pertanyaan B8 | Lokasi di naskah | Isi singkat |
@@ -32,7 +32,7 @@ Setiap pertanyaan/arahan B8 sekarang punya jawaban tertulis di naskah:
 | Beda latih, validasi, uji | **II.2.6** (peran tiap data, *overfitting*) | Latih = parameter; validasi = pilih model, cegah *overfitting*; uji = sekali di akhir |
 | Validasinya pakai apa / kenapa metode itu | **II.2.6** (validasi silang = metode, bukan algoritma; alasan bisa dipakai); **III.2.6** (peran data di penelitian ini, lapisan dalam) | Validasi silang bersarang per kelompok |
 | Kenapa metrik itu (FP vs FN) | **II.2.7** (pilih dari kesalahan paling merugikan, contoh akurasi menyesatkan); **III.3** (FP/FN per model); **IV.2.2** (angka FN/FP tiap model) | FN lebih merugikan → sensitivitas diutamakan; bAcc = rata-rata sensitivitas; ROC AUC |
-| (Kai) Pemilihan algoritma memakai data uji | **III.2.6** (diakui terbuka); **IV.2.6** keterbatasan ketujuh; **V.2** saran ketujuh | Selisih antaralgoritma kecil; perbaikan = pilih di lapisan dalam (keputusan B9 §0.2) |
+| Model dipilih dengan data apa? | **III.2.6** (algoritma dipilih per lipatan dari skor validasi lapisan dalam); **IV.1.2–IV.1.4** (algoritma terpilih per lipatan); **IV.2.3** (selisih dengan cara lama = optimisme) | Data uji tidak ikut memilih model |
 
 ## 1. Laporan Work Order dari Bimbingan 8
 | WO | Tugas | Status | Ringkasan |
@@ -41,12 +41,12 @@ Setiap pertanyaan/arahan B8 sekarang punya jawaban tertulis di naskah:
 | WO-19 | Rantai pembentukan citra | ✅ naskah | II.2.2 (sensor, SNR, Δx = p/M, Nyquist, TDI) + Tabel 3.2 (rantai per dataset, terverifikasi) |
 | WO-20 | Alasan keputusan rekayasa | ✅ naskah | III.2.7 + Tabel 3.4 |
 
-## 2. Metrik dari sudut FP/FN (data uji, model terbaik saat ini)
+## 2. Metrik dari sudut FP/FN (data uji, model utama = algoritma dipilih di validasi)
 | Model | Kelas positif | FN (terlewat) | FP (salah tuduh) | Mana lebih mahal | Hasil |
 |---|---|---|---|---|---|
-| A hidup/mati | mati | sel mati dianggap hidup → ikut diteruskan ke Model B/C dan mencemari analisis infeksi | sel hidup dibuang → data berkurang | **FN** | sensitivitas mati 0,855 (129 dari 891 terlewat); spesifisitas 0,944 (72 dari 1.282 hidup dibuang) |
-| B terinfeksi/tidak | terinfeksi | sel terinfeksi dianggap sehat → tidak diteruskan ke Model C | sel sehat dianggap terinfeksi → masuk Model C | **FN** | spesifisitas 1,000 (0 FP dari 39 Mock); sensitivitas 0,738 (16 dari 61 terlewat; label = paparan, sebagian sel terpapar memang tanpa kapsid di inti) |
-| C aktif/laten/ditekan | per kelas | sel **laten** (reservoir) salah dikira aktif/ditekan | kelas lain dikira laten | **FN laten** | sensitivitas laten 0,695 (terendah; 3.199 → aktif, 1.341 → ditekan), aktif 0,789, ditekan 0,845 |
+| A hidup/mati | mati | sel mati dianggap hidup → ikut diteruskan ke Model B/C dan mencemari analisis infeksi | sel hidup dibuang → data berkurang | **FN** | sensitivitas mati 0,863 (122 dari 891 terlewat); spesifisitas 0,932 (87 dari 1.282 hidup dibuang) |
+| B terinfeksi/tidak | terinfeksi | sel terinfeksi dianggap sehat → tidak diteruskan ke Model C | sel sehat dianggap terinfeksi → masuk Model C | **FN** | spesifisitas 1,000 (0 FP dari 39 Mock); sensitivitas 0,639 (22 dari 61 terlewat, semuanya di S3B: 15 tanpa kapsid sama sekali, 7 kapsid sedikit di bawah ambang hasil latih 1G) |
+| C aktif/laten/ditekan | per kelas | sel **laten** (reservoir) salah dikira aktif/ditekan | kelas lain dikira laten | **FN laten** | sensitivitas laten 0,704 (terendah; 3.113 → aktif, 1.289 → ditekan), aktif 0,782, ditekan 0,833 |
 
 Mengapa bukan akurasi: kelas timpang. Contoh Model C: model yang selalu menjawab "laten" mendapat akurasi 14.885/32.253 = 0,46
 tetapi *balanced accuracy* 0,33 (setara tebak acak 3 kelas). *Balanced accuracy* = rata-rata sensitivitas tiap kelas, jadi FN setiap
