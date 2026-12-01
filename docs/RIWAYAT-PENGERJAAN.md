@@ -28,7 +28,11 @@
 - **File/Drive berubah:** folder `docs/bimbingan/B8_belum-dijadwalkan` → `B8_2026-12-01` (Drive `B8 - 2026-12-01`, ID dokumen tetap);
   `HASIL.md`, `BAHAN.md` (tanggal); `WO-19.md`, `WO-20.md` baru (Google Doc baru, ID di `DRIVE-DOCS.md`); `WO-15.md`, `WO-18.md`
   (tanggapan B8); `WORK-ORDER.md`; `scripts/sync_gdocs.py`; `DRIVE-DOCS.md`; `STATUS.md`. Google Docs disinkron.
-- **Berikutnya:** Bahan + Latihan B9 (Kamis 3 / Jumat 4 Des); WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
+- **Bahan + Latihan B9** (sore): `B9_belum-dijadwalkan/BAHAN.md` (keputusan: metrik dari FP/FN, algoritma dipilih di lapisan validasi,
+  rantai pembentukan citra, tabel keputusan rekayasa, jadwal B10–B12) dan `LATIHAN.md` baru (16 soal: latih/validasi/uji, FP/FN per model dengan
+  angka `metrics.json`, pembentukan citra, keputusan rekayasa). Waktu run per algoritma diambil dari `metrics.json` (C: RF 1.466 s vs logreg 146 s).
+  Google Doc baru: Latihan Tanya-Jawab B9.
+- **Berikutnya:** latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
 
 ---
 
