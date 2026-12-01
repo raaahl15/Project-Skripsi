@@ -17,7 +17,7 @@
 
 ## 2026-12-01 — Isian SIMASTER B3 dan B8
 **Oleh:** Claude Code (web)
-- B3: atas permintaan pengguna, topik SIMASTER diganti menjadi pembuatan draf Bab 4 (formalitas, pola B1/B2), paragraf, tanpa lampiran
+- B3: atas permintaan pengguna, topik SIMASTER diganti menjadi pembuatan draf Bab 3 (formalitas, pola B1/B2), paragraf, tanpa lampiran
   → `docs/bimbingan/B3_2026-09-09/HASIL.md` §Isian SIMASTER.
 - B8: draf isian SIMASTER dari Bahan B8 (B8 belum berlangsung) → `docs/bimbingan/B8_belum-dijadwalkan/BAHAN.md` §6; hanya memuat
   paparan mahasiswa; paragraf, tanpa lampiran; angka ROC AUC dicocokkan dengan `results/final/README.md`.
