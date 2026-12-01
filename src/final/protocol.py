@@ -5,6 +5,9 @@ For every (feature set, validation scheme, model):
     inner loop   : GridSearchCV on the training part only, scoring balanced accuracy;
                    StratifiedGroupKFold(3) when the training part has >= 3 groups, else StratifiedKFold(3)
     prediction   : argmax of predicted class probabilities (SVM is refitted with probability=True after the search)
+Algorithm selection ("pilih", since 1 Dec 2026, B8): in every outer fold the algorithm with the highest inner
+validation score (GridSearchCV.best_score_) is chosen and only its predictions on that outer test fold are used,
+so the test fold never takes part in choosing the model. Ties go to the simpler model (SIMPLICITY order).
 Outputs per evaluation: per-fold metrics, mean +- sd over folds, pooled metrics over all out-of-fold predictions,
 bootstrap 95% CI of the pooled metrics, permutation feature importance on the outer test folds.
 A separate label-permutation test (labels shuffled within groups) checks that the score is not chance.
@@ -28,6 +31,8 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 
 CI_METRICS = ["balanced_accuracy", "mcc", "roc_auc", "sensitivity", "specificity"]
+SIMPLICITY = ["logreg", "svm", "rf"]   # tie-break for algorithm selection: simpler model first
+SELECT = "pilih"                        # result key of the validation-selected model
 
 
 def build_models(seed: int) -> dict:
@@ -155,8 +160,9 @@ def evaluate(name, model, grid, X, y, groups, splits, K, *, seed, svm_max_train=
         pred = P.argmax(1)
         oof_P[te], oof_pred[te] = P, pred
         m = metric_set(y[te], pred, P, K)
+        inner = float(search.best_score_) if np.isfinite(search.best_score_) else None
         m.update(n_train=int(len(tr_fit)), test_group=str(groups[te][0]) if groups is not None and
-                 len(set(groups[te])) == 1 else None, best_params=search.best_params_)
+                 len(set(groups[te])) == 1 else None, best_params=search.best_params_, inner_validation_score=inner)
         folds.append(m)
         params.append(tuple(sorted(search.best_params_.items(), key=lambda kv: kv[0])))
         if importance:
@@ -164,8 +170,16 @@ def evaluate(name, model, grid, X, y, groups, splits, K, *, seed, svm_max_train=
             pi = permutation_importance(best, X[sub], y[sub], scoring="balanced_accuracy",
                                         n_repeats=importance.get("n_repeats", 10), random_state=seed)
             imps.append(pi.importances_mean)
-        log(f"      fold {f + 1}/{len(splits)} bAcc={m['balanced_accuracy']} AUC={m['roc_auc']} "
+        log(f"      fold {f + 1}/{len(splits)} validasi={inner} bAcc_uji={m['balanced_accuracy']} AUC={m['roc_auc']} "
             f"params={search.best_params_}")
+    res = _summarize(name, folds, splits, oof_pred, oof_P, y, K, n_boot, seed, imps, feature_names, t0)
+    res["most_common_params"] = dict(Counter(params).most_common(1)[0][0])
+    res["_inner"] = [fm["inner_validation_score"] for fm in folds]   # unrounded copy (folds are rounded)
+    return res
+
+
+def _summarize(name, folds, splits, oof_pred, oof_P, y, K, n_boot, seed, imps, feature_names, t0) -> dict:
+    """Pooled + per-fold summary shared by single-algorithm and selected-algorithm evaluations."""
     tested = np.concatenate([te for _, te in splits])
     yt, pt, Pt = y[tested], oof_pred[tested], oof_P[tested]
     scal = ["accuracy", "balanced_accuracy", "mcc", "roc_auc", "sensitivity", "specificity"]
@@ -175,13 +189,49 @@ def evaluate(name, model, grid, X, y, groups, splits, K, *, seed, svm_max_train=
         mean_sd[k] = {"mean": float(np.mean(v)) if v else None, "sd": float(np.std(v, ddof=1)) if len(v) > 1 else None}
     res = {"model": name, "n_folds": len(splits), "per_fold_mean_sd": mean_sd, "pooled": metric_set(yt, pt, Pt, K),
            "ci95_pooled": bootstrap_ci(yt, pt, Pt, K, n_boot, seed), "folds": folds,
-           "most_common_params": dict(Counter(params).most_common(1)[0][0]), "seconds": round(time.time() - t0, 1)}
+           "seconds": round(time.time() - t0, 1)}
     if imps:
         a = np.vstack(imps)
         res["importance"] = {fn: {"mean": float(a[:, j].mean()), "sd": float(a[:, j].std(ddof=1)) if len(a) > 1 else None}
                              for j, fn in enumerate(feature_names)}
     res = _round(res)
-    res.update(_tested=tested, _pred=pt, _P=Pt, _y=yt)
+    res.update(_tested=tested, _pred=pt, _P=Pt, _y=yt, _oof_pred=oof_pred, _oof_P=oof_P,
+               _imps=[np.asarray(v) for v in imps])
+    return res
+
+
+def select_by_validation(per_alg: dict, splits, y, K, *, n_boot=0, seed=0, feature_names=None, log=print) -> dict:
+    """Choose, in every outer fold, the algorithm with the best inner validation score; evaluate only its test predictions.
+
+    per_alg: {algorithm: result of evaluate()} for the same feature set and outer splits.
+    The outer test fold is used once, after the choice, so the pooled score is an honest estimate of the whole
+    procedure "tune + choose the algorithm on validation data, then test".
+    """
+    t0 = time.time()
+    n = len(y)
+    oof_pred, oof_P = np.full(n, -1), np.full((n, K), np.nan)
+    folds, imps, chosen = [], [], []
+    rank = {a: i for i, a in enumerate(SIMPLICITY)}
+    for f, (tr, te) in enumerate(splits):
+        scores = {a: r["_inner"][f] for a, r in per_alg.items()}
+        valid = {a: s for a, s in scores.items() if s is not None}
+        a_best = max(valid, key=lambda a: (valid[a], -rank.get(a, len(rank)))) if valid else next(iter(per_alg))
+        r = per_alg[a_best]
+        P, pred = r["_oof_P"][te], r["_oof_pred"][te]
+        oof_P[te], oof_pred[te] = P, pred
+        m = metric_set(y[te], pred, P, K)
+        m.update(n_train=r["folds"][f]["n_train"], test_group=r["folds"][f]["test_group"], chosen_algorithm=a_best,
+                 best_params=r["folds"][f]["best_params"], inner_validation_scores=scores)
+        folds.append(m)
+        chosen.append(a_best)
+        if r["_imps"]:
+            imps.append(r["_imps"][f])
+        shown = {a: (round(s, 4) if s is not None else None) for a, s in scores.items()}
+        log(f"      fold {f + 1}/{len(splits)} terpilih={a_best} validasi={shown} bAcc_uji={m['balanced_accuracy']}")
+    res = _summarize(SELECT, folds, splits, oof_pred, oof_P, y, K, n_boot, seed,
+                     imps if len(imps) == len(splits) else [], feature_names, t0)
+    counts = dict(sorted(Counter(chosen).items(), key=lambda kv: (-kv[1], rank.get(kv[0], len(rank)))))
+    res.update(chosen_per_fold=chosen, chosen_counts=counts, most_chosen=next(iter(counts)))
     return res
 
 

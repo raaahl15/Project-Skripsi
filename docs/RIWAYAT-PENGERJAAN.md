@@ -44,7 +44,14 @@
   model. Bab IV.2.2 FN/FP tiap model (A 129 FN/72 FP; B 0 FP/16 FN; C laten 0,695); IV.2.6 keterbatasan ketujuh (selisih antaralgoritma
   A 0,000–0,005, B 0,041–0,049, C 0,011–0,040) & kedelapan; V.2 saran ketujuh. Pustaka web baru `cytek2026imagestream` (refs-kandidat).
   Nomor tabel Bab III bergeser: definisi kelas kini Tabel 3.3. Bahan B9 §0a = peta pertanyaan B8 → lokasi di naskah.
-- **Berikutnya:** latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
+- **Pemilihan algoritma lewat validasi (opsi A, keputusan pengguna):** `src/final/protocol.py` — `evaluate` menyimpan skor validasi
+  lapisan dalam per lipatan (`inner_validation_score`); fungsi baru `select_by_validation` memilih per lipatan luar algoritma dengan
+  skor validasi tertinggi (seri → lebih sederhana: logreg, svm, rf) dan hanya prediksi uji algoritma itu yang dinilai (kunci hasil
+  `pilih`). `run.py`: `pilih` = model utama (config `algorithm_selection`, bawaan `validasi`; `uji` = cara lama), uji permutasi & model
+  akhir memakai algoritma yang paling sering terpilih; README per model mencantumkan algoritma terpilih per lipatan. `report.py`:
+  kolom "Algoritma". Uji cepat lokal Model B (100 sel = data penuh; bootstrap 50, permutasi 5): `pilih` bAcc 0,820, ROC AUC 0,828
+  (terpilih rf 1/2, logreg 1/2) vs cara lama rf 0,869/0,838. **Angka naskah menunggu run Colab** (perkiraan ±80 menit: A 9, B 8, C 62).
+- **Berikutnya:** pengguna menjalankan notebook Colab (Run all) → Kai memperbarui Bab III.2.6, IV, V, Intisari, Abstract; latihan lisan B9; WO-19/WO-20 di naskah; pengguna mengisi SIMASTER B8 dan mengonfirmasi bagian yang tidak terekam.
 
 ---
 

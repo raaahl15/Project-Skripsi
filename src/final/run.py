@@ -28,7 +28,8 @@ import yaml
 from sklearn.metrics import roc_curve
 
 from src.final.data import LOADERS, feature_list
-from src.final.protocol import build_models, evaluate, outer_splits, permutation_test, stratified_subsample
+from src.final.protocol import (SELECT, build_models, evaluate, outer_splits, permutation_test, select_by_validation,
+                                stratified_subsample)
 
 
 def git_sha() -> str:
@@ -65,16 +66,16 @@ def plot_cm(cm, classes, title, path):
     fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)
 
 
-def plot_roc(results, classes, title, path):
+def plot_roc(results, classes, title, path, best):
     fig, ax = plt.subplots(figsize=(4.6, 4.2))
     K = len(classes)
     for name, r in results.items():
         y, P = r["_y"], r["_P"]
         if K == 2:
             fpr, tpr, _ = roc_curve(y, P[:, 1])
-            ax.plot(fpr, tpr, label=f"{name} (AUC {fmt(r['pooled']['roc_auc'])})")
+            ax.plot(fpr, tpr, lw=2.2 if name == best else 1.0,
+                    label=f"{name} (AUC {fmt(r['pooled']['roc_auc'])})")
     if K > 2:
-        best = max(results, key=lambda m: results[m]["pooled"]["mcc"] or -1)
         y, P = results[best]["_y"], results[best]["_P"]
         for c in range(K):
             fpr, tpr, _ = roc_curve((y == c).astype(int), P[:, c])
@@ -132,6 +133,9 @@ def main():
         schemes[f"kfold{cfg['compare_kfold']}_per_sel"] = None
     main_fs, main_scheme = cfg["main_feature_set"], cfg["main_scheme"]
 
+    # "validasi" (default since 1 Dec 2026): the algorithm is chosen per outer fold on inner validation scores (result
+    # key "pilih"); "uji" = legacy choice by pooled test MCC (runs up to 30 Nov 2026), kept only for reproducing them.
+    selection = cfg.get("algorithm_selection", "validasi")
     results, rows = {}, []
     for fs_name, spec in cfg["feature_sets"].items():
         feats = feature_list(df, spec)
@@ -140,11 +144,18 @@ def main():
             groups = df[gcol].astype(str).to_numpy() if gcol else None
             splits = outer_splits(X, y, groups, "group" if gcol else sc_name.split("_")[0], seed)
             is_main = fs_name == main_fs and sc_name == main_scheme
+            per_alg = {}
             for mname, (model, grid) in models.items():
                 log(f"-- {fs_name} | {sc_name} ({len(splits)} lipatan) | {mname}")
-                r = evaluate(mname, model, grid, X, y, groups, splits, K, seed=seed,
-                             svm_max_train=cfg.get("svm_max_train"), n_boot=n_boot if is_main else 0,
-                             importance=cfg.get("importance") if is_main else None, feature_names=feats, log=log)
+                per_alg[mname] = evaluate(mname, model, grid, X, y, groups, splits, K, seed=seed,
+                                          svm_max_train=cfg.get("svm_max_train"), n_boot=n_boot if is_main else 0,
+                                          importance=cfg.get("importance") if is_main else None, feature_names=feats,
+                                          log=log)
+            if selection == "validasi" and len(per_alg) > 1:
+                log(f"-- {fs_name} | {sc_name} | {SELECT} (algoritma dipilih per lipatan dari skor validasi lapisan dalam)")
+                per_alg[SELECT] = select_by_validation(per_alg, splits, y, K, n_boot=n_boot if is_main else 0,
+                                                       seed=seed, feature_names=feats, log=log)
+            for mname, r in per_alg.items():
                 results[(fs_name, sc_name, mname)] = r
                 p, ms = r["pooled"], r["per_fold_mean_sd"]
                 rows.append({"feature_set": fs_name, "scheme": sc_name, "n_folds": r["n_folds"], "model": mname,
@@ -158,19 +169,27 @@ def main():
                              "ci95_mcc": r["ci95_pooled"].get("mcc"), "ci95_roc_auc": r["ci95_pooled"].get("roc_auc"),
                              "sensitivity_per_class": p["sensitivity_per_class"],
                              "specificity_per_class": p["specificity_per_class"], "cm_pooled": p["cm"],
-                             "seconds": r["seconds"]})
-                log(f"   pooled bAcc={p['balanced_accuracy']} MCC={p['mcc']} AUC={p['roc_auc']} ({r['seconds']} s)")
+                             "chosen_counts": r.get("chosen_counts"), "seconds": r["seconds"]})
+                log(f"   pooled bAcc={p['balanced_accuracy']} MCC={p['mcc']} AUC={p['roc_auc']} ({r['seconds']} s)"
+                    + (f" terpilih={r['chosen_counts']}" if r.get("chosen_counts") else ""))
 
-    main_res = {m: results[(main_fs, main_scheme, m)] for m in models}
-    best = max(main_res, key=lambda m: (main_res[m]["pooled"]["mcc"] or -1, main_res[m]["pooled"]["roc_auc"] or 0))
-    log(f"== model terbaik (skema utama, MCC gabungan): {best}")
+    main_res = {m: results[(main_fs, main_scheme, m)] for m in list(models) + [SELECT]
+                if (main_fs, main_scheme, m) in results}
+    if SELECT in main_res:
+        best = SELECT
+        algo = main_res[SELECT]["most_chosen"]   # algorithm used for the permutation test and the saved final model
+        log(f"== model utama: algoritma dipilih di lapisan validasi per lipatan {main_res[SELECT]['chosen_per_fold']}")
+    else:
+        best = max(main_res, key=lambda m: (main_res[m]["pooled"]["mcc"] or -1, main_res[m]["pooled"]["roc_auc"] or 0))
+        algo = best
+        log(f"== model terbaik (skema utama, MCC gabungan uji; cara lama): {best}")
 
     # label-permutation test on the main scheme
     feats = feature_list(df, cfg["feature_sets"][main_fs])
     X = df[feats].to_numpy(float)
     groups = df[cfg["group_schemes"][main_scheme]].astype(str).to_numpy()
     splits = outer_splits(X, y, groups, "group", seed)
-    perm_model = best if perm_cfg.get("model", "best") == "best" else perm_cfg["model"]
+    perm_model = algo if perm_cfg.get("model", "best") == "best" else perm_cfg["model"]
     perm = None
     if perm_cfg.get("n"):
         log(f"-- uji permutasi label ({perm_model}, {perm_cfg['n']} kali)")
@@ -184,7 +203,7 @@ def main():
     title = cfg["title"]
     plot_cm(main_res[best]["pooled"]["cm"], classes, f"{title}\n{main_scheme}, {best} (gabungan lipatan uji)",
             out / "confusion_matrix.png")
-    plot_roc(main_res, classes, f"{title}\nROC, {main_scheme}", out / "roc.png")
+    plot_roc(main_res, classes, f"{title}\nROC, {main_scheme}", out / "roc.png", best)
     if "importance" in main_res[best]:
         plot_importance(main_res[best]["importance"], f"{title}\nKepentingan fitur ({best}, {main_scheme})",
                         out / "importance.png")
@@ -203,10 +222,10 @@ def main():
     if a.models_dir and not a.quick:
         import joblib
         md = Path(a.models_dir); md.mkdir(parents=True, exist_ok=True)
-        est = models[best][0].set_params(**main_res[best]["most_common_params"])
-        idx = stratified_subsample(np.arange(len(y)), y, cfg.get("svm_max_train"), seed) if best == "svm" \
+        est = models[algo][0].set_params(**main_res[algo]["most_common_params"])
+        idx = stratified_subsample(np.arange(len(y)), y, cfg.get("svm_max_train"), seed) if algo == "svm" \
             else np.arange(len(y))
-        path = md / "model_{}_{}.joblib".format(cfg["model"], best)
+        path = md / "model_{}_{}.joblib".format(cfg["model"], algo)
         joblib.dump({"model": est.fit(X[idx], y[idx]), "features": feats, "classes": classes, "config": cfg}, path)
         log(f"   model akhir disimpan: {path}")
 
@@ -214,6 +233,9 @@ def main():
     summary.to_csv(out / "summary.csv", index=False)
     full = {"config": cfg, "data_info": data_info, "n": int(len(y)),
             "class_counts": dict(zip(classes, np.bincount(y, minlength=K).tolist())), "best_model": best,
+            "algorithm_selection": selection,
+            "selection": ({k: main_res[SELECT][k] for k in ("chosen_per_fold", "chosen_counts", "most_chosen")}
+                          if SELECT in main_res else None),
             "permutation_test": perm,
             "results": {" | ".join(k): strip_private(v) for k, v in results.items()}}
     (out / "metrics.json").write_text(json.dumps(full, indent=1, default=str), encoding="utf-8")
@@ -246,6 +268,11 @@ def write_readme(out, cfg, full, summary, info, best):
             line += f" {fmt(r.sensitivity_pooled)} | {fmt(r.specificity_pooled)} |"
         L.append(line)
     br = m[m.model == best].iloc[0]
+    sel = full.get("selection")
+    if sel:
+        L += ["", f"**{SELECT}** = algoritma dipilih di setiap lipatan luar berdasarkan skor validasi lapisan dalam (bukan data uji); "
+              f"terpilih per lipatan: {', '.join(sel['chosen_per_fold'])} (jumlah: "
+              + ", ".join(f"{k} {v}" for k, v in sel["chosen_counts"].items()) + "). Baris lain = tiap algoritma sebagai pembanding."]
     L += ["", f"Per kelas ({best}): " + "; ".join(
         f"{c}: sensitivitas {fmt(s)}, spesifisitas {fmt(p)}"
         for c, s, p in zip(classes, br.sensitivity_per_class, br.specificity_per_class)), ""]
@@ -265,6 +292,9 @@ def write_readme(out, cfg, full, summary, info, best):
           "", "## Catatan protokol"]
     L += [f"- {n}" for n in cfg.get("notes", [])]
     L += ["- Lapisan dalam: GridSearchCV (skor balanced accuracy), berkelompok bila data latih memuat ≥ 3 kelompok.",
+          f"- Pemilihan algoritma: {full.get('algorithm_selection', 'uji')} (validasi = skor validasi lapisan dalam per lipatan; "
+          "bila sama, dipilih model yang lebih sederhana: regresi logistik, SVM, random forest).",
+          "- Uji permutasi dan model akhir memakai algoritma yang paling sering terpilih dengan hiperparameter yang paling sering terpilih.",
           "- Prediksi kelas = argmax peluang; SVM dilatih ulang dengan `probability=True` setelah pencarian parameter.",
           f"- Seed {cfg['seed']}."]
     (out / "README.md").write_text("\n".join(L) + "\n", encoding="utf-8")
