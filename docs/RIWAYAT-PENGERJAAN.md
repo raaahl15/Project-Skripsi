@@ -17,10 +17,10 @@
 
 ## 2026-12-01 — Isian SIMASTER B3 dan B8
 **Oleh:** Claude Code (web)
-- B3: isian SIMASTER (disiapkan 26 Nov) dirapikan menjadi butir bernomor; tanggal 1 Des [sesuaikan]; nama pembimbing bergelar lengkap.
-  `docs/bimbingan/B3_2026-09-09/HASIL.md` §Isian SIMASTER; dokumen `Fitur-Citra_Rahul.pdf`.
+- B3: atas permintaan pengguna, topik SIMASTER diganti menjadi pembuatan draf Bab 4 (formalitas, pola B1/B2), paragraf, tanpa lampiran
+  → `docs/bimbingan/B3_2026-09-09/HASIL.md` §Isian SIMASTER.
 - B8: draf isian SIMASTER dari Bahan B8 (B8 belum berlangsung) → `docs/bimbingan/B8_belum-dijadwalkan/BAHAN.md` §6; hanya memuat
-  paparan mahasiswa; angka ROC AUC dicocokkan dengan `results/final/README.md`. Dokumen: slide B8 PDF (394 KB).
+  paparan mahasiswa; paragraf, tanpa lampiran; angka ROC AUC dicocokkan dengan `results/final/README.md`.
 - **Berikutnya:** pengguna memasukkan B3 ke SIMASTER; isian B8 disesuaikan dengan tanggapan pembimbing setelah bimbingan.
 
 ---

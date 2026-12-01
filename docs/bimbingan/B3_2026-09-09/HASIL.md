@@ -25,22 +25,19 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **N
 ## Arahan berikutnya & jadwal
 - Bimbingan berikutnya: 2026-09-23.
 
-## Isian SIMASTER (isi asli B3; disiapkan 26 Nov, dirapikan 1 Des 2026) — salin ke form
-> B3 terjadi sebelum persetujuan judul sehingga belum tercatat. Dicatat untuk memenuhi syarat ≥ 12 catatan (`docs/JADWAL-UJIAN-2026.md`).
-> Tanggal = hari dimasukkan ke SIMASTER (sesuaikan bila berbeda).
+## Isian SIMASTER (formalitas, topik draf Bab 4) — salin ke form
+> Bimbingan 3 (9 Sep) belum tercatat di SIMASTER. Atas permintaan pengguna (1 Des 2026) dicatat dengan topik pembuatan draf Bab 4,
+> mengikuti pola B1 (draf Bab 1) dan B2 (draf Bab 2). Tanpa lampiran dokumen (keputusan pengguna). Isian lama (isi asli B3: penyesuaian
+> judul & ekstraksi fitur, 26 Nov) diganti.
 
 | Kolom form | Isi |
 |---|---|
 | Dosen Pembimbing | Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM |
 | Tanggal | 1 Desember 2026 [sesuaikan] |
-| Topik Bimbingan | Penyesuaian judul dan arah penelitian: ekstraksi fitur fisis/bio-optik sel T CD4 |
-| Dokumen | `docs/bimbingan/B3_2026-09-09/Fitur-Citra_Rahul.pdf` (±330 KB; dari `docs/materi/WO-14-fitur-heidata.md`) |
+| Topik Bimbingan | Pembuatan draf Bab 4 (Hasil dan Pembahasan) |
+| Dokumen | — |
 
 **Catatan Bimbingan** (teks polos):
 ```
-1. Mahasiswa mengajukan usulan judul tentang pemodelan pemrosesan sinyal bio-optik dan klasifikasi sel CD4+ akibat induksi protein HIV-1 menggunakan deep learning berbasis imaging flow cytometry.
-2. Pembimbing menilai judul tersebut terlalu sulit untuk jenjang S1 dan menyarankan judul yang lebih sederhana tentang klasifikasi kondisi sel CD4 pada citra imaging flow cytometry.
-3. Pembimbing menegaskan bahwa tugas penelitian bukan sekadar membuat program untuk menghasilkan akurasi terbaik, tetapi mengetahui karakteristik fisik atau bio-optik yang membedakan sel normal, terinfeksi, dan mati.
-4. Karena itu diperlukan ekstraksi fitur yang dapat ditafsirkan secara fisis, sesuatu yang tidak dapat dilakukan oleh deep learning.
-Tindak lanjut: menyesuaikan judul sesuai saran pembimbing dan mengidentifikasi fitur fisis/bio-optik pembeda kondisi sel. Dokumen terlampir berisi definisi, rumus, dan arti fisis fitur citra yang kini digunakan.
+Mahasiswa memaparkan draf Bab 4 (Hasil dan Pembahasan) yang disusun mengikuti template skripsi DTNTF dan berdasarkan hasil eksperimen machine learning final. Bagian hasil memuat data dan fitur hasil ekstraksi dari ketiga dataset, kinerja Model A (sel hidup dan mati), Model B (sel tidak terinfeksi dan terinfeksi), dan Model C (ekspresi gen HIV aktif, laten, dan ditekan) dalam bentuk tabel metrik, confusion matrix, kurva ROC, dan kepentingan fitur, serta pengaruh skema validasi, uji permutasi, dan uji ketahanan. Bagian pembahasan memuat tafsiran fisis fitur yang membedakan kondisi sel, analisis kesalahan klasifikasi, perbandingan algoritma klasifikasi, efek batch dan kebocoran data, alasan penggunaan kerangka klasifikasi bertingkat, keterbatasan penelitian, serta posisi penelitian terhadap penelitian terdahulu. Setiap angka pada bab ini diambil dari berkas hasil eksperimen yang tercantum pada lampiran. Tindak lanjutnya adalah memeriksa kembali kesesuaian angka dengan berkas hasil, memperdalam tafsiran fisis setiap fitur, dan merevisi draf sesuai masukan pembimbing.
 ```

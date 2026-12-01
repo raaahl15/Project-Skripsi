@@ -67,22 +67,17 @@ Diuji pada kelompok yang **tidak dipakai melatih** (percobaan / donor / *plate*)
 2. Apakah keterbatasan (Model B hanya 100 sel/2 percobaan; Illinois = Jurkat, bukan sel primer) perlu ditambah eksperimen, atau cukup dibahas?
 
 ## 6. Isian SIMASTER (draf 1 Des 2026, dari bahan ini) — salin ke form
-> Disusun dari Bahan B8 sebelum bimbingan berlangsung, jadi butir 1–5 hanya berisi yang **dipaparkan mahasiswa**.
-> **Setelah bimbingan:** ganti kalimat "Diajukan persetujuan…" dengan tanggapan/keputusan pembimbing yang sebenarnya, lalu sesuaikan tindak lanjut.
+> Disusun dari Bahan B8 sebelum bimbingan berlangsung, jadi isinya hanya yang **dipaparkan mahasiswa**. Tanpa lampiran (keputusan pengguna).
+> **Setelah bimbingan:** ganti kalimat "Mahasiswa mengajukan persetujuan…" dengan tanggapan/keputusan pembimbing yang sebenarnya.
 
 | Kolom form | Isi |
 |---|---|
 | Dosen Pembimbing | Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM |
 | Tanggal | [tanggal B8] |
 | Topik Bimbingan | Hasil machine learning final dan draf skripsi lengkap: kerangka klasifikasi bertingkat, metrik evaluasi, judul, dan Intisari |
-| Dokumen | `docs/bimbingan/B8_belum-dijadwalkan/slides/Bimbingan8_Skripsi_Rahul.pdf` (394 KB) |
+| Dokumen | — |
 
 **Catatan Bimbingan** (teks polos):
 ```
-1. Mahasiswa melaporkan tindak lanjut bimbingan 7: latar belakang disusun sebagai alur utuh (praktik flow cytometry saat ini, keterbatasan penilaian citra secara manual, penelitian terdahulu, usulan fitur fisis dan machine learning); tinjauan 10 penelitian terdahulu beserta keterbatasannya terhadap penelitian ini; serta definisi kelas kondisi sel.
-2. Kondisi sel diklasifikasikan dengan kerangka bertingkat tiga model: Model A hidup/mati (dataset Essig), Model B terinfeksi/tidak terinfeksi (heiDATA), dan Model C ekspresi HIV aktif/laten/ditekan (Illinois). Satu model gabungan tidak digunakan karena tidak ada dataset yang memuat semua label, dan pengujian menunjukkan model gabungan mengenali asal dataset, bukan kondisi sel.
-3. Hasil machine learning final yang diuji pada kelompok percobaan yang tidak dipakai melatih: Model A (SVM) ROC AUC 0,955; Model B (random forest) ROC AUC 0,838; Model C (random forest) ROC AUC 0,910; ketiganya memenuhi target ROC AUC >= 0,80 dan signifikan pada uji permutasi (p < 0,01).
-4. Metrik utama yang diusulkan adalah balanced accuracy dan ROC AUC, didukung MCC, sensitivitas, dan spesifisitas per kelas, karena kelas data tidak seimbang sehingga akurasi dan F1 dapat menyesatkan.
-5. Mahasiswa menyerahkan draf skripsi lengkap (Bab I-V, Intisari, Abstract, Lampiran rumus dan arti fisis 41 fitur). Diajukan persetujuan atas kerangka kelas bertingkat, judul baru "Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan Machine Learning", dan Intisari.
-Tindak lanjut: merevisi draf sesuai masukan pembimbing, memverifikasi seluruh pustaka, dan menjadwalkan bimbingan berikutnya sebelum batas unggah draf 9 Desember 2026.
+Mahasiswa melaporkan tindak lanjut bimbingan 7, yaitu latar belakang yang disusun sebagai alur utuh dari praktik flow cytometry saat ini hingga usulan fitur fisis dan machine learning, tinjauan 10 penelitian terdahulu beserta keterbatasannya, serta definisi kelas kondisi sel. Kondisi sel diklasifikasikan dengan kerangka bertingkat tiga model, yaitu Model A untuk sel hidup dan mati (dataset Essig), Model B untuk sel terinfeksi dan tidak terinfeksi (heiDATA), dan Model C untuk ekspresi HIV aktif, laten, dan ditekan (Illinois), karena tidak ada dataset yang memuat semua label dan pengujian menunjukkan model gabungan mengenali asal dataset, bukan kondisi sel. Pada pengujian dengan kelompok percobaan yang tidak dipakai melatih, Model A (SVM) mencapai ROC AUC 0,955, Model B (random forest) 0,838, dan Model C (random forest) 0,910, sehingga ketiganya memenuhi target ROC AUC minimal 0,80 dan signifikan pada uji permutasi (p < 0,01). Metrik utama yang diusulkan adalah balanced accuracy dan ROC AUC, didukung MCC, sensitivitas, dan spesifisitas per kelas, karena kelas data tidak seimbang sehingga akurasi dan F1 dapat menyesatkan. Mahasiswa menyerahkan draf skripsi lengkap (Bab I-V, Intisari, Abstract, dan lampiran rumus serta arti fisis 41 fitur) dan mengajukan persetujuan atas kerangka kelas bertingkat, judul baru "Klasifikasi Kondisi Sel T CD4 pada Infeksi HIV Berdasarkan Citra Mikroskopi Optik Menggunakan Machine Learning", dan Intisari. Tindak lanjutnya adalah merevisi draf sesuai masukan pembimbing, memverifikasi seluruh pustaka, dan menjadwalkan bimbingan berikutnya sebelum batas unggah draf 9 Desember 2026.
 ```
