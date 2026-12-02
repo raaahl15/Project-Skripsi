@@ -15,6 +15,24 @@
 
 ---
 
+## 2026-12-02 — Slide B9 dan gambar hasil berlabel bahasa naskah
+**Oleh:** Claude Code (laptop)
+- **SIMASTER:** pengguna melaporkan B3 dan B8 sudah dimasukkan → tercatat 7 (B1–B3, B5–B8); tinggal B4 + B9–B12.
+- **Gambar hasil (`src/final/figures.py`, baru):** matriks konfusi, ROC, kepentingan fitur digambar ulang dari `metrics.json`,
+  `oof_predictions_best.csv`, `importance.csv` tanpa melatih ulang (`python -m src.final.figures --dir results/final`). Judul "Model X:
+  … (dataset)", skema "per percobaan/per plate", "model utama (… lipatan)", nama kelas tanpa garis bawah, nama fitur sesuai Lampiran A,
+  koma desimal; ROC biner: kurva model utama + AUC tiap algoritma di legenda. `run.py` kini memanggil `redraw()` (fungsi plot lama dihapus).
+- **Slide B9** (13 hlm, gaya UGM): `docs/bimbingan/B9_belum-dijadwalkan/slides/` — keputusan, peta jawaban B8, latih/validasi/uji,
+  pemilihan algoritma di validasi, hasil baru vs lama, Model B, metrik FP/FN, rantai citra, alat per dataset, keputusan rekayasa, rencana,
+  ringkasan. Penyusun baru `scripts/build_slides.py` (gabung `deck.json` order, buang `<aside>`, sematkan gambar data URI, cetak Edge
+  headless) → PDF 245 KB. CSS: *padding* sel tabel.
+- **File/Drive berubah:** `src/final/figures.py`, `src/final/run.py`, `results/final/model_*/*.png`, `scripts/build_slides.py`, slide B9,
+  Bahan B9 (§0 jadwal, §0a 10 keputusan, §5 slide), HASIL B3/B8 (SIMASTER), STATUS, MASTER §10; Drive `bimbingan/B9 - belum dijadwalkan/`
+  (PDF slide), `draf-pdf/Draf Skripsi - 2026-12-01.pdf` (gambar baru).
+- **Berikutnya:** simulasi tanya-jawab B9; perbaikan editorial audit 30 Nov; daftar periksa pustaka.
+
+---
+
 ## 2026-12-01 — Hasil Bimbingan 8 dari rekaman
 **Oleh:** Claude Code (laptop)
 - **Dikerjakan:** rekaman B8 (7:16, Voice Memos 1 Des ±12.38 WIB; mulai di tengah pembicaraan) ditranskripsi faster-whisper *medium*

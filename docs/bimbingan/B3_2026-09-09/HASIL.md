@@ -1,9 +1,9 @@
-﻿# Hasil Bimbingan 3 — 9 Sep 2026
+# Hasil Bimbingan 3 — 9 Sep 2026
 Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
 
 <!-- Dicatat ulang 2026-11-03 dari laporan mahasiswa. -->
 - Pembimbing: Nopriadi, S.T., M.Sc.
-- Tercatat di SIMASTER: [ ] isian disiapkan 26 Nov 2026 — lihat §Isian SIMASTER
+- Tercatat di SIMASTER: [x] dimasukkan mahasiswa (dilaporkan 2 Des 2026) — isian §Isian SIMASTER
 
 ## Yang dibawa
 - Usulan judul: *PEMODELAN PEMROSESAN SINYAL BIO OPTIK DAN KLASIFIKASI SEL CD4+ AKIBAT INDUKSI PROTEIN HIV-1 MENGGUNAKAN

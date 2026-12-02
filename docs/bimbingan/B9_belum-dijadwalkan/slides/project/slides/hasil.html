@@ -1,0 +1,22 @@
+<section id="hasil" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 9 · HASIL FINAL BARU</p>
+<p class="band-pg">6 / 13</p>
+<div class="head">
+<h2>Hasil Final pada Kelompok yang Tidak Dipakai Melatih</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:28%">Model</th><th style="width:26%"><i>Balanced accuracy</i> [CI 95%]</th><th style="width:14%">ROC AUC</th><th style="width:14%">MCC</th><th style="width:18%">Cara lama (uji)</th></tr>
+<tr><td>A · hidup / mati</td><td>0,898 [0,88–0,91]</td><td>0,955</td><td>0,800</td><td>0,900</td></tr>
+<tr class="alt"><td>B · terinfeksi / tidak</td><td>0,820 [0,76–0,88]</td><td>0,828</td><td>0,639</td><td>0,869</td></tr>
+<tr><td>C · aktif / laten / ditekan</td><td>0,773 [0,77–0,78]</td><td>0,907</td><td>0,627</td><td>0,776</td></tr>
+</table>
+<div class="row">
+<div class="stat anim" style="--i:0"><p class="num">ROC AUC ≥ 0,80</p><p class="cap">target Tujuan 2 tetap tercapai pada ketiga model</p></div>
+<div class="stat anim" style="--i:1"><p class="num">0,002 · 0,049 · 0,003</p><p class="cap">optimisme bila memilih algoritma dengan data uji (A · B · C)</p></div>
+<div class="stat anim" style="--i:2"><p class="num">p &lt; 0,01</p><p class="cap">uji permutasi label 100–200 kali pada ketiga model</p></div>
+</div>
+<aside>Angka sedikit turun, dan itu yang diharapkan: angka lama sedikit optimistis karena data uji ikut memilih. Sumber: results/final/README.md.</aside>
+</section>

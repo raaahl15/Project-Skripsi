@@ -1,0 +1,19 @@
+<section id="modelb" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 9 · MODEL B</p>
+<p class="band-pg">7 / 13</p>
+<div class="head">
+<h2>Mengapa Model B Turun Paling Banyak</h2>
+<div class="rule"></div>
+</div>
+<div class="row" style="align-items:stretch">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<div class="soft"><h3>Data latih sangat kecil</h3><p class="body">Uji S3B dilatih dari 32 sel 1G. Skor validasi ketiga algoritma sama (0,976) → regresi logistik.</p></div>
+<div class="soft"><h3>Masalahnya letak ambang</h3><p class="body">Sel terpapar 1G punya banyak titik kapsid (median 11–18), S3B sedikit (2,5–3). Ambang dari 1G terlalu tinggi → sensitivitas S3B 0,45.</p></div>
+<div class="soft"><h3>Bukan urutan skor</h3><p class="body">ROC AUC ketiga algoritma sama pada tiap lipatan (1,000 dan 0,812). 15 dari 22 sel terlewat sama sekali tanpa kapsid.</p></div>
+</div>
+<img src="../../../../../../results/final/model_B/confusion_matrix.png" style="width:640px;height:auto;border:2px solid #9FB3CF;border-radius:16px;background:#FDFDFB">
+</div>
+<aside>Spesifisitas tetap 1,000: tidak ada sel Mock yang dituduh terinfeksi. Batas kinerja Model B ditentukan detektor kapsid (SNR) dan label paparan, bukan jenis pengklasifikasi.</aside>
+</section>

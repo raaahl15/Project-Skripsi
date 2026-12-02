@@ -11,7 +11,7 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | Bimbingan ke- | 8 (SIMASTER: entri berikutnya setelah B1, B2, B5, B6, B7) |
 | Tanggal | Selasa, 1 Des 2026 |
 | Bentuk | Tatap muka; tanya-jawab gaya ujian ("*drill*" lanjutan B7) |
-| Tercatat di SIMASTER | [ ] |
+| Tercatat di SIMASTER | [x] dimasukkan mahasiswa (dilaporkan 2 Des 2026) |
 
 ## 1. Yang dibawa
 - Bahan B8 (keputusan §0, laporan WO-14–18, hasil ML final), slide B8, PDF draf skripsi 97 hlm.

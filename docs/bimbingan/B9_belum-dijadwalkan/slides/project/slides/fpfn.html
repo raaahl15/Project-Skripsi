@@ -1,0 +1,18 @@
+<section id="fpfn" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 9 · METRIK DARI FP DAN FN</p>
+<p class="band-pg">8 / 13</p>
+<div class="head">
+<h2>Metrik Dipilih dari Kesalahan yang Paling Merugikan</h2>
+<div class="rule"></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:16%">Model</th><th style="width:34%">FN (terlewat)</th><th style="width:26%">FP (salah tuduh)</th><th style="width:24%">Hasil</th></tr>
+<tr><td>A · positif mati</td><td><b>Lebih merugikan</b>: sel mati lolos ke analisis infeksi</td><td>Sel hidup terbuang</td><td>Sensitivitas 0,863 · spesifisitas 0,932</td></tr>
+<tr class="alt"><td>B · positif terinfeksi</td><td><b>Lebih merugikan</b>: tidak diteruskan ke Model C</td><td>Sel sehat masuk Model C</td><td>Sensitivitas 0,639 · spesifisitas 1,000</td></tr>
+<tr><td>C · per kelas</td><td><b>Laten terlewat</b>: reservoir tak terdeteksi</td><td>Kelas lain dikira laten</td><td>Sensitivitas laten 0,704 (terendah)</td></tr>
+</table>
+<p class="callout">Karena FN lebih merugikan dan kelas timpang: <b>sensitivitas &amp; spesifisitas per kelas</b>, dirangkum <b><i>balanced accuracy</i></b> (rata-rata sensitivitas tiap kelas); ROC AUC menunjukkan ambang masih bisa digeser untuk mengurangi FN.</p>
+<aside>Bukan "karena nilainya paling tinggi". Contoh akurasi menyesatkan: Model C yang selalu menjawab laten mendapat akurasi 0,46 tetapi balanced accuracy 0,33 (setara tebak acak). Naskah II.2.7, III.3, IV.2.2.</aside>
+</section>

@@ -1,0 +1,20 @@
+<section id="rekayasa" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 9 · KEPUTUSAN REKAYASA</p>
+<p class="band-pg">11 / 13</p>
+<div class="head">
+<h2>Keputusan Rekayasa: Akurasi, Waktu, Biaya</h2>
+<div class="rule"></div>
+</div>
+<table class="t" style="font-size:24px">
+<tr class="h"><th style="width:22%">Keputusan</th><th style="width:22%">Alternatif</th><th style="width:56%">Pertimbangan</th></tr>
+<tr><td>ML klasik + fitur fisis</td><td><i>Deep learning</i></td><td>Data berlabel kecil (Model B 100 sel), tanpa GPU, harus dapat ditafsirkan secara fisis</td></tr>
+<tr class="alt"><td>Tiga model bertingkat</td><td>Satu model gabungan</td><td>Gabungan mengenali asal dataset (0,99–1,00), ketelitian semu</td></tr>
+<tr><td>Uji per kelompok</td><td>Acak per sel</td><td>Per sel tampak lebih tinggi tetapi semu (Lamin B1 0,73–0,90 → 0,42–0,52)</td></tr>
+<tr class="alt"><td>Algoritma Model C</td><td>Regresi logistik saja</td><td><i>Random forest</i> +0,040 <i>balanced accuracy</i>, waktu 23–25 vs 2–3 menit</td></tr>
+<tr><td>Pemilihan algoritma</td><td>Dari data uji</td><td>Optimistis sampai 0,049; di validasi tanpa tambahan waktu</td></tr>
+<tr class="alt"><td>Data sekunder publik</td><td>Akuisisi sendiri</td><td>Biakan sel terinfeksi HIV, reagen, mikroskop di luar waktu dan biaya skripsi</td></tr>
+</table>
+<aside>Lengkapnya 10 keputusan di Tabel 3.4 naskah, termasuk subsampel SVM Model C, permutasi dengan regresi logistik, lintasan Illinois dari penulis dataset, dan komputasi di Colab.</aside>
+</section>

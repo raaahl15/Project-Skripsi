@@ -1,0 +1,22 @@
+<section id="pilih" class="light" data-transition="fade">
+<div class="band-l"></div>
+<div class="band-r"></div>
+<p class="band-txt">SKRIPSI · BIMBINGAN 9 · PEMILIHAN ALGORITMA</p>
+<p class="band-pg">5 / 13</p>
+<div class="head">
+<h2>Perbaikan: Algoritma Dipilih di Data Validasi</h2>
+<div class="rule"></div>
+</div>
+<div class="row">
+<div class="step anim" style="--i:0"><h3>Sebelum (s.d. 30 Nov)</h3><p class="body">Tiap algoritma diuji, lalu yang <b>MCC uji tertinggi</b> disebut terbaik → data uji ikut memilih</p></div>
+<div class="step anim" style="--i:1"><h3>Sekarang (1 Des)</h3><p class="body">Di tiap lipatan luar, algoritma dengan <b>skor validasi tertinggi</b> dipilih, baru diuji sekali</p></div>
+<div class="step anim" style="--i:2"><h3>Aturan seri</h3><p class="body">Skor validasi sama → pilih yang lebih sederhana: regresi logistik, SVM, <i>random forest</i></p></div>
+</div>
+<table class="t">
+<tr class="h"><th style="width:30%">Model</th><th style="width:70%">Algoritma terpilih per lipatan (dari skor validasi)</th></tr>
+<tr><td>A · hidup / mati</td><td>SVM 2 lipatan, <i>random forest</i> 2 lipatan (skor validasi berselisih 0,003–0,012)</td></tr>
+<tr class="alt"><td>B · terinfeksi / tidak</td><td><i>Random forest</i> (uji 1G); regresi logistik (uji S3B, skor ketiganya sama 0,976)</td></tr>
+<tr><td>C · aktif / laten / ditekan</td><td><i>Random forest</i> 6 lipatan, SVM 1 lipatan</td></tr>
+</table>
+<aside>Ini mengikuti definisi Bapak di B8: validasi = memilih model. Kode src/final/protocol.py (select_by_validation); run Colab 20261201-0836-a147350. Metrik masing-masing algoritma identik dengan dua run sebelumnya.</aside>
+</section>

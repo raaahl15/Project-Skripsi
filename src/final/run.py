@@ -18,16 +18,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import sklearn
 import yaml
-from sklearn.metrics import roc_curve
 
 from src.final.data import LOADERS, feature_list
+from src.final.figures import redraw
 from src.final.protocol import (SELECT, build_models, evaluate, outer_splits, permutation_test, select_by_validation,
                                 stratified_subsample)
 
@@ -50,51 +47,6 @@ def fmt(v, ci=None):
     if ci:
         s += f" [{ci[0]:.2f}–{ci[1]:.2f}]".replace(".", ",")
     return s
-
-
-def plot_cm(cm, classes, title, path):
-    cm = np.array(cm)
-    norm = cm / cm.sum(1, keepdims=True).clip(min=1)
-    fig, ax = plt.subplots(figsize=(1.3 * len(classes) + 1.8, 1.2 * len(classes) + 1.4))
-    ax.imshow(norm, cmap="Blues", vmin=0, vmax=1)
-    for (i, j), v in np.ndenumerate(cm):
-        ax.text(j, i, f"{v}\n({norm[i, j]:.0%})", ha="center", va="center", fontsize=9,
-                color="white" if norm[i, j] > 0.5 else "black")
-    ax.set_xticks(range(len(classes)), classes, fontsize=8)
-    ax.set_yticks(range(len(classes)), classes, fontsize=8)
-    ax.set_xlabel("Kelas prediksi"); ax.set_ylabel("Kelas sebenarnya"); ax.set_title(title, fontsize=9)
-    fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)
-
-
-def plot_roc(results, classes, title, path, best):
-    fig, ax = plt.subplots(figsize=(4.6, 4.2))
-    K = len(classes)
-    for name, r in results.items():
-        y, P = r["_y"], r["_P"]
-        if K == 2:
-            fpr, tpr, _ = roc_curve(y, P[:, 1])
-            ax.plot(fpr, tpr, lw=2.2 if name == best else 1.0,
-                    label=f"{name} (AUC {fmt(r['pooled']['roc_auc'])})")
-    if K > 2:
-        y, P = results[best]["_y"], results[best]["_P"]
-        for c in range(K):
-            fpr, tpr, _ = roc_curve((y == c).astype(int), P[:, c])
-            ax.plot(fpr, tpr, label=f"{classes[c]} vs lainnya ({best})")
-    ax.plot([0, 1], [0, 1], "--", color="gray", lw=0.8)
-    ax.set_xlabel("Laju positif palsu (1 − spesifisitas)"); ax.set_ylabel("Laju positif benar (sensitivitas)")
-    ax.set_title(title, fontsize=9); ax.legend(fontsize=7, loc="lower right")
-    fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)
-
-
-def plot_importance(imp, title, path, top=15):
-    items = sorted(imp.items(), key=lambda kv: kv[1]["mean"], reverse=True)[:top][::-1]
-    fig, ax = plt.subplots(figsize=(5.2, 0.32 * len(items) + 1.2))
-    ax.barh([k for k, _ in items], [v["mean"] for _, v in items], xerr=[v["sd"] or 0 for _, v in items],
-            color="#4C72B0", ecolor="gray", capsize=2)
-    ax.axvline(0, color="black", lw=0.6)
-    ax.set_xlabel("Penurunan balanced accuracy saat fitur diacak"); ax.set_title(title, fontsize=9)
-    ax.tick_params(axis="y", labelsize=8)
-    fig.tight_layout(); fig.savefig(path, dpi=150); plt.close(fig)
 
 
 def main():
@@ -199,14 +151,8 @@ def main():
         perm["model"] = perm_model
         log(f"   p = {perm['p_value']} (teramati {perm['observed_balanced_accuracy']}, nol rata-rata {perm['null_mean']})")
 
-    # figures
-    title = cfg["title"]
-    plot_cm(main_res[best]["pooled"]["cm"], classes, f"{title}\n{main_scheme}, {best} (gabungan lipatan uji)",
-            out / "confusion_matrix.png")
-    plot_roc(main_res, classes, f"{title}\nROC, {main_scheme}", out / "roc.png", best)
+    # importance table (figures are drawn by src/final/figures.py once metrics.json is written)
     if "importance" in main_res[best]:
-        plot_importance(main_res[best]["importance"], f"{title}\nKepentingan fitur ({best}, {main_scheme})",
-                        out / "importance.png")
         pd.DataFrame([{"feature": k, **v} for k, v in main_res[best]["importance"].items()]) \
             .sort_values("mean", ascending=False).to_csv(out / "importance.csv", index=False)
 
@@ -239,6 +185,7 @@ def main():
             "permutation_test": perm,
             "results": {" | ".join(k): strip_private(v) for k, v in results.items()}}
     (out / "metrics.json").write_text(json.dumps(full, indent=1, default=str), encoding="utf-8")
+    redraw(out)   # confusion_matrix.png, roc.png, importance.png with thesis labels
     info = {"run_id": a.run_id, "git_commit": git_sha(), "quick": a.quick, "python": platform.python_version(),
             "sklearn": sklearn.__version__, "numpy": np.__version__, "pandas": pd.__version__,
             "minutes": round((time.time() - t_start) / 60, 1), "config_file": a.config}

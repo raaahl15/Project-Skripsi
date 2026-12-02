@@ -20,14 +20,14 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | 3 | **Rantai pembentukan citra** (Gambar baru Bab II/III) sudah cukup sebagai sisi Teknik Fisika? | Ya (§3) | WO-19 |
 | 4 | **Tabel keputusan rekayasa** (akurasi–waktu–biaya) di Bab III | Ya (contoh §4) | WO-20 |
 | 5 | Yang belum terekam di B8: kerangka 3 model, judul + surat ganti judul, Intisari | Mohon konfirmasi | Bahan B8 §0 |
-| 6 | **Jadwal B10–B12** (perlu 12 catatan SIMASTER dinilai sebelum 9 Des) | Usulan: Senin 7, Selasa 8, Rabu 9 Des pagi | Jadwal resmi DTNTF |
+| 6 | **Jadwal B10–B12** (perlu 12 catatan SIMASTER dinilai sebelum 9 Des; sudah masuk 7: B1–B3, B5–B8) | Usulan: Senin 7, Selasa 8, Rabu 9 Des pagi | Jadwal resmi DTNTF |
 
 ## 0a. Peta jawaban B8 di naskah (draf PDF 1 Des 2026, 107 hlm)
 Setiap pertanyaan/arahan B8 sekarang punya jawaban tertulis di naskah:
 
 | Arahan / pertanyaan B8 | Lokasi di naskah | Isi singkat |
 |---|---|---|
-| Keputusan rekayasa (akurasi, waktu, biaya) harus ada di laporan | **III.2.7 Pertimbangan Rekayasa, Tabel 3.4** | 9 keputusan: sumber citra, fitur vs *deep learning*, model bertingkat, pembagian per kelompok, algoritma Model C (+0,040 bAcc vs 23–25 menit), subsampel SVM, permutasi logreg, lintasan Illinois, Colab |
+| Keputusan rekayasa (akurasi, waktu, biaya) harus ada di laporan | **III.2.7 Pertimbangan Rekayasa, Tabel 3.4** | 10 keputusan (termasuk pemilihan algoritma): sumber citra, fitur vs *deep learning*, model bertingkat, pembagian per kelompok, algoritma Model C (+0,040 bAcc vs 23–25 menit), subsampel SVM, permutasi logreg, lintasan Illinois, Colab |
 | Bagaimana citra dihasilkan (pembeda dengan Informatika) | **II.2.2** (rantai, sensor & SNR Pers. baru, ADC, Δx = p/M, Nyquist, TDI, *spinning disk*); **III.1.2, Tabel 3.2** (rantai per dataset) + analisis Nyquist | Spesifikasi terverifikasi dari paper + metadata |
 | Beda latih, validasi, uji | **II.2.6** (peran tiap data, *overfitting*) | Latih = parameter; validasi = pilih model, cegah *overfitting*; uji = sekali di akhir |
 | Validasinya pakai apa / kenapa metode itu | **II.2.6** (validasi silang = metode, bukan algoritma; alasan bisa dipakai); **III.2.6** (peran data di penelitian ini, lapisan dalam) | Validasi silang bersarang per kelompok |
@@ -103,7 +103,9 @@ segmentasi → **fitur fisis** → model ML.
 | Colab + Drive | laptop | data Essig puluhan GB per percobaan | Bab III.1.1 |
 
 ## 5. Yang dibawa
-- Bahan ini + `LATIHAN.md` (latihan lisan); **PDF draf skripsi 1 Des 2026** (105 hlm) dengan revisi B8 (peta §0a).
+- Bahan ini + `LATIHAN.md` (latihan lisan); **PDF draf skripsi 1 Des 2026** (107 hlm) dengan revisi B8 (peta §0a).
+- **Slide B9** (13 hlm, gaya UGM): `slides/Bimbingan9_Skripsi_Rahul.pdf` (245 KB, juga untuk unggahan SIMASTER), sumber `slides/project/`,
+  disusun dengan `scripts/build_slides.py`; Drive `bimbingan/B9 - belum dijadwalkan/`.
 
 ## 6. Isian SIMASTER (draf, diisi setelah bimbingan)
 [ISI setelah bimbingan: ringkasan satu paragraf dari HASIL.md]
