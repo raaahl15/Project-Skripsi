@@ -23,6 +23,7 @@ SYNC = [  # (repo markdown, Drive folder, Google Doc title)
     ("docs/PEMROSESAN-DATA.md", "", "Dokumentasi Pemrosesan Data dan Fitur"),
     ("docs/materi/SKENARIO-DATASET-B7.md", "", "Skenario Dataset untuk Bimbingan 7"),
     ("docs/literatur/DAFTAR-REFERENSI.md", "/papers", "Daftar Referensi Kandidat"),
+    ("docs/literatur/DAFTAR-PERIKSA-PUSTAKA.md", "/papers", "Daftar Periksa Pustaka"),
     ("docs/bimbingan/B1_2026-09-02/HASIL.md", "B1 - 2026-09-02", "Hasil Bimbingan 1"),
     ("docs/WORK-ORDER.md", "Work Order", "00 Daftar Work Order"),
     ("docs/work-order/WO-09.md", "Work Order", "WO-09 Fiksasi dataset"),

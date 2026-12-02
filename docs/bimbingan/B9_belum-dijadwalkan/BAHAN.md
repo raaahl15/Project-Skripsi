@@ -22,7 +22,7 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 | 5 | Yang belum terekam di B8: kerangka 3 model, judul + surat ganti judul, Intisari | Mohon konfirmasi | Bahan B8 §0 |
 | 6 | **Jadwal B10–B12** (perlu 12 catatan SIMASTER dinilai sebelum 9 Des; sudah masuk 7: B1–B3, B5–B8) | Usulan: Senin 7, Selasa 8, Rabu 9 Des pagi | Jadwal resmi DTNTF |
 
-## 0a. Peta jawaban B8 di naskah (draf PDF 1 Des 2026, 106 hlm)
+## 0a. Peta jawaban B8 di naskah (draf PDF 1 Des 2026, 107 hlm)
 Setiap pertanyaan/arahan B8 sekarang punya jawaban tertulis di naskah:
 
 | Arahan / pertanyaan B8 | Lokasi di naskah | Isi singkat |
@@ -103,7 +103,7 @@ segmentasi → **fitur fisis** → model ML.
 | Colab + Drive | laptop | data Essig puluhan GB per percobaan | Bab III.1.1 |
 
 ## 5. Yang dibawa
-- Bahan ini + `LATIHAN.md` (latihan lisan); **PDF draf skripsi 1 Des 2026** (106 hlm) dengan revisi B8 (peta §0a).
+- Bahan ini + `LATIHAN.md` (latihan lisan); **PDF draf skripsi 1 Des 2026** (107 hlm) dengan revisi B8 (peta §0a).
 - **Slide B9** (13 hlm, gaya UGM): `slides/Bimbingan9_Skripsi_Rahul.pdf` (245 KB, juga untuk unggahan SIMASTER), sumber `slides/project/`,
   disusun dengan `scripts/build_slides.py`; Drive `bimbingan/B9 - belum dijadwalkan/`.
 

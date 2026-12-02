@@ -29,7 +29,18 @@
 - **File/Drive berubah:** `src/final/figures.py`, `src/final/run.py`, `results/final/model_*/*.png`, `scripts/build_slides.py`, slide B9,
   Bahan B9 (§0 jadwal, §0a 10 keputusan, §5 slide), HASIL B3/B8 (SIMASTER), STATUS, MASTER §10; Drive `bimbingan/B9 - belum dijadwalkan/`
   (PDF slide), `draf-pdf/Draf Skripsi - 2026-12-01.pdf` (gambar baru).
-- **Berikutnya:** simulasi tanya-jawab B9; perbaikan editorial audit 30 Nov; daftar periksa pustaka.
+- **Perbaikan editorial (audit 30 Nov):** path repo di badan teks sudah bersih (sisa hanya komentar LaTeX); Abstract 191 kata (≤ 200).
+  Simbol: perbesaran $M$ (bentrok dengan *mask*) → $M_{\mathrm{tot}}$, ukuran piksel di sampel $\Delta x$ → $\Delta$ (sama dengan
+  Lampiran A), piksel sensor $p_{\mathrm{s}}$, sinyal $S$ (bentrok soliditas) → $N_{\mathrm{e}}$, eksposur $t_{\mathrm{e}}$, bit ADC
+  $n_{\mathrm{b}}$. Daftar Lambang: dua entri $d$ digabung; ditambah $D$, $M_{\mathrm{tot}}$, $N_{\mathrm{e}}/N_{\mathrm{f}}$,
+  $n_{\mathrm{b}}$, $p_{\mathrm{s}}$, $Q$, $t_{\mathrm{e}}$, $\sigma_{\mathrm{baca}}$, ADC, CCD, sCMOS, SNR, TDI. Huruf miring: pindai 45
+  istilah asing → tinggal "Plate 2" dan judul "Efek Batch" (diperbaiki). Peringatan "Infinite glue shrinkage" di awal Lampiran A
+  (xltabular) dibiarkan: diabaikan LaTeX, tidak memengaruhi cetakan. `[ISI NANTI]` di `data_skripsi.tex` (tanggal ujian, penguji) menunggu
+  data sidang. PDF 107 hlm, 0 error.
+- **Daftar periksa pustaka:** `scripts/pustaka_checklist.py` → `docs/literatur/DAFTAR-PERIKSA-PUSTAKA.md` (66 pustaka urut kemunculan,
+  lokasi subbab + kalimat yang memakai, DOI, PDF lokal, prioritas T/S, kolom refs.bib & Dibaca; 14 `% CEK`); Google Doc baru di
+  Drive `papers/` (ID di DRIVE-DOCS.md). 26 prioritas T (4 dengan PDF lokal), 40 S, 0 di refs.bib.
+- **Berikutnya:** simulasi tanya-jawab B9; pengguna memeriksa pustaka (mulai `% CEK` dan prioritas T).
 
 ---
 

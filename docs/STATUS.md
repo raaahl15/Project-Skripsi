@@ -3,8 +3,8 @@ Terakhir diperbarui: 2026-12-01
 
 ## Posisi saat ini
 - **Run Colab baru `20261201-0836-a147350`** (1 Des): algoritma dipilih di lapisan validasi. A 0,898/0,955 · B 0,820/0,828 ·
-  C 0,773/0,907 (bAcc/ROC AUC), p < 0,01. Bab III.2.6, IV, V, Intisari, Abstract, Lampiran B sudah memakai angka ini (PDF 106 hlm).
-- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, **106 hlm**, 0 error) — revisi B8 sudah masuk (1 Des): II.2.2 sensor &
+  C 0,773/0,907 (bAcc/ROC AUC), p < 0,01. Bab III.2.6, IV, V, Intisari, Abstract, Lampiran B sudah memakai angka ini (PDF 107 hlm).
+- Tahap: **draf skripsi lengkap di LaTeX** (`thesis/main.pdf`, **107 hlm**, 0 error) — revisi B8 sudah masuk (1 Des): II.2.2 sensor &
   rantai citra, II.2.6 peran latih/validasi/uji, II.2.7 metrik dari FP/FN, Tabel 3.2 akuisisi, III.2.7 + Tabel 3.4 keputusan rekayasa,
   III.3, IV.2.2, IV.2.6, V.2. Peta jawaban: Bahan B9 §0a. Drive `draf-pdf/Draf Skripsi - 2026-12-01.pdf`.
 - Minggu ke-14 dari ±16 minggu semester (asumsi mulai 1 Sep 2026).
@@ -30,7 +30,8 @@ Terakhir diperbarui: 2026-12-01
    siapkan Bahan + Latihan B9.
 2. **Mahasiswa:** baca bagian naskah yang baru (peta Bahan B9 §0a) dan 3 komentar `% CEK` baru (SNR sensor, TDI, piksel Flash4.0);
    B9: laporkan pemilihan algoritma di lapisan validasi (sudah dijalankan) dan minta persetujuan.
-3. **Mahasiswa:** isi SIMASTER B4; verifikasi pustaka → `refs.bib` (masih kosong; Kai siapkan daftar periksa).
+3. **Mahasiswa:** isi SIMASTER B4; verifikasi pustaka dengan `docs/literatur/DAFTAR-PERIKSA-PUSTAKA.md` (66 pustaka: 26 prioritas T,
+   14 `% CEK`; Google Doc "Daftar Periksa Pustaka" di Drive `papers/`) → laporkan ke Kai → dipindah ke `refs.bib`.
 
 ## Blocker / pertanyaan terbuka
 - Persetujuan pembimbing atas desain 3 model bertingkat, judul baru (surat ganti judul), dan Intisari (Abstract menyusul).
