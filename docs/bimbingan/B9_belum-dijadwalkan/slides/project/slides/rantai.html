@@ -10,12 +10,12 @@
 <div class="row">
 <div class="step anim" style="--i:0"><h3>1 · Objek</h3><p class="body">Sel + penanda; serapan, beda indeks bias, eksitasi → emisi fluoresensi</p></div>
 <div class="step anim" style="--i:1"><h3>2 · Optik</h3><p class="body">Objektif: PSF, batas Rayleigh d = 0,61λ/NA; filter memisahkan emisi</p></div>
-<div class="step anim" style="--i:2"><h3>3 · Sensor</h3><p class="body">Foton → elektron (efisiensi kuantum); derau tembak √S, derau baca, saturasi</p></div>
-<div class="step anim" style="--i:3"><h3>4 · Digital</h3><p class="body">ADC b bit → 2<sup>b</sup> tingkat; piksel di sampel Δ = p<sub>s</sub>/M<sub>tot</sub></p></div>
+<div class="step anim" style="--i:2"><h3>3 · Sensor</h3><p class="body">Foton → elektron (efisiensi kuantum); derau tembak √N<sub>e</sub>, derau baca, saturasi</p></div>
+<div class="step anim" style="--i:3"><h3>4 · Digital</h3><p class="body">ADC n<sub>b</sub> bit → 2<sup>n<sub>b</sub></sup> tingkat; piksel di sampel Δ = p<sub>s</sub>/M<sub>tot</sub></p></div>
 <div class="step anim" style="--i:4"><h3>5 · Rekonstruksi</h3><p class="body"><i>z-stack</i> → MIP; bingkai <i>time-lapse</i> → lintasan sel</p></div>
 </div>
 <div class="row">
-<div class="soft"><h3>SNR sensor</h3><p class="body">SNR = QN<sub>f</sub> / √(QN<sub>f</sub> + Dt + σ<sub>baca</sub><sup>2</sup>): kapsid tunggal redup → SNR rendah → sebagian tidak terdeteksi (kesalahan Model B).</p></div>
+<div class="soft"><h3>SNR sensor</h3><p class="body">SNR = QN<sub>f</sub> / √(QN<sub>f</sub> + Dt<sub>e</sub> + σ<sub>baca</sub><sup>2</sup>): kapsid tunggal redup → SNR rendah → sebagian tidak terdeteksi (kesalahan Model B).</p></div>
 <div class="soft"><h3>Pembeda dengan Informatika</h3><p class="body">Fitur dipilih dan ditafsirkan dari fisika pengukurannya: jumlah titik = batas bawah kapsid; intensitas bergantung akuisisi → validasi per percobaan.</p></div>
 </div>
 <aside>Naskah II.2.2: persamaan SNR sensor, ukuran piksel di sampel, kriteria Nyquist, TDI pada imaging flow cytometry, dan spinning disk.</aside>
