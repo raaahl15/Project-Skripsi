@@ -91,7 +91,7 @@ table.t th, table.t td { padding:12px 20px; text-align:left; vertical-align:top;
 <table class="t">
 <tr class="h"><th style="width:36%">Arahan Bapak (B8)</th><th style="width:28%">Bagian naskah</th><th style="width:36%">Isi</th></tr>
 <tr><td>Keputusan rekayasa harus ada di laporan</td><td>III.2.7, Tabel 3.4</td><td>10 keputusan: alternatif, akurasi, waktu, biaya</td></tr>
-<tr class="alt"><td>Tahu bagaimana citra dihasilkan</td><td>II.2.2; III.1.2, Tabel 3.2</td><td>Sensor, SNR, ADC, Δx = p/M, Nyquist, TDI</td></tr>
+<tr class="alt"><td>Tahu bagaimana citra dihasilkan</td><td>II.2.2; III.1.2, Tabel 3.2</td><td>Sensor, SNR, ADC, Δ = p<sub>s</sub>/M<sub>tot</sub>, Nyquist, TDI</td></tr>
 <tr><td>Beda latih, validasi, uji</td><td>II.2.6</td><td>Peran tiap data dan <i>overfitting</i></td></tr>
 <tr class="alt"><td>Validasi pakai apa, kenapa bisa</td><td>II.2.6; III.2.6</td><td>Validasi silang bersarang = metode, bukan algoritma</td></tr>
 <tr><td>Metrik dari FP / FN, bukan nilai tertinggi</td><td>II.2.7; III.3; IV.2.2</td><td>Kesalahan paling merugikan per model</td></tr>
@@ -212,7 +212,7 @@ table.t th, table.t td { padding:12px 20px; text-align:left; vertical-align:top;
 <div class="step anim" style="--i:0"><h3>1 · Objek</h3><p class="body">Sel + penanda; serapan, beda indeks bias, eksitasi → emisi fluoresensi</p></div>
 <div class="step anim" style="--i:1"><h3>2 · Optik</h3><p class="body">Objektif: PSF, batas Rayleigh d = 0,61λ/NA; filter memisahkan emisi</p></div>
 <div class="step anim" style="--i:2"><h3>3 · Sensor</h3><p class="body">Foton → elektron (efisiensi kuantum); derau tembak √S, derau baca, saturasi</p></div>
-<div class="step anim" style="--i:3"><h3>4 · Digital</h3><p class="body">ADC b bit → 2<sup>b</sup> tingkat; piksel di sampel Δx = p/M</p></div>
+<div class="step anim" style="--i:3"><h3>4 · Digital</h3><p class="body">ADC b bit → 2<sup>b</sup> tingkat; piksel di sampel Δ = p<sub>s</sub>/M<sub>tot</sub></p></div>
 <div class="step anim" style="--i:4"><h3>5 · Rekonstruksi</h3><p class="body"><i>z-stack</i> → MIP; bingkai <i>time-lapse</i> → lintasan sel</p></div>
 </div>
 <div class="row">
