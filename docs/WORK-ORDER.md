@@ -45,7 +45,7 @@ Terakhir diperbarui: **2026-12-01**
 | WO-19 | B8 · 1 Des | **Rantai pembentukan citra** (objek → optik → sensor → sinyal → rekonstruksi → citra → fitur → ML) per dataset, di naskah & lisan = pembeda Teknik Fisika | ✅ | Naskah II.2.2 (sensor, SNR, Nyquist, TDI) + Tabel 3.2 rantai per dataset (terverifikasi paper + metadata ND2/TIFF) | Kamera & NA heiDATA tidak dilaporkan sumber |
 | WO-20 | B8 · 1 Des | **Alasan keputusan rekayasa** (akurasi, waktu, biaya) ditulis eksplisit di naskah | ✅ | Naskah III.2.7 + Tabel 3.4 (9 keputusan) | Pemilihan algoritma pada data uji diakui di III.2.6 & IV.2.6; perbaikan = keputusan B9 |
 | WO-21 | B9 · 4 Des | **Metrik utama dari rumus yang memuat FN** (FN lebih berbahaya di bidang kesehatan) | ✅ naskah | Sensitivitas = TP/(TP+FN) jadi metrik utama (5 Des): II.2.7 (Pers. metrik baku + perbandingan rumus), III.3, Tujuan 3, IV.1.2/IV.1.4, V.1, Intisari/Abstract; PDF 109 hlm | Mahasiswa wajib bisa menjelaskan dari rumus; konfirmasi di B10 | *Balanced accuracy* + "nilainya paling tinggi" belum diterima |
-| WO-22 | B9 · 4 Des | **Slide presentasi ujian**, dikirim ke pembimbing | ⏳ | — | Dibawa di B10 (Senin 7 Des) |
+| WO-22 | B9 · 4 Des | **Slide presentasi ujian**, dikirim ke pembimbing | ✅ slide (5 Des) · ⏳ kirim | `docs/sidang/slides/` · Google Slides `sidang/Slide Sidang Rahul` | Dibawa di B10 (Senin 7 Des) |
 | WO-23 | B9 · 4 Des | **Kirim draf naskah** ke pembimbing lewat pesan untuk ditinjau isinya | ⏳ | — | — |
 
 ## Hasil Bimbingan 8 (1 Des 2026) — rincian: `docs/bimbingan/B8_2026-12-01/HASIL.md`

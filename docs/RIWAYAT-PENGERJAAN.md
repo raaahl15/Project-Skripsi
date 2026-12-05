@@ -15,6 +15,24 @@
 
 ---
 
+## 2026-12-05 (lanjutan) — Slide sidang (WO-22)
+**Oleh:** Claude Code (laptop)
+- **Referensi** (Drive root: 3 video TikTok + deck UNIQLO TI UI) dianalisis lewat bingkai OpenCV: struktur konsultan (BLUF, satu slide
+  satu pesan, judul berupa kesimpulan "Label: pesan"), navigasi bagian di footer, kartu berpita, angka besar, kotak poin kunci.
+- **Keputusan:** 15 menit, Bahasa Indonesia, 15 slide; font Poppins + navy/emas tetap, tata letak baru; diedit dan dipresentasikan di
+  **Google Slides** (laptop tanpa PowerPoint/LibreOffice). Grafik digambar dengan bentuk (grafik pptx tidak bisa diedit di Google Slides).
+- **Isi:** Sampul · Inti temuan (sensitivitas A 0,863 / B 0,639 / C laten 0,704) · Situasi · Masalah + rumusan · Tujuan + kaskade ·
+  Data & rantai pembentukan citra · 41 fitur + rumus · Latih/validasi/uji (bersarang per kelompok) · Metrik (mengapa sensitivitas) ·
+  Model A · Model B · Model C · Tafsiran fisis · Keputusan rekayasa · Kesimpulan & saran. Catatan pembicara di setiap slide.
+- **Pembuat:** `docs/sidang/slides/build_deck.js` (pptxgenjs; layout per bagian, tema terstruktur), aset di `assets/`. QA lewat impor
+  Google Slides → ekspor PDF → pdftoppm; perbaikan: judul rata kiri, logo slide gelap dipindah ke slide (bentuk di layout hilang di
+  Google Slides), subskrip kₚ sebagai run terpisah (glyph ₚ tidak ada di Poppins), tabrakan label, font tabel Poppins.
+- **File/Drive:** Google Slides `Project-Skripsi/sidang/Slide Sidang Rahul` (ID 1yl2hTOZ73AqQS58OBvBeoY30_QqqgPDFYufWiILrxds,
+  diperbarui di tempat oleh rclone); PDF `docs/sidang/slides/Slide_Sidang_Rahul.pdf` (15 hlm, 0,96 MB).
+- **Berikutnya:** mahasiswa mengirim PDF/tautan slide ke pembimbing sebelum B10 (Senin 7 Des); kirim draf (WO-23).
+
+---
+
 ## 2026-12-05 — Hasil Bimbingan 9 dari rekaman
 **Oleh:** Claude Code (laptop)
 - Rekaman B9 (10:34) ditranskripsi faster-whisper *medium* (venv sesi B8 di scratchpad; transkrip tidak disimpan di repo/Drive).
