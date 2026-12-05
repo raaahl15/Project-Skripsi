@@ -15,6 +15,37 @@
 
 ---
 
+## 2026-12-05 — Hasil Bimbingan 9 dari rekaman
+**Oleh:** Claude Code (laptop)
+- Rekaman B9 (10:34) ditranskripsi faster-whisper *medium* (venv sesi B8 di scratchpad; transkrip tidak disimpan di repo/Drive).
+  `B9_belum-dijadwalkan/HASIL.md` ditulis (tanggal B9 4/5 Des belum dikonfirmasi → folder belum diganti nama).
+- **Isi B9:** metrik masih belum diterima — pilih metrik yang rumusnya memuat FN karena FN lebih berbahaya (usulan Kai: sensitivitas);
+  Teknik Fisika = paham pengambilan citra sampai rumus fitur; draf dikirim lewat pesan untuk ditinjau; buat slide presentasi dan kirim ke
+  pembimbing; pembimbing menyebut "baru delapan pertemuan", B10 "besok".
+- **WORK-ORDER:** WO-21 (metrik dari FN), WO-22 (slide ujian), WO-23 (kirim draf). Isian SIMASTER B9 final di HASIL §7.
+- **Tanggal dikonfirmasi mahasiswa:** B9 Jumat 4 Des, B10 Senin 7 Des → folder repo `B9_2026-12-04`, `B10_2026-12-07`; rujukan di
+  DRIVE-DOCS.md, STATUS.md, sync_gdocs.py, build_slides.py, Bahan/Hasil B9 diperbarui. Folder Drive belum diganti nama.
+- **Revisi metrik (WO-21) di LaTeX:** sensitivitas jadi metrik utama. II.2.7: persamaan baru `eq:metrik-baku` (akurasi, presisi, F1)
+  + paragraf perbandingan rumus (presisi tanpa FN, akurasi/F1 tercampur, sensitivitas satu-satunya yang penyebutnya hanya sel positif).
+  III.3: metrik utama sensitivitas (A mati, B terinfeksi, C per kelas/laten) + spesifisitas; *balanced accuracy* = ringkasan dan kriteria
+  pemilihan di validasi (alasan: sensitivitas saja memilih model "semua positif"); ROC AUC, MCC pendukung. Tujuan 3 (Bab I), IV.1.2
+  (Model A), IV.1.4 (Model C), V.1 (kesimpulan kedua + sebab sensitivitas B rendah), Intisari 198 kata, Abstract ≤ 200 kata.
+  Compile manual: 109 hlm, 0 error, 0 rujukan kosong.
+- **Desain slide ujian:** mahasiswa mencari referensi slide sidang; tata letak berbeda dari slide bimbingan, font & warna tetap.
+- **Berikutnya:** slide ujian (WO-22) dikirim sebelum Senin; kirim draf (WO-23); sinkron Google Docs; folder Drive B9/B10.
+
+---
+
+## 2026-12-04 — Persiapan lisan B9 + isian SIMASTER B4 dan B9
+**Oleh:** Claude Code (laptop)
+- Laporan posisi proyek; jawaban "apa masalahnya?" (dari WO-16 §3–4); paket tanya-jawab pengolahan data, metode, latih/validasi/uji,
+  metrik; kamus istilah (biologi, optik, pengolahan citra, fitur, ML, validasi, metrik, statistik) + 10 pertanyaan sulit (di chat).
+- **SIMASTER:** isian B4 (`B4_2026-09-23/HASIL.md`) nama pembimbing lengkap + tanggal entri; draf isian B9 ditulis di
+  `B9_belum-dijadwalkan/BAHAN.md` §6 (bagian tanggapan pembimbing `[...]` diisi setelah bimbingan).
+- **Berikutnya:** HASIL B9 dari rekaman; ganti nama folder B9; jadwal B10–B12; draf PDF 9 Des.
+
+---
+
 ## 2026-12-02 — Slide B9 dan gambar hasil berlabel bahasa naskah
 **Oleh:** Claude Code (laptop)
 - **SIMASTER:** pengguna melaporkan B3 dan B8 sudah dimasukkan → tercatat 7 (B1–B3, B5–B8); tinggal B4 + B9–B12.

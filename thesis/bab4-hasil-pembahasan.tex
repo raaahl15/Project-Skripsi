@@ -48,7 +48,7 @@ Pada data Illinois, rata-rata intensitas sumur hasil ekstraksi sendiri dari citr
 
 \subsection{Model A: Sel Hidup dan Sel Mati}\label{model-a-sel-hidup-dan-sel-mati}
 
-Kinerja pada data uji percobaan yang tidak dipakai melatih disajikan pada Tabel~\ref{tab:IV-3}. Baris model utama adalah hasil prosedur pemilihan algoritma di lapisan validasi (III.2.6): pada setiap lipatan luar dipilih algoritma dengan skor validasi tertinggi, dan hanya prediksi algoritma tersebut yang dinilai pada data uji. Pada Model A, SVM terpilih pada lipatan uji exp1 dan exp4, sedangkan \textit{random forest} terpilih pada exp2 dan exp3. Selisih skor validasi ketiga algoritma pada setiap lipatan kecil (0,003–0,012). Model utama mencapai \textit{balanced accuracy} 0,898, MCC 0,800, dan ROC AUC 0,955. Ketiga algoritma yang dievaluasi terpisah juga mencapai \textit{balanced accuracy} sekitar 0,90 dan ROC AUC di atas 0,94 dengan selang kepercayaan yang saling tumpang tindih. Presisi kelas mati pada model utama adalah 0,898 dan F1 0,880.
+Kinerja pada data uji percobaan yang tidak dipakai melatih disajikan pada Tabel~\ref{tab:IV-3}. Baris model utama adalah hasil prosedur pemilihan algoritma di lapisan validasi (III.2.6): pada setiap lipatan luar dipilih algoritma dengan skor validasi tertinggi, dan hanya prediksi algoritma tersebut yang dinilai pada data uji. Pada Model A, SVM terpilih pada lipatan uji exp1 dan exp4, sedangkan \textit{random forest} terpilih pada exp2 dan exp3. Selisih skor validasi ketiga algoritma pada setiap lipatan kecil (0,003–0,012). Model utama mencapai sensitivitas kelas mati 0,863, artinya 122 dari 891 sel mati terlewat (FN), dengan spesifisitas 0,932. Metrik pendukungnya adalah \textit{balanced accuracy} 0,898, MCC 0,800, dan ROC AUC 0,955. Ketiga algoritma yang dievaluasi terpisah juga mencapai \textit{balanced accuracy} sekitar 0,90 dan ROC AUC di atas 0,94 dengan selang kepercayaan yang saling tumpang tindih. Presisi kelas mati pada model utama adalah 0,898 dan F1 0,880.
 
 \begin{table}[!htbp]
 \centering
@@ -161,7 +161,7 @@ Penambahan fitur inti justru menurunkan kinerja per percobaan dari 0,820 menjadi
 
 \subsection{Model C: Ekspresi Gen HIV Aktif, Laten, dan Ditekan}\label{model-c-ekspresi-gen-hiv-aktif-laten-dan-ditekan}
 
-Model C diuji pada \textit{plate} yang tidak dipakai melatih. Kinerja keseluruhan dan kinerja per kelas disajikan pada Tabel~\ref{tab:IV-7}. Peluang acak \textit{balanced accuracy} untuk tiga kelas adalah 0,33.
+Model C diuji pada \textit{plate} yang tidak dipakai melatih. Kinerja keseluruhan dan kinerja per kelas disajikan pada Tabel~\ref{tab:IV-7}. Sensitivitas model utama adalah 0,704 untuk kelas laten, 0,782 untuk kelas aktif, dan 0,833 untuk kelas ditekan, sehingga kelas laten, yang paling penting secara biologis, paling sering terlewat. Peluang acak \textit{balanced accuracy} untuk tiga kelas adalah 0,33.
 
 \begin{table}[!htbp]
 \centering

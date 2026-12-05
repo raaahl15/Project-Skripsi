@@ -1,6 +1,6 @@
 """Build a bimbingan slide deck (slides/project/deck.json + slides/*.html) into one HTML file and a PDF.
 
-Usage: python scripts/build_slides.py docs/bimbingan/B9_belum-dijadwalkan/slides --name Bimbingan9_Skripsi_Rahul
+Usage: python scripts/build_slides.py docs/bimbingan/B9_2026-12-04/slides --name Bimbingan9_Skripsi_Rahul
 - Sections are concatenated in deck.json "order"; speaker notes (<aside>) are removed.
 - Local images (<img src="relative/path.png">) are embedded as data URIs so the HTML/PDF is self-contained.
 - The PDF (1920x1080 per page) is printed with Microsoft Edge headless (the Poppins web font needs internet).

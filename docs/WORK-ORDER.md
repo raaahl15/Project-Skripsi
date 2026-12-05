@@ -15,8 +15,8 @@ Terakhir diperbarui: **2026-12-01**
 | Indikator | Nilai |
 |---|---|
 | Minggu semester (asumsi mulai 1 Sep 2026) | **Minggu ke-11 dari 16** (panduan: minggu 7–10 = pengambilan data tahap akhir) |
-| Bimbingan formal tercatat | **8** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov, 1 Des) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
-| Jeda sejak bimbingan terakhir | B8 1 Des 2026; bimbingan berikutnya: **B9 Kamis 3 / Jumat 4 Des** |
+| Bimbingan formal tercatat | **9** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov, 1 Des, 4 Des) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
+| Jeda sejak bimbingan terakhir | B9 Jumat 4 Des 2026; bimbingan berikutnya: **B10 Senin 7 Des** |
 | Ujian (RESMI) | Draf PDF **9 Des** · hardcopy **11 Des** · ujian **21–23 Des 2026** · syarat **≥ 12 catatan SIMASTER dinilai pembimbing** → `docs/JADWAL-UJIAN-2026.md` |
 | Status WO | ✅ 6 · 🔄 13 · ⏳ 0 · ➖ 1 (total 20) |
 
@@ -44,6 +44,9 @@ Terakhir diperbarui: **2026-12-01**
 | WO-18 | B7 · 26 Nov | **Kelas 4 kondisi** (tidak terinfeksi, aktif, laten, ditekan obat): definisi + sumber data, model multikelas | 🔄 | Definisi 7 kelas dalam 3 model bertingkat (Gambar III.2) + sumber & jumlah sel → `docs/work-order/WO-18.md`; EFV di heiDATA S3B diperiksa lewat paper Ananth 2024 → kontrol negatif praperlakuan, bukan kelas "ditekan obat" | Illinois tidak punya kelas tidak terinfeksi (hanya heiDATA Mock) → risiko model mengenali dataset; konfirmasi di B8 |
 | WO-19 | B8 · 1 Des | **Rantai pembentukan citra** (objek → optik → sensor → sinyal → rekonstruksi → citra → fitur → ML) per dataset, di naskah & lisan = pembeda Teknik Fisika | ✅ | Naskah II.2.2 (sensor, SNR, Nyquist, TDI) + Tabel 3.2 rantai per dataset (terverifikasi paper + metadata ND2/TIFF) | Kamera & NA heiDATA tidak dilaporkan sumber |
 | WO-20 | B8 · 1 Des | **Alasan keputusan rekayasa** (akurasi, waktu, biaya) ditulis eksplisit di naskah | ✅ | Naskah III.2.7 + Tabel 3.4 (9 keputusan) | Pemilihan algoritma pada data uji diakui di III.2.6 & IV.2.6; perbaikan = keputusan B9 |
+| WO-21 | B9 · 4 Des | **Metrik utama dari rumus yang memuat FN** (FN lebih berbahaya di bidang kesehatan) | ✅ naskah | Sensitivitas = TP/(TP+FN) jadi metrik utama (5 Des): II.2.7 (Pers. metrik baku + perbandingan rumus), III.3, Tujuan 3, IV.1.2/IV.1.4, V.1, Intisari/Abstract; PDF 109 hlm | Mahasiswa wajib bisa menjelaskan dari rumus; konfirmasi di B10 | *Balanced accuracy* + "nilainya paling tinggi" belum diterima |
+| WO-22 | B9 · 4 Des | **Slide presentasi ujian**, dikirim ke pembimbing | ⏳ | — | Dibawa di B10 (Senin 7 Des) |
+| WO-23 | B9 · 4 Des | **Kirim draf naskah** ke pembimbing lewat pesan untuk ditinjau isinya | ⏳ | — | — |
 
 ## Hasil Bimbingan 8 (1 Des 2026) — rincian: `docs/bimbingan/B8_2026-12-01/HASIL.md`
 1. Setiap **keputusan rekayasa** (akurasi, waktu, biaya) harus dijelaskan alasannya di laporan → WO-20.

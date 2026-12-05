@@ -54,7 +54,7 @@ Tujuan penelitian ini adalah sebagai berikut.
 \begin{enumerate}
   \item Mengekstraksi fitur fisis (morfometri, intensitas, tekstur, jumlah titik kapsid HIV-1, dan lintasan intensitas GFP) dari citra sel T CD4 hasil mikroskopi fluoresensi dan \textit{imaging flow cytometry}, beserta definisi fisis dan rumus matematisnya.
   \item Membangun model \textit{machine learning} untuk mengklasifikasikan kondisi sel T CD4 pada infeksi HIV dalam kerangka bertingkat tiga model, yaitu sel hidup atau mati, terinfeksi atau tidak terinfeksi, serta ekspresi HIV aktif, laten, atau ditekan, dengan target ROC AUC minimal 0,80 pada data uji yang berasal dari percobaan, donor, atau \textit{plate} yang tidak digunakan untuk melatih model.
-  \item Mengevaluasi model dengan validasi bersarang per kelompok, metrik yang tidak bias terhadap ketidakseimbangan kelas (\textit{balanced accuracy}, MCC, ROC AUC, sensitivitas, dan spesifisitas), serta uji permutasi label.
+  \item Mengevaluasi model dengan validasi bersarang per kelompok, dengan sensitivitas sebagai metrik utama karena sel yang terlewat (\textit{false negative}) merupakan kesalahan yang paling merugikan, disertai spesifisitas, \textit{balanced accuracy}, MCC, dan ROC AUC sebagai metrik pendukung, serta uji permutasi label.
   \item Mengidentifikasi fitur yang paling berpengaruh terhadap klasifikasi dan menafsirkan arti fisisnya.
 \end{enumerate}
 

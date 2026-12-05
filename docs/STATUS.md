@@ -18,7 +18,7 @@ Terakhir diperbarui: 2026-12-01
 
 ## Sudah selesai
 - **Run ML final Colab** `20261201-0836-a147350` (algoritma dipilih di validasi), `results/final/README.md`; gambar hasil berlabel
-  bahasa naskah (`src/final/figures.py`). Slide B9 `docs/bimbingan/B9_belum-dijadwalkan/slides/` (`scripts/build_slides.py`).
+  bahasa naskah (`src/final/figures.py`). Slide B9 `docs/bimbingan/B9_2026-12-04/slides/` (`scripts/build_slides.py`).
 - **Naskah LaTeX** (30 Nov): Bab I–V ditinjau per bab lalu dikonversi; Intisari (188 kata), Abstract (185 kata), Lampiran A (rumus
   41 fitur), Lampiran B (kode & data), Daftar Lambang, draf Kata Pengantar/Persembahan/Motto. Tab Google Docs dibekukan.
 - Audit Raven (Gemini) 30 Nov ditindaklanjuti: judul "Sel T CD4", path repo → Lampiran B, 4 sumur kontrol Illinois, uji permutasi,

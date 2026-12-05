@@ -26,8 +26,8 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **N
 
 | Kolom form | Isi |
 |---|---|
-| Dosen Pembimbing | Nopriadi, S.T., M.Sc. |
-| Tanggal | 26 November 2026 [sesuaikan] |
+| Dosen Pembimbing | Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM |
+| Tanggal | tanggal pengisian (mis. 4 Desember 2026) — form SIMASTER mencatat tanggal entri |
 | Topik Bimbingan | Penetapan judul, penggantian deep learning menjadi machine learning, dan penentuan dataset |
 | Dokumen | `docs/bimbingan/B4_2026-09-23/Kandidat-Dataset_Rahul.pdf` (±300 KB; dari `docs/DATASET-KANDIDAT.md`) |
 

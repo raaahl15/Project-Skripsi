@@ -105,7 +105,20 @@ segmentasi → **fitur fisis** → model ML.
 ## 5. Yang dibawa
 - Bahan ini + `LATIHAN.md` (latihan lisan); **PDF draf skripsi 1 Des 2026** (107 hlm) dengan revisi B8 (peta §0a).
 - **Slide B9** (13 hlm, gaya UGM): `slides/Bimbingan9_Skripsi_Rahul.pdf` (245 KB, juga untuk unggahan SIMASTER), sumber `slides/project/`,
-  disusun dengan `scripts/build_slides.py`; Drive `bimbingan/B9 - belum dijadwalkan/`.
+  disusun dengan `scripts/build_slides.py`; Drive `bimbingan/B9 - 2026-12-04/`.
 
 ## 6. Isian SIMASTER (draf, diisi setelah bimbingan)
-[ISI setelah bimbingan: ringkasan satu paragraf dari HASIL.md]
+> Draf 4 Des 2026 (sebelum bimbingan). Bagian `[...]` WAJIB disesuaikan dengan yang benar-benar dikatakan pembimbing; hapus kalimat
+> yang tidak terjadi. Setelah ada rekaman, versi final dipindah ke `HASIL.md` §7.
+
+| Kolom form | Isi |
+|---|---|
+| Dosen Pembimbing | Ir. Nopriadi, S.T., M.Sc., Ph.D., IPM |
+| Tanggal | [3 / 4] Desember 2026 |
+| Topik Bimbingan | Penjelasan alur latih, validasi, dan uji, pemilihan metrik berdasarkan false positive dan false negative, rantai pembentukan citra, serta hasil klasifikasi dengan pemilihan model di tahap validasi |
+| Dokumen | `docs/bimbingan/B9_2026-12-04/slides/Bimbingan9_Skripsi_Rahul.pdf` (245 KB, ≤ 2 MB) |
+
+**Catatan Bimbingan** (teks polos, satu paragraf):
+```
+Mahasiswa memaparkan tindak lanjut bimbingan sebelumnya. Pertama, alur latih, validasi, dan uji dijelaskan sesuai yang diterapkan: data uji adalah satu percobaan, donor, atau plate yang tidak dipakai melatih (leave-one-group-out), data latih dipakai untuk menaksir parameter model, dan data validasi diambil dari data latih melalui validasi silang tiga lipatan untuk memilih hiperparameter dan algoritma, sehingga data uji hanya dipakai sekali di akhir. Setelah pemilihan algoritma dipindahkan ke tahap validasi, balanced accuracy menjadi 0,898 untuk model hidup dan mati, 0,820 untuk model terinfeksi dan tidak terinfeksi, dan 0,773 untuk model aktif, laten, dan ditekan, dengan ROC AUC ketiganya di atas 0,80. Kedua, metrik dipilih berdasarkan kesalahan yang paling merugikan: pada model hidup dan mati serta model terinfeksi, false negative lebih merugikan sehingga sensitivitas dan spesifisitas per kelas dijadikan metrik utama dan dirangkum dengan balanced accuracy. Ketiga, mahasiswa menjelaskan rantai pembentukan citra setiap dataset dari objek, optik, sensor, digitalisasi, hingga fitur, serta tabel keputusan rekayasa dalam naskah. [Tanggapan pembimbing: ...]. Tindak lanjut: [revisi naskah sesuai masukan pembimbing], melengkapi draf skripsi untuk pengumpulan 9 Desember, dan bimbingan berikutnya pada [tanggal].
+```
