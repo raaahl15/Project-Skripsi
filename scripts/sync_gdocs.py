@@ -46,8 +46,9 @@ SYNC = [  # (repo markdown, Drive folder, Google Doc title)
     *[(f"docs/bimbingan/B8_2026-12-01/{f}.md", "B8 - 2026-12-01", t)
       for f, t in (("BAHAN", "Bahan Bimbingan 8"), ("HASIL", "Hasil Bimbingan 8"), ("LATIHAN", "Latihan Tanya-Jawab B8"))],
     # B9-B12 (prepared 30 Nov 2026; rename folder "B<n> - belum dijadwalkan" -> "B<n> - <YYYY-MM-DD>" once the date is set)
-    *[(f"docs/bimbingan/B{n}_belum-dijadwalkan/{f}.md", f"B{n} - belum dijadwalkan", f"{t} Bimbingan {n}")
-      for n in range(9, 13) for f, t in (("BAHAN", "Bahan"), ("HASIL", "Hasil"))],
+    *[(f"docs/bimbingan/B{n}_{d}/{f}.md", f"B{n} - {d.replace('-dijadwalkan', ' dijadwalkan')}", f"{t} Bimbingan {n}")
+      for n, d in ((9, "2026-12-04"), (10, "2026-12-07"), (11, "belum-dijadwalkan"), (12, "belum-dijadwalkan"))
+      for f, t in (("BAHAN", "Bahan"), ("HASIL", "Hasil"))],
     ("docs/bimbingan/B9_2026-12-04/LATIHAN.md", "B9 - 2026-12-04", "Latihan Tanya-Jawab B9"),
 ]
 CSS = ("body{font-family:Arial,sans-serif;font-size:11pt;line-height:1.4}table{border-collapse:collapse}"

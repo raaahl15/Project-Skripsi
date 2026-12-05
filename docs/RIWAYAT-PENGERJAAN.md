@@ -32,7 +32,10 @@
   (Model A), IV.1.4 (Model C), V.1 (kesimpulan kedua + sebab sensitivitas B rendah), Intisari 198 kata, Abstract ≤ 200 kata.
   Compile manual: 109 hlm, 0 error, 0 rujukan kosong.
 - **Desain slide ujian:** mahasiswa mencari referensi slide sidang; tata letak berbeda dari slide bimbingan, font & warna tetap.
-- **Berikutnya:** slide ujian (WO-22) dikirim sebelum Senin; kirim draf (WO-23); sinkron Google Docs; folder Drive B9/B10.
+- **Sinkron Drive:** folder Drive `B9 - belum dijadwalkan` → `B9 - 2026-12-04`, `B10 - …` → `B10 - 2026-12-07` (rclone moveto; ID dokumen
+  tetap); `sync_gdocs.py` daftar B9–B12 diperbarui; disinkron: Daftar Work Order, Bahan/Hasil/Latihan B9, Bahan/Hasil B10; PDF baru
+  `draf-pdf/Draf Skripsi - 2026-12-05.pdf` (109 hlm).
+- **Berikutnya:** slide ujian (WO-22) dikirim sebelum Senin; kirim draf (WO-23).
 
 ---
 
