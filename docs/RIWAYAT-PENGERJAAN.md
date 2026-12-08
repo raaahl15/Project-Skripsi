@@ -15,6 +15,15 @@
 
 ---
 
+## 2026-12-08 (lanjutan 20) — Verifikasi sitasi Bab III–V selesai; naskah 67/67 lolos, 0 CEK
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Verifikasi 18 kunci Bab III–V + lampiran. Baru: `pedregosa2011sklearn` (PDF JMLR diunduh, metadata cocok) dan `hamamatsu2026flash4` (laman resmi: sel sensor 6,5 µm, 2048², 13,312 mm — konsisten aritmetika). Klaim baru pada kunci lama dicek ke PDF: Shetab hlm 10 (memori CD4 + Mark II + 60×), Ananth hlm 5 (EFV blok transkripsi balik tanpa mengubah impor inti; Figures 3B/S3B), Lu hlm 3 (TNF-α kontrol positif, alsterpaullone/CDK2 kontrol negatif), Roberts hlm 2–3 (non-independensi hold-out), Varma hlm 1 (nested CV), Breiman hlm 19 + Altmann hlm 1 (kepentingan permutasi). 4 CEK terakhir ditutup: angka Cohen's d dicocokkan ke `results/b6/B_effect_size_bf.csv` dan Gambar IV-3 diperiksa; pembanding AUC Lu dibatalkan karena Lu tidak melaporkan AUC. Dokumen baru `docs/literatur/VERIFIKASI-SITASI-BAB3-5.md` + masuk sync_gdocs.
+**Status:** **Seluruh naskah 67 pustaka, 67 lolos, 0 `% CEK`.** refs-kandidat.bib sisa 2 entri tak terpakai (ljosa2012bbbc, boland2001patterns). Kompilasi 110 hlm, 67 bibitem.
+**File/Drive berubah:** thesis/{bab3,bab4}.tex, refs.bib, refs-kandidat.bib, main.pdf, docs/literatur/{VERIFIKASI-SITASI-BAB3-5 (baru),DAFTAR-REFERENSI,DAFTAR-PERIKSA-PUSTAKA}.md, scripts/sync_gdocs.py, docs/DRIVE-DOCS.md, docs/literatur/pdf/pedregosa2011sklearn.pdf, Drive papers/ + draf-pdf/.
+**Berikutnya:** unggah PDF sklearn ke Drive pdf-bab3 bila folder dibuat; tutup refs-kandidat.bib sebelum penyerahan; tugas pengguna (judul SIMASTER, prakata, unggah draf 9 Des).
+
+---
+
 ## 2026-12-08 (lanjutan 19) — Bersihkan 9 komentar % CEK di Bab II
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** Semua `% CEK` di bab2 dihapus (9 → 0) setelah tiap klaim dicek: Eulenberg "sixfold" (hlm 1,3), Doan 2020 ">88%" (hlm 1), Lippeveld kata kunci label-free (hlm 1), Chandrasekaran segmentasi/fitur (hlm 9) dan efek batch (hlm 6), Rey kelas virion eccentric/mature/immature (hlm 7), Ananth "arbitrary threshold of 35" (hlm 16) + Fiji (hlm 14), Lu "1,806 drugs" (hlm 1–2), suku derau SNR di Waters (hlm 2,5,6–7). Dua tetap 📘: bentuk gabungan SNR (bab detektor Pawley) dan ODE produksi–degradasi (Alon). Bukti dicatat di VERIFIKASI-SITASI-BAB2.md bagian K.

@@ -12,6 +12,7 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 | (papers/) | Daftar Periksa Pustaka | 1a4pBC2ygc6iF9W5ZIUs4jpG2Qp5SqtFmCCrthgKsCiI | docs/literatur/DAFTAR-PERIKSA-PUSTAKA.md (dibuat `scripts/pustaka_checklist.py`) |
 | (papers/) | Verifikasi Sitasi Bab I | 1KBMExxI8mYfh4zEArmIYUA6IdcPpBmAfM0XXaZnqFOw | docs/literatur/VERIFIKASI-SITASI-BAB1.md |
 | (papers/) | Verifikasi Sitasi Bab II | 1fyhJkBZIdwyNCyfsdnXYzMtGLBk1b2Jh-T-rtAwuRkc | docs/literatur/VERIFIKASI-SITASI-BAB2.md |
+| (papers/) | Verifikasi Sitasi Bab III-V | 1pwYuoyB5mSc5x6YWVFEE0vJeBgzrU_nqL6FgxhGGa9k | docs/literatur/VERIFIKASI-SITASI-BAB3-5.md |
 | 00 Template | Template Bahan Bimbingan | 1l-DeETcolVgHYj-Ruk-RkTuFK2nKG3G4ZPKYPC0LfUU | docs/bimbingan/TEMPLATE-BAHAN.md |
 | 00 Template | Template Hasil Bimbingan | 1M9pjUolcbrzZhXXCPJq9G-A-rFfR6mvkGi24NtbFUs8 | docs/bimbingan/TEMPLATE-HASIL.md |
 | 00 Template | Template Work Order | 1Q1N4HI7LU4--JmdgKOsKufvOA98RN9AktYBu6ctgTUw | docs/work-order/TEMPLATE-WO.md |

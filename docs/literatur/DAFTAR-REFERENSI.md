@@ -4,7 +4,8 @@
 > PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`) dan di Drive `Project-Skripsi/papers/pdf-bab<n>/`. Satu folder per bab berisi semua PDF yang dipakai bab itu.
 > - **Bab I:** 20 sitasi, 20 lolos.
 > - **Bab II:** 63 sitasi (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015), **63 lolos** (seluruhnya). PDF: 49/63; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960) tetapi isinya sudah terverifikasi dan ketiganya tetap dipakai.
-> - Bab III–V: belum diverifikasi.
+> - **Bab III–V + lampiran:** 18 sitasi, 18 lolos. Hanya 2 yang baru (`pedregosa2011sklearn`, `hamamatsu2026flash4`); sisanya sudah dipakai di Bab I/II tetapi klaim barunya diperiksa ulang. Bukti di `VERIFIKASI-SITASI-BAB3-5.md`.
+> - **Seluruh naskah: 67 pustaka** (sama dengan jumlah entri daftar pustaka di PDF), **67 lolos**, dan **0 komentar `% CEK`** tersisa.
 > 
 > Bagian "Kelompok 1–5" di bawah adalah daftar kandidat awal (28 Nov). Kolom "Dibaca" di sana tidak lagi dipakai; status terkini ada di ceklis per bab.
 

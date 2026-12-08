@@ -6,7 +6,7 @@
 > `refs-kandidat.bib` ke `refs.bib` dan kolom "Di refs.bib" menjadi ✅. Kalimat yang tidak didukung sumber harus diubah
 > atau sitasinya diganti. Prioritas: **T** = mendukung angka, metode, atau klaim inti; **S** = latar/definisi umum.
 
-**Ringkasan:** 66 pustaka dikutip · 65 sudah di `refs.bib` · 1 masih kandidat · 49 PDF tersedia di `docs/literatur/pdf/` · 4 komentar `% CEK`.
+**Ringkasan:** 67 pustaka dikutip · 67 sudah di `refs.bib` · 0 masih kandidat · 50 PDF tersedia di `docs/literatur/pdf/` · 0 komentar `% CEK`.
 
 **Urutan kerja yang disarankan (waktu terbatas sebelum 9 Des):**
 1. Bagian A (`% CEK`): kalimatnya sudah ditandai karena angka/kutipan spesifik perlu dicocokkan ke sumber.
@@ -19,10 +19,6 @@ Laporkan ke Kai dalam bentuk: `kunci → OK (hlm …)` atau `kunci → tidak ses
 
 | # | Lokasi | Berkas:baris | Yang dicek |
 |---|---|---|---|
-| 1 | III.1.2 | `bab3-pelaksanaan-penelitian.tex:19` | "sel T CD4 memori" dan ImageStreamX Mark II 60x dicocokkan ke Shetab Boushehri dkk. (2023). |
-| 2 | III.1.2 | `bab3-pelaksanaan-penelitian.tex:57` | ukuran piksel 6,5 um adalah spesifikasi umum kamera ORCA-Flash4.0; tambahkan rujukan spesifikasi pabrikan bila dipakai. |
-| 3 | IV.2.1 | `bab4-hasil-pembahasan.tex:276` | cocokkan tafsiran tekstur ini dengan Gambar 4.3 dan Murphy & Davidson (2012). |
-| 4 | IV.2.7 | `bab4-hasil-pembahasan.tex:309` | tambahkan pembanding AUC per fitur dari Lu dkk. (2021) bila angkanya sudah dicek di paper. |
 
 ## B. Daftar pustaka (urut kemunculan pertama)
 
@@ -93,4 +89,5 @@ Laporkan ke Kai dalam bentuk: `kunci → OK (hlm …)` atau `kunci → tidak ses
 | 63 | `saito2015prc` | Saito dkk. (2015) · PLOS ONE | [10.1371/journal.pone.0118432](https://doi.org/10.1371/journal.pone.0118432) | artikel | ✅ | S | **II.2.7**: Pada data dengan kelas positif yang jarang, kurva precision-recall lebih informatif, tetapi garis dasarnya sama dengan proporsi kelas positif sehingga nilainya tidak dapat dibandingkan langsung antardataset dengan proporsi kelas y… | ✅ | [ ] |
 | 64 | `cohen1960kappa` | Cohen (1960) · Educational and Psychological Measurement | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | artikel |  | S | **II.2.7**: Kesesuaian dua pelabelan pada sel yang sama, misalnya label pewarna dan label ahli, diukur dengan kappa Cohen, yang mengoreksi kesesuaian yang terjadi karena kebetulan [cohen1960kappa]: | ✅ | [ ] |
 | 65 | `cohen2013power` | Cohen (2013) · Routledge | [10.4324/9780203771587](https://doi.org/10.4324/9780203771587) | buku |  | S | **II.2.7**: Besar perbedaan sebuah fitur antara dua kelas, tanpa melibatkan model, dinyatakan dengan ukuran efek Cohen's d [cohen2013power]: | ✅ | [ ] |
-| 66 | `pedregosa2011sklearn` | Pedregosa dkk. (2011) · Journal of Machine Learning Research | [web](https://jmlr.org/papers/v12/pedregosa11a.html) | artikel |  | T | **III.1.1**: Perangkat lunak yang dipakai adalah bahasa pemrograman Python dengan pustaka NumPy dan pandas untuk pengolahan data tabel, scikit-image untuk segmentasi dan ekstraksi fitur citra [vanderwalt2014skimage], tifffile dan h5py untuk me… | [ ] | [ ] |
+| 66 | `pedregosa2011sklearn` | Pedregosa dkk. (2011) · Journal of Machine Learning Research | [web](https://jmlr.org/papers/v12/pedregosa11a.html) | artikel | ✅ | T | **III.1.1**: Perangkat lunak yang dipakai adalah bahasa pemrograman Python dengan pustaka NumPy dan pandas untuk pengolahan data tabel, scikit-image untuk segmentasi dan ekstraksi fitur citra [vanderwalt2014skimage], tifffile dan h5py untuk me… | ✅ | [ ] |
+| 67 | `hamamatsu2026flash4` | Photonics (2026) · https://www.hamamatsu.com/eu/en/product/cameras/cmos-cameras | [web](https://www.hamamatsu.com/eu/en/product/cameras/cmos-cameras/C13440-20CU.html) | web |  | T | **III.1.2**: Pada data Illinois, ukuran piksel sensor kamera Flash4.0 sekitar 6,5 µm menurut spesifikasi pabrikan [hamamatsu2026flash4] | ✅ | [ ] |
