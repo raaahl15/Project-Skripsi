@@ -15,6 +15,16 @@
 
 ---
 
+## 2026-12-08 (lanjutan 17) — PDF Razooky masuk; cek Murphy; 3 pustaka dipertahankan
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** PDF Razooky (unggahan pengguna, `showPdf.pdf`) diidentifikasi 13 hlm = Cell 160:990, bukti hlm 2 & 5; diganti nama `razooky2015latency.pdf` di Drive + lokal. Cek Murphy: batas Rayleigh dipindah ke `waters2009accuracy` (hlm 7, rumus 0,61λ/NA), kontras brightfield sel mati disitasi `elmore2007apoptosis` (hlm 1–2), sisanya tetap Murphy sebagai 📘 → dipindah ke refs.bib; `% CEK` Murphy dihapus. Kompilasi 110 hlm.
+**Keputusan:** permintaan menghapus dechat/otsu/cohen1960 **tidak dijalankan** — Otsu (ambang Live-Dead + mask) dan kappa Cohen (0,92–1,00) dilaporkan sebagai hasil di Bab IV, Dechat menopang arti fisis fitur lamina dan masih <20 th. Alasan dicatat di VERIFIKASI-SITASI-BAB2.md bagian I; menunggu tanggapan pengguna.
+**Status:** Bab II 63 kunci, **63 lolos** (refs-kandidat.bib sisa 3 kunci bab lain). PDF 49/63. CEK di Bab II: 9 → 8.
+**File/Drive berubah:** thesis/bab2-tinjauan-pustaka.tex, refs.bib, refs-kandidat.bib, main.pdf, docs/literatur/{VERIFIKASI-SITASI-BAB2,DAFTAR-REFERENSI,DAFTAR-PERIKSA-PUSTAKA}.md, docs/literatur/pdf/razooky2015latency.pdf, Drive papers/pdf-bab2/ (rename).
+**Berikutnya:** tanggapan pengguna soal 3 pustaka; bersihkan 8 CEK sisa di Bab II; verifikasi Bab III–V; push GitHub menunggu izin.
+
+---
+
 ## 2026-12-08 (lanjutan 16) — Weinberger 2005 diganti Razooky dkk. 2015
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** `weinberger2005stochastic` → `razooky2015latency` (Cell 160(5):990–1001, DOI 10.1016/j.cell.2015.02.009) di 3 tempat: bab2 II.2.1, bab2 II.2.4, bab4 pembahasan Model C. Isi dicek di teks lengkap PMC4395878 (kutipan Tat feedback + LTR toggle stokastik). Entri bib masuk refs.bib; weinberger dihapus dari refs-kandidat.bib; PDF weinberger dipindah ke pdf/dihapus/ dan dihapus dari Drive. Kompilasi 109 hlm, tanpa sitasi tak terdefinisi. Dokumen verifikasi, Daftar Referensi, Daftar Periksa diperbarui dan 3 GDoc disinkron; refs*.bib dan draf PDF diunggah.

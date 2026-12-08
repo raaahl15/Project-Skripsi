@@ -3,7 +3,7 @@
 > **Status per 8 Des 2026.** Pustaka yang **lolos verifikasi** (isi dicocokkan ke PDF/abstrak/web, bukti per halaman di `docs/literatur/VERIFIKASI-SITASI-BAB<n>.md`) sudah dipindah dari `thesis/refs-kandidat.bib` ke `thesis/refs.bib`.
 > PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`) dan di Drive `Project-Skripsi/papers/pdf-bab<n>/`. Satu folder per bab berisi semua PDF yang dipakai bab itu.
 > - **Bab I:** 20 sitasi, 20 lolos.
-> - **Bab II:** 63 sitasi (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015), 62 lolos (18 dari Bab I + 44 baru). Belum lolos hanya `murphy2012microscopy` (CEK brightfield). PDF: 48/63; tinggal 4 artikel.
+> - **Bab II:** 63 sitasi (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015), **63 lolos** (seluruhnya). PDF: 49/63; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960) tetapi isinya sudah terverifikasi dan ketiganya tetap dipakai.
 > - Bab III–V: belum diverifikasi.
 > 
 > Bagian "Kelompok 1–5" di bawah adalah daftar kandidat awal (28 Nov). Kolom "Dibaca" di sana tidak lagi dipakai; status terkini ada di ceklis per bab.
@@ -63,13 +63,13 @@ Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifi
 | 20 | `engelman2012structural` | Engelman & Cherepanov (2012) | artikel | [10.1038/nrmicro2747](https://doi.org/10.1038/nrmicro2747) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 21 | `briggs2006core` | Briggs dkk. (2006) | artikel | [10.1016/j.str.2005.09.010](https://doi.org/10.1016/j.str.2005.09.010) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 22 | `siliciano2011latency` | Siliciano & Greene (2011) | artikel | [10.1101/cshperspect.a007096](https://doi.org/10.1101/cshperspect.a007096) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 23 | `razooky2015latency` | Razooky dkk. (2015) | artikel | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | Belum | ✅ | ✅ |
+| 23 | `razooky2015latency` | Razooky dkk. (2015) | artikel | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 24 | `doitsh2014pyroptosis` | Doitsh dkk. (2014) | artikel | [10.1038/nature12940](https://doi.org/10.1038/nature12940) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 25 | `cummins2010apoptosis` | Cummins & Badley (2010) | artikel | [10.1038/cddis.2010.77](https://doi.org/10.1038/cddis.2010.77) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 26 | `elmore2007apoptosis` | Elmore (2007) | artikel | [10.1080/01926230701320337](https://doi.org/10.1080/01926230701320337) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 27 | `kroemer2009classification` | Kroemer dkk. (2009) | artikel | [10.1038/cdd.2008.150](https://doi.org/10.1038/cdd.2008.150) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 28 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | Belum ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/)) | ✅ | ✅ |
-| 29 | `murphy2012microscopy` | Murphy & Davidson (2012) | buku | [10.1002/9781118382905](https://doi.org/10.1002/9781118382905) | Buku | 📖 (CEK brightfield) | – |
+| 28 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | Belum | ✅ | ✅ |
+| 29 | `murphy2012microscopy` | Murphy & Davidson (2012) | buku | [10.1002/9781118382905](https://doi.org/10.1002/9781118382905) | Buku | 📘 | ✅ |
 | 30 | `pawley2006handbook` | Pawley (ed.) (2006) | buku | [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2) | Buku | 📘 | ✅ |
 | 31 | `waters2009accuracy` | Waters (2009) | artikel | [10.1083/jcb.200903097](https://doi.org/10.1083/jcb.200903097) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 32 | `basiji2007ifc` | Basiji dkk. (2007) | artikel | [10.1016/j.cll.2007.05.008](https://doi.org/10.1016/j.cll.2007.05.008) | ✅ `pdf-bab2/` | ✅ | ✅ |
@@ -107,14 +107,13 @@ Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifi
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**4 artikel.** 1 di antaranya punya versi gratis di PMC/Europe PMC (kolom "Gratis"); sisanya lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
+**3 artikel.** Dechat gratis di PMC (kolom "Gratis"); Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai**: Otsu dan kappa Cohen dilaporkan sebagai hasil di Bab IV, dan Dechat menopang arti fisis fitur lamina. PDF hanya untuk arsip; isi ketiganya sudah terverifikasi (Dechat dari abstrak, Otsu dan Cohen sebagai makalah asal metode). Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|
-| 1 | `razooky2015latency` | Razooky dkk. (2015) | A Hardwired HIV Latency Program | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | – |  |
-| 2 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) |  |
-| 3 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – |  |
-| 4 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – |  |
+| 1 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) | Dipakai di II.2.1 (lamina inti) |
+| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV (ambang Live-Dead, mask) |
+| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV (0,92-1,00) |
 
 **Buku (cukup bab yang dirujuk, tidak wajib PDF utuh):** `murphy2012microscopy` Murphy & Davidson (2012) [10.1002/9781118382905](https://doi.org/10.1002/9781118382905); `pawley2006handbook`  (2006) [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2); `alon2019systems` Alon (2019) [10.1201/9780429283321](https://doi.org/10.1201/9780429283321); `hastie2009elements` Hastie dkk. (2009) [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7); `james2013islr` James dkk. (2013) [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7); `efron1993bootstrap` Efron & Tibshirani (1993) [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9); `cohen2013power` Cohen (2013) [10.4324/9780203771587](https://doi.org/10.4324/9780203771587).
 

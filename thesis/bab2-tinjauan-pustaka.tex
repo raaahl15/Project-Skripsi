@@ -86,7 +86,7 @@ I_{\mathrm{MIP}}(x,y) = \max_{z} I(x,y,z)
 
 \noindent dengan $I(x, y, z)$ adalah intensitas pada posisi lateral $(x, y)$ dan irisan ke-$z$.
 
-Akibat difraksi, cahaya dari sebuah sumber titik tidak terfokus menjadi titik, melainkan menjadi pola cakram Airy yang disebut \textit{point spread function} (PSF). Dua sumber titik masih dapat dibedakan bila jaraknya tidak kurang dari batas Rayleigh \cite{murphy2012microscopy}:
+Akibat difraksi, cahaya dari sebuah sumber titik tidak terfokus menjadi titik, melainkan menjadi pola cakram Airy yang disebut \textit{point spread function} (PSF). Dua sumber titik masih dapat dibedakan bila jaraknya tidak kurang dari batas Rayleigh \cite{waters2009accuracy}:
 
 \begin{equation}\label{eq:II-2}
 d = \frac{0{,}61\,\lambda}{\mathrm{NA}}
@@ -96,7 +96,7 @@ d = \frac{0{,}61\,\lambda}{\mathrm{NA}}
 
 Dalam rezim linear, yaitu tanpa saturasi detektor dan tanpa pemudaran (\textit{photobleaching}) yang berat, intensitas fluoresensi sebanding dengan jumlah fluorofor, intensitas eksitasi, dan efisiensi deteksi. Pengukuran intensitas dipengaruhi oleh latar, derau, penyinaran yang tidak merata, saturasi, dan pemudaran. Oleh karena itu, intensitas hanya dapat dibandingkan secara kuantitatif bila kondisi akuisisi sama \cite{waters2009accuracy}. Konsekuensinya bagi skripsi ini, fitur intensitas lebih rentan terhadap perbedaan antarpercobaan dibandingkan fitur bentuk.
 
-Pada citra \textit{brightfield}, sel disinari cahaya transmisi tanpa pewarna. Sel yang tidak diwarnai hampir transparan, sehingga serapan cahayanya kecil. Kontras terutama berasal dari perbedaan indeks bias antara bagian sel dan medium di sekitarnya, yang menggeser fase cahaya dan tampak sebagai perbedaan intensitas akibat pembiasan dan sedikit pergeseran fokus. Struktur internal sel yang berubah, misalnya ketika sel mati, mengubah pola kontras ini \cite{murphy2012microscopy}.% CEK (mahasiswa): baca bab brightfield/kontras di Murphy & Davidson (2012).
+Pada citra \textit{brightfield}, sel disinari cahaya transmisi tanpa pewarna. Sel yang tidak diwarnai hampir transparan, sehingga serapan cahayanya kecil. Kontras terutama berasal dari perbedaan indeks bias antara bagian sel dan medium di sekitarnya, yang menggeser fase cahaya dan tampak sebagai perbedaan intensitas akibat pembiasan dan sedikit pergeseran fokus \cite{murphy2012microscopy}. Struktur internal sel yang berubah, misalnya ketika sel mati, mengubah pola kontras ini. Pada apoptosis, sel menyusut, sitoplasmanya menjadi padat, organelnya terkemas lebih rapat, dan kromatinnya memadat; perubahan ini terlihat dengan mikroskop cahaya \cite{elmore2007apoptosis}.
 
 \textit{Imaging flow cytometry} menggabungkan laju pengukuran \textit{flow cytometry} dengan pencitraan. Sel dialirkan satu per satu melewati objektif, dan untuk setiap sel direkam beberapa kanal sekaligus, yaitu \textit{brightfield}, \textit{darkfield} (hamburan samping), dan beberapa kanal fluoresensi \cite{basiji2007ifc,barteneva2012ifc}. \textit{Flow cytometry} konvensional hanya menghasilkan nilai intensitas per sel tanpa citra, sedangkan mikroskopi biasa menghasilkan citra dengan laju yang jauh lebih rendah. IFC menghasilkan citra untuk ribuan sel sehingga cocok dianalisis dengan metode otomatis \cite{doan2018ifc}. Pada mikroskopi fluoresensi \textit{time-lapse}, sel yang sama dicitrakan berulang kali sehingga perubahan intensitas reporter, misalnya GFP yang diekspresikan dari promotor HIV, dapat diikuti terhadap waktu \cite{lu2021latency}.
 

@@ -24,7 +24,7 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
   - Pincus **naik ke ✅**, sehingga usulan C.2 ditarik.
 - **PDF:** 50 dari 66 kunci punya PDF. Sisanya 3 dataset, 1 web, 8 buku, dan **4 artikel yang belum diunduh**: dechat2008lamins, otsu1979threshold, cohen1960kappa, lichtman2005fluorescence.
 
-> **Status terkini (setelah bagian H, 8 Des):** 63 kunci (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015). Kelima ⚠️ sudah diperbaiki di naskah, jadi **0 ⚠️**. **62 lolos** di `refs.bib`; belum lolos hanya Murphy (📖, `% CEK` brightfield). PDF 48/63; tinggal 4 artikel: razooky2015latency, dechat2008lamins, otsu1979threshold, cohen1960kappa.
+> **Status terkini (setelah bagian H dan I, 8 Des):** 63 kunci (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015). Kelima ⚠️ sudah diperbaiki di naskah, jadi **0 ⚠️**, dan Murphy turun dari 📖 ke 📘. **63 lolos**, seluruh kunci Bab II sudah di `refs.bib`. PDF 49/63; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960), tetapi isi ketiganya sudah terverifikasi dan ketiganya tetap dipakai (lihat bagian I).
 
 ## A. Kunci yang sudah lolos di Bab I: klaim baru di Bab II
 
@@ -102,6 +102,26 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
 | 47 | cohen1960kappa | 1960 | Kappa mengoreksi kesesuaian kebetulan | Makalah asal kappa | 📘 |
 | 48 | cohen2013power | 2013 | Cohen's d | Buku asal ukuran efek | 📘 |
 
+## I. Cek Murphy & Davidson dan tiga PDF yang belum ada (8 Des 2026)
+
+**Tiga pustaka yang semula akan dihapus ternyata menopang hasil penelitian, jadi ketiganya dipertahankan:**
+
+| Kunci | Dipakai di | Kenapa tidak bisa dihapus |
+|---|---|---|
+| `otsu1979threshold` | II.3.1 (rumus ambang) dan **Bab IV**: ambang Otsu pada log intensitas pewarna Live-Dead (Tabel IV-2, ambang 2,15–3,36) serta *mask* "gradien + Otsu" (Tabel IV-9) | Metodenya dipakai dan hasilnya dilaporkan. Tanpa sitasi ini, rumus dan nama metode tidak punya sumber. Dicari pengganti di 49 PDF yang ada: van der Walt (scikit-image) **tidak menyebut Otsu** sama sekali |
+| `cohen1960kappa` | II.4.3 (rumus $\kappa$, Persamaan `eq:kappa`) dan **Bab IV**: "kappa Cohen 0,92–1,00" saat membandingkan label ahli dengan label pewarna | Nilainya dilaporkan sebagai hasil, dan persamaannya dirujuk dari Bab IV. Chicco & Jurman (hlm 3) hanya menyebut kappa sebagai ukuran kesesuaian antarpenilai, tidak memuat rumusnya |
+| `dechat2008lamins` | II.2.1 (lamina inti sebagai jaring lamin yang menopang bentuk dan sifat mekanis inti) | Menopang arti fisis fitur 9–11 di Lampiran A (intensitas dan sebaran Lamin B1). Ananth (hlm 5) hanya mendukung "Lamin B1 sebagai penanda selubung inti", bukan sifat mekanisnya. Terbit 2008, **masih di dalam batas 20 tahun**, dan gratis di PMC2732390 |
+
+Isi ketiganya sudah terverifikasi tanpa PDF: Dechat dari abstrak ("provide a structural framework for the nucleus"), Otsu dan Cohen sebagai makalah asal metode (📘). PDF hanya untuk arsip.
+
+**Hasil cek Murphy & Davidson (2012).** Bukunya tidak ada dalam bentuk PDF, jadi tiga klaimnya ditangani begini:
+
+1. **Batas Rayleigh (Persamaan II-2, $d = 0{,}61\lambda/\mathrm{NA}$)** → sitasi dipindah ke **`waters2009accuracy`**, hlm 7: "Lateral resolution (r) in epifluorescence microscopy is given by r = (0.61)λ/NA, where λ is the wavelength of emission light and NA is the…", didahului definisi jarak minimum dua sumber titik agar terpisah dan diameter cakram Airy. Sumber ini sudah ada PDF-nya dan terbit 2009, jadi lebih kuat daripada buku yang tidak bisa dicek per halaman.
+2. **Kontras *brightfield* saat sel mati** → klaim perubahan struktur internal kini disitasi ke **`elmore2007apoptosis`**, hlm 1–2: "During the early process of apoptosis, cell shrinkage and pyknosis are visible by light microscopy… the cytoplasm is dense and the organelles are more tightly packed. Pyknosis is the result of chromatin condensation". Komentar `% CEK` di kalimat itu dihapus.
+3. **Dasar fluoresensi dan asal kontras *brightfield* (indeks bias → geseran fase)** → tetap `murphy2012microscopy`. Keduanya isi baku buku ajar optika mikroskop, setara perlakuan Pawley, Hastie, James, Alon, Efron, dan Cohen 2013. Penyisiran 49 PDF tidak menemukan sumber yang menyatakan asal kontras *brightfield* dari perbedaan indeks bias, jadi buku ajar memang tempatnya.
+
+Karena itu **Murphy turun dari 📖 ke 📘** dan dipindah ke `refs.bib`. Tidak ada lagi `% CEK` Murphy di Bab II.
+
 ## H. Keputusan dan penerapan (8 Des 2026)
 
 Disetujui pengguna dan sudah diterapkan di `thesis/bab2-tinjauan-pustaka.tex`:
@@ -154,14 +174,13 @@ Diperbarui 8 Des malam (Finzi, Born, Lichtman dihapus; Weinberger diganti Razook
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**4 artikel.** 1 di antaranya punya versi gratis di PMC/Europe PMC (kolom "Gratis"); sisanya lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
+**3 artikel.** Dechat gratis di PMC (kolom "Gratis"); Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai**: Otsu dan kappa Cohen dilaporkan sebagai hasil di Bab IV, dan Dechat menopang arti fisis fitur lamina. PDF hanya untuk arsip; isi ketiganya sudah terverifikasi (Dechat dari abstrak, Otsu dan Cohen sebagai makalah asal metode). Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|
-| 1 | `razooky2015latency` | Razooky dkk. (2015) | A Hardwired HIV Latency Program | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | – |  |
-| 2 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) |  |
-| 3 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – |  |
-| 4 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – |  |
+| 1 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) | Dipakai di II.2.1 (lamina inti) |
+| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV (ambang Live-Dead, mask) |
+| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV (0,92-1,00) |
 
 **Buku (cukup bab yang dirujuk, tidak wajib PDF utuh):** `murphy2012microscopy` Murphy & Davidson (2012) [10.1002/9781118382905](https://doi.org/10.1002/9781118382905); `pawley2006handbook`  (2006) [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2); `alon2019systems` Alon (2019) [10.1201/9780429283321](https://doi.org/10.1201/9780429283321); `hastie2009elements` Hastie dkk. (2009) [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7); `james2013islr` James dkk. (2013) [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7); `efron1993bootstrap` Efron & Tibshirani (1993) [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9); `cohen2013power` Cohen (2013) [10.4324/9780203771587](https://doi.org/10.4324/9780203771587).
 
