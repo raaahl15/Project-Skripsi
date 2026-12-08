@@ -15,6 +15,21 @@
 
 ---
 
+## 2026-12-09 — Merapikan tata letak draf PDF (permintaan pengguna)
+**Oleh:** Claude Code (laptop)
+**Diminta:** (1) nama di tanda tangan pernyataan bebas plagiasi terpotong ("HIDAYATU-/LLOH"), blok ttd digeser ke kiri; (2) Intisari dan Abstract masing-masing satu halaman; (3) rapikan bagian lain.
+**Dikerjakan (`skripsidtntf.cls`, salinan kerja; template asli tetap di `template-kampus/`):**
+- Pernyataan: tanggal, kotak materai, nama, dan NIM jadi satu kolom rata kiri mulai dari tengah halaman; nama dalam `\mbox` sehingga satu baris. Tabel identitas 9 cm → 7,6 cm (sebelumnya melebar 37 pt melewati margin).
+- Intisari/Abstract: judul berspasi tunggal, jarak antarbagian dikurangi (1 cm → 0,5 cm; 0,8 cm → 0,4 cm). Baris pembimbing tidak lagi tumpah ke halaman baru → masing-masing 1 halaman.
+- Daftar Isi: "HALAMAN JUDUL" sebelumnya bernomor ii (entri ditulis setelah pindah halaman), kini i; "PERNYATAAN BEBAS PLAGIARISME" diseragamkan dengan judul halamannya jadi "PLAGIASI"; Daftar Tabel dan Daftar Gambar ditambahkan ke Daftar Isi (seperti Daftar Lambang).
+- Halaman pengesahan: tabel 9 cm → 8,4 cm; titik-titik isian diberi lebar tetap (5 cm/7 cm) karena `\dotfill` polos melewati margin kanan.
+- Tabel 4.8 dan 4.9: judul kolom bertabrakan ("Balanced" menimpa "MCC", "Kemiringan" menempel garis) → lebar kolom diatur ulang, `\tabcolsep` 4 pt/3 pt.
+- `packages.tex`: `\widowpenalty`/`\clubpenalty` 10000 → baris terakhir Bab III tidak lagi sendirian di halaman baru. Bab V: `\enlargethispage{2\baselineskip}` sebelum saran ketujuh supaya dua baris terakhirnya tidak menempati halaman sendiri.
+**Verifikasi:** kompilasi penuh 108 hlm, 65 bibitem; overfull > 3 pt tinggal satu (3,4 pt di Lampiran A, tak terlihat); pemindai tata letak (`scan_layout.py`, scratchpad) tidak menemukan teks melewati margin; halaman ii, iii, viii, xviii, xix, 59, 60 diperiksa sebagai gambar.
+**Ikutan:** lampiran SIMASTER dibuat ulang berdasarkan judul bab (Bab IV hlm PDF 67–90, 24 hlm; Intisari + Abstract + Bab V 5 hlm; lengkap 108 hlm 1,82 MB) dan diunggah; draf baru `draf-pdf/Draf Skripsi - 2026-12-09.pdf`. Isian SIMASTER disesuaikan (108 hlm).
+
+---
+
 ## 2026-12-08 (lanjutan 26) — Audit naskah sebelum unggah: Tabel 3.4 terpotong & halaman pengesahan
 **Oleh:** Claude Code (laptop)
 **Temuan 1 (serius):** `main.log` memuat `Float too large for page by 111.3393pt`. Baris terakhir Tabel 3.4 ("Tempat komputasi") **terpotong di tepi bawah halaman 44** karena tabel float lebih tinggi dari satu halaman. **Perbaikan:** Tabel 3.4 diubah dari `table` + `tabularx` menjadi `xltabular` dengan `\endfirsthead`/`\endhead` (gaya yang sama dengan Lampiran A dan B), sehingga tabel pindah halaman dengan baris kepala diulang. Naskah jadi 111 halaman.

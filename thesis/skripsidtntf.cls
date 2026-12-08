@@ -282,7 +282,7 @@
 % \def\halamanpengesahan{HALAMAN PENGESAHAN}
 \def\persembahanname{HALAMAN PERSEMBAHAN}
 \def\judulname{HALAMAN JUDUL}
-\def\plagiarismname{PERNYATAAN BEBAS PLAGIARISME}
+\def\plagiarismname{PERNYATAAN BEBAS PLAGIASI}% matches the page heading (9 Dec 2026)
 \def\halamantugasname{HALAMAN TUGAS}
 }
 
@@ -452,6 +452,9 @@
   \newpage\thispagestyle{empty}%
   \pagenumbering{roman}
   \setcounter{page}{1}
+  % 9 Dec 2026: TOC entry moved to the top of the page; at the bottom it
+  % was written after the page break and listed the title page as "ii".
+  \addcontentsline{toc}{chapter}{\judulname}
     \begin{center}
       {\normalfont\large\bfseries\MakeUppercase{\@judul} }\par\nobreak
       \vspace{1.0cm}
@@ -485,8 +488,7 @@
          \@thselesai}\\
       \end{onehalfspace}
       \end{center}
-\addcontentsline{toc}{chapter}{\judulname}
-}  
+}
 
 %------------------------------------------------------------
 %Free from Plagiarism Page
@@ -503,7 +505,7 @@
 \par\nobreak
   \vspace{1.0cm}
 \begin{onehalfspace}
-\begin{tabular}{p{4cm}p{0.1cm}p{9cm}}
+\begin{tabular}{p{4cm}p{0.1cm}p{7.6cm}}% 9 Dec 2026: was 9cm, wider than the text block
 Nama  & : &\@nama\\
 NIM   & : & \@nim\\
 Tahun terdaftar & : & \@thmasuk \\
@@ -520,30 +522,26 @@ Fakultas & : & Teknik
 \noindent Dengan demikian saya menyatakan bahwa dokumen ilmiah ini bebas dari unsur-unsur plagiasi dan apabila dokumen ilmiah Skripsi ini di kemudian hari terbukti merupakan plagiasi dari hasil karya penulis lain dan/atau dengan sengaja mengajukan karya atau pendapat yang merupakan hasil karya penulis lain, maka penulis bersedia menerima sanksi akademik dan/atau sanksi hukum yang berlaku. 
 
 \vspace{1.3cm}
-% --- Date (left) ---
-\noindent\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Yogyakarta, \@tglpenulisan
-
-\vspace{0.8cm}
-
-% --- Box on the RIGHT, but CONTENT inside the box is LEFT-aligned ---
-\noindent
-\begin{minipage}{\textwidth} % isolates alignment changes
-  \hfill % pushes the box to the right margin
+% --- Signature block (9 Dec 2026): one left-aligned column starting at the
+% page centre, so the full upper-case name fits on one line (it used to be
+% indented with \qquad and wrapped as "HIDAYATU-/LLOH").
+\noindent\hfill
+\begin{minipage}[t]{0.5\textwidth}
+  \raggedright
+  Yogyakarta, \@tglpenulisan\par
+  \vspace{0.8cm}
   \fcolorbox{Red}{Peach!20}{%
-    \begin{minipage}{0.4\textwidth}
-      \raggedright % <-- left-align text INSIDE the box
+    \begin{minipage}{0.8\textwidth}
+      \raggedright
       \textit{Materai ASLI (e-Meterai)}\par
       Rp.\,10\,000\par
       dan tanda tangan
     \end{minipage}%
-  }
+  }\par
+  \vspace{1.2cm}
+  \mbox{\MakeUppercase{\@nama}}\par
+  NIM. \@nim
 \end{minipage}
-
-\vspace{1.2cm}
-
-% --- Signature (left) ---
-\noindent\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \MakeUppercase{\@nama}\par
-\noindent\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad NIM. \@nim
 
 
 
@@ -576,7 +574,7 @@ Fakultas & : & Teknik
       {\normalfont\bfseries\MakeUppercase{\@judul}}\par\nobreak
       \vspace{0.5cm}
     \end{center}
-    \begin{tabular}{p{4.5cm}p{0.1cm}p{9cm}}
+    \begin{tabular}{p{4.5cm}p{0.1cm}p{8.4cm}}% 9 Dec 2026: was 9cm, wider than the text block
       Nama Mahasiswa & : & \@nama \\ [0.5cm]
       Nomor Mahasiswa & : & \@nim \\ [0.5cm]
       Pembimbing & : & \@pembimbingutama \\ [0.5cm] 
@@ -586,7 +584,7 @@ Fakultas & : & Teknik
       pada tanggal \@tglujian \\
     \end{center}
     \vspace{0.5cm}
-    \begin{tabular}{p{4.5cm}p{0.1cm}p{9cm}}
+    \begin{tabular}{p{4.5cm}p{0.1cm}p{8.4cm}}% 9 Dec 2026: was 9cm, wider than the text block
       Ketua Sidang & : & \@pembimbingutama \\ [0.5cm]
       Penguji Utama & : & \@pengujiutama \\ [0.5cm]
       Anggota Penguji & : & \@anggotapenguji \\ [0.5cm]
@@ -744,23 +742,27 @@ NIP. \@nipkajur
     {\parindent \z@ \centering \normalfont
  %  {\normalsize\bfseries \intisariname}\par\nobreak
  %  \vskip 10\p@
+        % 9 Dec 2026: title single-spaced and gaps reduced so the whole
+        % Intisari (incl. supervisor lines) fits on one page.
+        \begin{singlespace}
         {\large\bfseries\MakeUppercase{\@judul}}
         \par\nobreak
-        \vskip 6\p@
+        \end{singlespace}
+        \vskip 4\p@
         \interlinepenalty\@M
         {\normalsize oleh}\par\nobreak
-        \vskip 6\p@
+        \vskip 2\p@
         \begin{singlespace}
             {\normalsize \@nama \\ \@nim}
-            \vskip 10\p@
+            \vskip 6\p@
             Diajukan kepada Departemen Teknik Nuklir dan Teknik Fisika Fakultas Teknik \\
             Universitas Gadjah Mada pada tanggal \@tglujian \\
             untuk memenuhi sebagian persyaratan untuk memperoleh derajat \\
             sarjana S-1 Program Studi \@prodi
         \end{singlespace}
         \par\nobreak
-    } 
-    \vspace{1cm}
+    }
+    \vspace{0.5cm}
     {\parindent \z@ \centering \normalfont
         {\normalsize\bfseries \intisariname}\par\nobreak 
     }
@@ -770,7 +772,7 @@ NIP. \@nipkajur
 }
 % --- INDONESIAN ---
 \def\endintisari{%
-  \vspace{0.8cm}
+  \vspace{0.4cm}
   \noindent
   \begin{tabular}{@{}l c l@{}}% @{} removes extra left/right padding
     Pembimbing Utama      & : & \@pembimbingutama \\
@@ -788,22 +790,24 @@ NIP. \@nipkajur
 %   {\normalsize\bfseries \abstractname}\par\nobreak
 %   \vskip 10\p@
  %  {\large\bfseries\@juduleng}
+        \begin{singlespace}
         {\large\bfseries\MakeUppercase{\@juduleng}}
         \par\nobreak
-        \vskip 6\p@
+        \end{singlespace}
+        \vskip 4\p@
         \interlinepenalty\@M
         {\normalsize by}\par\nobreak
-        \vskip 6\p@
+        \vskip 2\p@
         \begin{singlespace}
             {\normalsize \@nama \\ \@nim}
-            \vskip 10\p@
+            \vskip 6\p@
             Submitted to the Department of Nuclear Engineering and Engineering Physics \\
             Faculty of Engineering Universitas Gadjah Mada on \@tglujianeng \\
             in partial fulfillment of the Degree of \\ Bachelor of Engineering in \@prodieng
         \end{singlespace}
         \par\nobreak
-    } 
-    \vspace{1cm}
+    }
+    \vspace{0.5cm}
     {\parindent \z@ \centering \normalfont
         {\normalsize\bfseries \abstractname}\par\nobreak 
     }
@@ -812,7 +816,7 @@ NIP. \@nipkajur
         \addcontentsline{toc}{chapter}{\abstractname}
 }
 \def\endabstracteng{%
-  \vspace{0.8cm}
+  \vspace{0.4cm}
   \noindent
   \begin{tabular}{@{}l c l@{}}
     Supervisor     & : & \@pembimbingutama \\

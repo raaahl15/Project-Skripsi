@@ -197,8 +197,8 @@ Kinerja per \textit{plate} disajikan pada Tabel~\ref{tab:IV-8}. \textit{Balanced
 \begin{table}[!htbp]
 \centering
 \caption{Kinerja Model C (model utama) per \textit{plate} uji}\label{tab:IV-8}
-\footnotesize\setstretch{1.0}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{1.3cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{3.0cm}|}
+\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{4pt}% 9 Dec 2026: widths fixed so headers no longer overlap
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}p{1.5cm}|>{\raggedright\arraybackslash}p{0.95cm}|>{\raggedright\arraybackslash}p{1.45cm}|>{\raggedright\arraybackslash}p{0.95cm}|>{\raggedright\arraybackslash}p{0.95cm}|>{\raggedright\arraybackslash}X|}
 \hline
 \textbf{\textit{Plate} uji} & \textbf{Algoritma terpilih} & \textbf{Sel uji} & \textbf{\textit{Balanced accuracy}} & \textbf{MCC} & \textbf{ROC AUC} & \textbf{Sensitivitas laten / aktif / ditekan} \\ \hline
 DiversitySet3 Plate1 & RF & 4.070 & 0,760 & 0,552 & 0,888 & 0,582 / 0,829 / 0,870 \\ \hline
@@ -216,8 +216,8 @@ Untuk memeriksa arah perubahan fitur, rerata dan median tiga fitur terpenting pe
 \begin{table}[!htbp]
 \centering
 \caption{Rerata dan median fitur lintasan GFP terpenting per kelas (intensitas dalam satuan sembarang; kemiringan dalam satuan intensitas per jam)}\label{tab:IV-9}
-\footnotesize\setstretch{1.0}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\footnotesize\setstretch{1.0}\setlength{\tabcolsep}{3pt}% 9 Dec 2026: wider class column, headers no longer touch the borders
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
 \hline
 \textbf{Kelas} & \textbf{Kemiringan (rerata)} & \textbf{Kemiringan (median)} & \textbf{Intensitas akhir (rerata)} & \textbf{Intensitas akhir (median)} & \textbf{Rasio akhir/awal (rerata)} & \textbf{Rasio akhir/awal (median)} \\ \hline
 Aktif (TNF) & 79,0 & 58,2 & 2.399 & 2.095 & 2,20 & 1,95 \\ \hline
