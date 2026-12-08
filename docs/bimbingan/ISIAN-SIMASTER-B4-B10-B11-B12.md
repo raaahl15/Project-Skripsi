@@ -10,10 +10,10 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **I
 
 | Bimbingan | Tanggal | Topik | Lampiran |
 |---|---|---|---|
-| B4 | 8 Des 2026 (tanggal pengisian) | Pembuatan draf Bab 4 | `Draf_Bab_IV_Rahul.pdf` (24 hlm, 1,14 MB) |
+| B4 | 8 Des 2026 (tanggal pengisian) | Pembuatan draf Bab 4 | `Draf_Bab_IV_Rahul.pdf` (24 hlm, 0,70 MB) |
 | B10 | 7 Des 2026 | Slide ujian dan draf naskah (WA) | `docs/sidang/slides/Slide_Sidang_Rahul.pdf` (15 hlm, 0,96 MB) |
-| B11 | 8 Des 2026 | Pembuatan draf Bab 5 | `Draf_Bab_V_Intisari_Rahul.pdf` (7 hlm, 0,12 MB) |
-| B12 | 9 Des 2026 | Fiksasi naskah siap ujian | `Draf_Skripsi_Lengkap_Rahul.pdf` (109 hlm, 1,48 MB; gambar dikompres) |
+| B11 | 8 Des 2026 | Pembuatan draf Bab 5 | `Draf_Bab_V_Intisari_Rahul.pdf` (8 hlm, 0,12 MB) |
+| B12 | 9 Des 2026 | Fiksasi naskah siap ujian | `Draf_Skripsi_Lengkap_Rahul.pdf` (110 hlm, 1,82 MB; gambar dikompres) |
 
 ---
 
@@ -72,5 +72,5 @@ Mahasiswa memaparkan draf Bab 5 (Kesimpulan dan Saran) beserta Intisari dan Abst
 
 **Catatan Bimbingan:**
 ```
-Mahasiswa mengirimkan naskah skripsi lengkap sebanyak 109 halaman untuk difiksasi sebelum diunggah sebagai berkas pendaftaran ujian. Naskah terdiri atas halaman muka, Intisari dan Abstract, Bab I Pendahuluan, Bab II Tinjauan Pustaka, Bab III Pelaksanaan Penelitian, Bab IV Hasil dan Pembahasan, Bab V Kesimpulan dan Saran, Daftar Pustaka, serta Lampiran A tentang definisi, rumus, dan arti fisis fitur citra dan Lampiran B tentang ketersediaan kode program dan data. Naskah telah memuat seluruh arahan bimbingan sebelumnya, yaitu ekstraksi fitur fisis pembeda kondisi sel, pembagian data latih, validasi, dan uji dengan validasi per percobaan, sensitivitas sebagai metrik utama karena memuat false negative, rantai pembentukan citra dari objek hingga fitur, serta alasan setiap keputusan rekayasa. Slide presentasi ujian sebanyak 15 halaman untuk presentasi 15 menit juga telah disiapkan sesuai isi naskah. Mahasiswa memohon penilaian catatan bimbingan di SIMASTER sebagai syarat pendaftaran ujian. Tindak lanjut: mengunggah draf skripsi dan slide presentasi paling lambat 9 Desember, menyerahkan hardcopy dua eksemplar paling lambat 11 Desember, dan mempersiapkan ujian skripsi pada 21-23 Desember 2026.
+Mahasiswa mengirimkan naskah skripsi lengkap sebanyak 110 halaman untuk difiksasi sebelum diunggah sebagai berkas pendaftaran ujian. Naskah terdiri atas halaman muka, Intisari dan Abstract, Bab I Pendahuluan, Bab II Tinjauan Pustaka, Bab III Pelaksanaan Penelitian, Bab IV Hasil dan Pembahasan, Bab V Kesimpulan dan Saran, Daftar Pustaka, serta Lampiran A tentang definisi, rumus, dan arti fisis fitur citra dan Lampiran B tentang ketersediaan kode program dan data. Naskah telah memuat seluruh arahan bimbingan sebelumnya, yaitu ekstraksi fitur fisis pembeda kondisi sel, pembagian data latih, validasi, dan uji dengan validasi per percobaan, sensitivitas sebagai metrik utama karena memuat false negative, rantai pembentukan citra dari objek hingga fitur, serta alasan setiap keputusan rekayasa. Slide presentasi ujian sebanyak 15 halaman untuk presentasi 15 menit juga telah disiapkan sesuai isi naskah. Mahasiswa memohon penilaian catatan bimbingan di SIMASTER sebagai syarat pendaftaran ujian. Tindak lanjut: mengunggah draf skripsi dan slide presentasi paling lambat 9 Desember, menyerahkan hardcopy dua eksemplar paling lambat 11 Desember, dan mempersiapkan ujian skripsi pada 21-23 Desember 2026.
 ```

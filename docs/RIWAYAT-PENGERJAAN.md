@@ -15,6 +15,16 @@
 
 ---
 
+## 2026-12-08 (lanjutan 24) — Lampiran SIMASTER disegarkan dari naskah terbaru
+**Oleh:** Claude Code (laptop)
+**Temuan:** ketiga lampiran di `docs/bimbingan/_lampiran-simaster/` masih dari naskah 13.24 (109 hlm), jadi tertinggal dari naskah 110 hlm hasil perbaikan sitasi hari ini — masih memuat Lichtman & Finzi, belum Razooky, nomor halaman dan nomor sitasi bergeser (mis. "stokastik [9]" seharusnya "[26]").
+**Dikerjakan:** `Draf_Skripsi_Lengkap_Rahul.pdf` dikompres ulang dari `thesis/main.pdf` (110 hlm, 1,82 MB, gambar 150 dpi, ≤ 2 MB); `Draf_Bab_IV_Rahul.pdf` (hlm PDF 68–91, 24 hlm, 0,70 MB) dan `Draf_Bab_V_Intisari_Rahul.pdf` (hlm PDF 18–21 + 92–95, 8 hlm, 0,12 MB) dibuat ulang dengan pencocokan per halaman supaya blok Intisari + Bab V tetap benar. Tabel dan catatan di `ISIAN-SIMASTER-B4-B10-B11-B12.md` disesuaikan (110 hlm; ukuran berkas).
+**Verifikasi:** teks tiap lampiran dibandingkan dengan halaman asal `main.pdf` → identik; Bab IV kini "stokastik [26]".
+**Drive:** ketiga PDF diunggah ulang ke `bimbingan/B4 - 2026-09-23/`, `B11 - belum dijadwalkan/`, `B12 - belum dijadwalkan/`.
+**Berikutnya:** mahasiswa mengisi SIMASTER B4/B10/B11/B12 dan mengunggah draf 9 Des.
+
+---
+
 ## 2026-12-08 (lanjutan 23) — refs-kandidat.bib ditutup
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** `main.tex` → `\bibliography{refs}`; `thesis/refs-kandidat.bib` (2 entri tak terpakai: ljosa2012bbbc, boland2001patterns) dipindah dengan `git mv` ke `docs/literatur/arsip/refs-kandidat-arsip.bib`, di Drive ke `papers/arsip/`. `scripts/pustaka_checklist.py` tidak lagi gagal bila berkas kandidat tidak ada + teks pengantarnya diperbarui. AGENTS.md butir 7 dan MASTER bagian 10 diperbarui. GDoc "Daftar Referensi Kandidat" diganti nama jadi "Daftar Referensi" (ID tetap 1fP4CMg…), `sync_gdocs.py` dan DRIVE-DOCS.md menyesuaikan.
