@@ -15,6 +15,15 @@
 
 ---
 
+## 2026-12-08 (lanjutan 23) — refs-kandidat.bib ditutup
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** `main.tex` → `\bibliography{refs}`; `thesis/refs-kandidat.bib` (2 entri tak terpakai: ljosa2012bbbc, boland2001patterns) dipindah dengan `git mv` ke `docs/literatur/arsip/refs-kandidat-arsip.bib`, di Drive ke `papers/arsip/`. `scripts/pustaka_checklist.py` tidak lagi gagal bila berkas kandidat tidak ada + teks pengantarnya diperbarui. AGENTS.md butir 7 dan MASTER bagian 10 diperbarui. GDoc "Daftar Referensi Kandidat" diganti nama jadi "Daftar Referensi" (ID tetap 1fP4CMg…), `sync_gdocs.py` dan DRIVE-DOCS.md menyesuaikan.
+**Verifikasi:** kompilasi bersih setelah `main.aux`/`main.bbl` dihapus — 110 hlm, 65 bibitem, 0 sitasi tak terdefinisi. Ceklis: 65 pustaka, 65 di refs.bib, 0 kandidat, 0 CEK.
+**File/Drive berubah:** thesis/main.tex, docs/literatur/arsip/refs-kandidat-arsip.bib (baru, dari thesis/), scripts/{pustaka_checklist,sync_gdocs}.py, AGENTS.md, MASTER-SKRIPSI-SETUP.md, docs/DRIVE-DOCS.md, docs/literatur/{DAFTAR-REFERENSI,DAFTAR-PERIKSA-PUSTAKA,VERIFIKASI-SITASI-BAB3-5}.md, Drive papers/ (arsip + ganti nama GDoc) dan draf-pdf/.
+**Berikutnya:** tugas pengguna (judul SIMASTER, prakata, unggah draf 9 Des, hardcopy 11 Des); opsional ganti salinan Otsu dengan versi IEEE.
+
+---
+
 ## 2026-12-08 (lanjutan 22) — Tiga PDF terakhir masuk; PDF artikel lengkap 50/50
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** Unggahan pengguna di Drive pdf-bab2 (`001316446002000104.pdf`, `832.pdf`, `document-download.pdf`) diidentifikasi, diganti nama jadi `cohen1960kappa/dechat2008lamins/otsu1979threshold.pdf`, disalin ke laptop. Status naik dari 📘/abstrak ke ✅ per halaman: Cohen hlm 3–4 (koreksi kebetulan, penyebut 1−pc), Dechat hlm 4 ("lamins provide shape and mechanical stability to the nucleus"), Otsu hlm 3 (maksimum varians antarkelas). Dicatat di VERIFIKASI-SITASI-BAB2.md bagian M.

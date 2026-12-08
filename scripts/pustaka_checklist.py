@@ -54,7 +54,9 @@ def first_author(f: dict) -> str:
 
 
 def main():
-    bib_c, bib_r = parse_bib(TH / "refs-kandidat.bib"), parse_bib(TH / "refs.bib")
+    # refs-kandidat.bib ditutup 8 Des 2026; arsipnya di docs/literatur/arsip/.
+    kand = TH / "refs-kandidat.bib"
+    bib_c, bib_r = (parse_bib(kand) if kand.exists() else {}), parse_bib(TH / "refs.bib")
     bib = {**bib_c, **bib_r}
     uses: "OrderedDict[str, list]" = OrderedDict()
     ceks = []
@@ -87,9 +89,10 @@ def main():
     L = ["# Daftar Periksa Pustaka", "",
          "> Dibuat otomatis oleh `scripts/pustaka_checklist.py` dari `thesis/*.tex` dan `thesis/refs*.bib` (jalankan ulang setelah",
          "> naskah berubah). **Cara memakai:** untuk setiap baris, buka sumbernya (DOI/URL atau PDF lokal), pastikan kalimat di kolom",
-         "> \"Dipakai untuk\" memang didukung sumber (catat halaman/gambar), lalu beri tahu Kai → entri dipindah dari",
-         "> `refs-kandidat.bib` ke `refs.bib` dan kolom \"Di refs.bib\" menjadi ✅. Kalimat yang tidak didukung sumber harus diubah",
-         "> atau sitasinya diganti. Prioritas: **T** = mendukung angka, metode, atau klaim inti; **S** = latar/definisi umum.", ""]
+         "> \"Dipakai untuk\" memang didukung sumber (catat halaman/gambar). Sejak 8 Des 2026 verifikasi sudah selesai:",
+         "> `refs-kandidat.bib` ditutup (arsip di `docs/literatur/arsip/`) dan seluruh pustaka yang dipakai ada di `refs.bib`,",
+         "> sehingga kolom \"Di refs.bib\" seharusnya ✅ semua. Bukti per kalimat ada di `docs/literatur/VERIFIKASI-SITASI-BAB*.md`.",
+         "> Prioritas: **T** = mendukung angka, metode, atau klaim inti; **S** = latar/definisi umum.", ""]
     n_ref = sum(1 for k in uses if k in bib_r)
     L += [f"**Ringkasan:** {len(uses)} pustaka dikutip · {n_ref} sudah di `refs.bib` · {len(uses) - n_ref} masih kandidat · "
           f"{sum(1 for k in uses if (PDF_DIR / f'{k}.pdf').exists())} PDF tersedia di `docs/literatur/pdf/` · "

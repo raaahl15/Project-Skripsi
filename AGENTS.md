@@ -30,7 +30,7 @@
 4. Jangan ubah data mentah. Semua eksperimen reproducible (seed tetap, config di configs/).
 5. Setiap eksperimen: config disimpan di configs/, hasil di results/.
 6. Angka di naskah HARUS berasal dari file di results/. Jangan mengetik angka dari ingatan.
-7. Jangan mengarang sitasi. Referensi kandidat (metadata/DOI terverifikasi) ada di refs-kandidat.bib; pindah ke refs.bib setelah dibaca pengguna.
+7. Jangan mengarang sitasi. Sejak 8 Des 2026 `refs-kandidat.bib` **ditutup** (arsip: `docs/literatur/arsip/refs-kandidat-arsip.bib`) dan `main.tex` hanya memakai `\bibliography{refs}`. Pustaka baru langsung masuk `thesis/refs.bib` setelah metadata diverifikasi (Crossref/DataCite/laman resmi) **dan** isinya dicocokkan ke sumber; catat buktinya di `docs/literatur/VERIFIKASI-SITASI-BAB*.md`.
 8. Jangan commit data besar, checkpoint, atau rahasia.
 9. Jika tidak yakin, tanya pengguna; jangan berasumsi.
 10. Pengguna harus bisa memahami dan membela semua isi: jelaskan alasan di balik setiap keputusan teknis penting.

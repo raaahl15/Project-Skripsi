@@ -1,6 +1,6 @@
 # Daftar Referensi
 
-> **Status per 8 Des 2026.** Pustaka yang **lolos verifikasi** (isi dicocokkan ke PDF/abstrak/web, bukti per halaman di `docs/literatur/VERIFIKASI-SITASI-BAB<n>.md`) sudah dipindah dari `thesis/refs-kandidat.bib` ke `thesis/refs.bib`.
+> **Status per 8 Des 2026.** Pustaka yang **lolos verifikasi** (isi dicocokkan ke PDF/abstrak/web, bukti per halaman di `docs/literatur/VERIFIKASI-SITASI-BAB<n>.md`) ada di `thesis/refs.bib`. `refs-kandidat.bib` sudah ditutup (arsip: `docs/literatur/arsip/`).
 > PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`) dan di Drive `Project-Skripsi/papers/pdf-bab<n>/`. Satu folder per bab berisi semua PDF yang dipakai bab itu.
 > - **Bab I:** 20 sitasi, 20 lolos.
 > - **Bab II:** 61 sitasi, 61 lolos. PDF lengkap: 50/50 artikel; sisanya 3 dataset, 1 web, 7 buku.

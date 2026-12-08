@@ -2,9 +2,10 @@
 
 > Dibuat otomatis oleh `scripts/pustaka_checklist.py` dari `thesis/*.tex` dan `thesis/refs*.bib` (jalankan ulang setelah
 > naskah berubah). **Cara memakai:** untuk setiap baris, buka sumbernya (DOI/URL atau PDF lokal), pastikan kalimat di kolom
-> "Dipakai untuk" memang didukung sumber (catat halaman/gambar), lalu beri tahu Kai → entri dipindah dari
-> `refs-kandidat.bib` ke `refs.bib` dan kolom "Di refs.bib" menjadi ✅. Kalimat yang tidak didukung sumber harus diubah
-> atau sitasinya diganti. Prioritas: **T** = mendukung angka, metode, atau klaim inti; **S** = latar/definisi umum.
+> "Dipakai untuk" memang didukung sumber (catat halaman/gambar). Sejak 8 Des 2026 verifikasi sudah selesai:
+> `refs-kandidat.bib` ditutup (arsip di `docs/literatur/arsip/`) dan seluruh pustaka yang dipakai ada di `refs.bib`,
+> sehingga kolom "Di refs.bib" seharusnya ✅ semua. Bukti per kalimat ada di `docs/literatur/VERIFIKASI-SITASI-BAB*.md`.
+> Prioritas: **T** = mendukung angka, metode, atau klaim inti; **S** = latar/definisi umum.
 
 **Ringkasan:** 65 pustaka dikutip · 65 sudah di `refs.bib` · 0 masih kandidat · 51 PDF tersedia di `docs/literatur/pdf/` · 0 komentar `% CEK`.
 
