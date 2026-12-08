@@ -15,6 +15,23 @@
 
 ---
 
+## 2026-12-09 (lanjutan) — Deck sidang dipangkas jadi 18 slide (presentasi 15 menit)
+**Oleh:** Claude Code (laptop)
+**Diminta:** waktu presentasi 15 menit, deck utama 18 slide. Foto di sampul dibuat seperti cover Uniqlo: kecil dan bulat di sebelah nama, ukurannya disesuaikan dengan teks nama.
+**Dikerjakan:**
+- Sampul: bingkai foto besar dihapus. Foto bulat berdiameter 112 px dengan cincin emas kini ada di panel identitas, di kiri "Disusun oleh / Rahul / NIM".
+- Halaman `05 · Deck Sidang Rahul` berisi 18 slide: Sampul, Latar Belakang, Masalah & Tujuan, Kerangka, Data, Rantai Citra, Fitur, Validasi, Metrik, Model A, Model B, Model C, Matriks Konfusi, Tafsiran Fisis, Keputusan Rekayasa, Kesimpulan, Saran, Terima Kasih.
+- Halaman baru `06 · Lampiran Sidang` berisi 17 slide bernomor L1–L17 untuk tanya jawab: Ringkasan, Rumusan & Batasan, Contoh Citra, Praproses, Model, Data hasil, rincian Model A/B/C, Perbandingan algoritma, Validasi & ketahanan, Keterbatasan, Cadangan 1–4, Daftar Pustaka.
+- Slide Agenda dihapus (masih ada di salinan 12-08).
+- Skrip `docs/sidang/figcraft/split18.py`.
+**Hasil:**
+- `Deck_Sidang_Rahul_OneRoof.pdf`: 18 hlm, 3,2 MB.
+- `Deck_Sidang_Rahul_Lampiran.pdf`: 17 hlm, 2,8 MB.
+- `Slide_Sidang_Rahul_SIMASTER.pdf`: raster 18 hlm, 1,15 MB.
+- Ketiganya diunggah ke Drive `Project-Skripsi/sidang/`.
+
+---
+
 ## 2026-12-09 — Revisi deck sidang FigCraft: lebih lengkap dan padat, foto di sampul
 **Oleh:** Claude Code (laptop)
 **Diminta:** pengguna mengirim foto. Menurut pengguna deck kurang lengkap dan isi tiap slide masih sedikit; acuannya deck Uniqlo di Drive `Design Deck PPT UGM`, isinya mengikuti draf naskah final.
