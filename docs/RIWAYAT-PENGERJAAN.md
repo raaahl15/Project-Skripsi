@@ -15,6 +15,81 @@
 
 ---
 
+## 2026-12-08 (lanjutan 16) — Weinberger 2005 diganti Razooky dkk. 2015
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** `weinberger2005stochastic` → `razooky2015latency` (Cell 160(5):990–1001, DOI 10.1016/j.cell.2015.02.009) di 3 tempat: bab2 II.2.1, bab2 II.2.4, bab4 pembahasan Model C. Isi dicek di teks lengkap PMC4395878 (kutipan Tat feedback + LTR toggle stokastik). Entri bib masuk refs.bib; weinberger dihapus dari refs-kandidat.bib; PDF weinberger dipindah ke pdf/dihapus/ dan dihapus dari Drive. Kompilasi 109 hlm, tanpa sitasi tak terdefinisi. Dokumen verifikasi, Daftar Referensi, Daftar Periksa diperbarui dan 3 GDoc disinkron; refs*.bib dan draf PDF diunggah.
+**Keputusan:** pengguna memilih mengganti Weinberger dengan Razooky 2015. Pustaka >20 tahun kini 11 kunci (10 makalah asal metode + Altman 1994).
+**Status:** Bab II 63 kunci, 62 lolos; sisa `murphy2012microscopy` (CEK brightfield). PDF 48/63; belum ada: razooky2015latency, dechat2008lamins, otsu1979threshold, cohen1960kappa.
+**File/Drive berubah:** thesis/bab2-tinjauan-pustaka.tex, bab4-hasil-pembahasan.tex, refs.bib, refs-kandidat.bib, main.pdf, docs/literatur/{VERIFIKASI-SITASI-BAB2,DAFTAR-REFERENSI,DAFTAR-PERIKSA-PUSTAKA}.md, Drive papers/ (3 GDoc + 2 bib, PDF weinberger dihapus), draf-pdf/.
+**Berikutnya:** baca Murphy (CEK brightfield); unduh 4 PDF; verifikasi sitasi Bab III–V; push GitHub menunggu izin.
+
+---
+
+## 2026-12-08 (lanjutan 15) — Perbarui Daftar Referensi & ringkasan verifikasi Bab II
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Ceklis Bab II di DAFTAR-REFERENSI.md dibuat ulang (63 sitasi, 61 lolos, PDF 49/63); bagian E dan ringkasan VERIFIKASI-SITASI-BAB2.md diperbarui; PDF Finzi lokal dipindah ke `docs/literatur/pdf/dihapus/`. GDoc Daftar Referensi Kandidat, Daftar Periksa, Verifikasi Bab II disinkron.
+**File/Drive berubah:** docs/literatur/DAFTAR-REFERENSI.md, VERIFIKASI-SITASI-BAB2.md, 3 GDoc di papers/.
+**Berikutnya:** sama seperti lanjutan 14.
+
+---
+
+## 2026-12-08 (lanjutan 14) — Bab II: hapus 3 pustaka, terapkan perbaikan, 43 kunci lolos
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Hapus finzi1997, born1999, lichtman2005 (Born/Lichtman → murphy2012microscopy). Terapkan C.1, C.3, C.4, G.3, G.4, G.5 di bab2-tinjauan-pustaka.tex. 43 kunci Bab II dipindah ke refs.bib; refs-kandidat.bib sisa 5 (weinberger, murphy, + 3 kunci bab lain). Kompilasi 109 hlm.
+**Keputusan:** pengguna menyetujui penghapusan dan semua perbaikan. Weinberger belum diputuskan.
+**File/Drive berubah:** thesis/bab2-tinjauan-pustaka.tex, refs.bib, refs-kandidat.bib, VERIFIKASI-SITASI-BAB2.md (bagian H), Drive papers/refs*.bib, GDoc verifikasi, draf PDF.
+**Berikutnya:** keputusan Weinberger; baca Murphy (CEK brightfield); unduh dechat/otsu/cohen1960; push GitHub menunggu izin.
+
+---
+
+## 2026-12-08 (lanjutan 13) — Sortir dafpus Bab II: umur ≤20 th × status PDF
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** 66 kunci Bab II dikelompokkan: ≤20 th (terbit ≥2006) 51 kunci (40 PDF ada, 6 buku, 3 dataset, 1 web, 1 artikel belum diunduh: dechat2008lamins); >20 th 15 kunci (10 PDF ada, 2 buku, 3 artikel belum diunduh: cohen1960, otsu1979, lichtman2005).
+**Keputusan:** belum ada; usulan: pertahankan 10 makalah metode asli, hapus Finzi/Born/Lichtman, Weinberger menunggu pengguna.
+**File/Drive berubah:** hanya log ini (tabel ada di jawaban chat).
+**Berikutnya:** pengguna memutuskan perbaikan teks dan penghapusan Bab II, lalu kunci yang lolos dipindah ke refs.bib.
+
+---
+
+## 2026-12-08 (lanjutan 12) — Cek PDF Bab II unggahan mahasiswa
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:**
+- 34 file baru di Drive `papers/pdf-bab2/` diunduh berdasarkan ID (ada dua file bernama sama) dan dicocokkan judul/DOI. Dua hasil pindai (Haralick, Altman & Bland) dicek lewat gambar halaman. Hasilnya 32 pustaka benar, ditambah 2 duplikat (Pincus ×2; `barteneva-et-al…` = `barteneva2012ifc`) yang dibuang ke Trash Drive.
+- Semua file diganti nama menjadi `<kunci>.pdf` di Drive dan disalin ke `docs/literatur/pdf/` (kini 50 file).
+- Bukti teks lengkap memperbarui status Bab II menjadi 50 ✅ · 10 📘 · 1 📖 · 5 ⚠️:
+  - Pincus mendukung definisi soliditas (hlm 5), sehingga usulan C.2 ditarik.
+  - ⚠️ baru: Meijering tidak membahas ML; Altman 1994 tidak membahas prioritas FN/FP; Brodersen hanya biner.
+  - Fawcett hlm 12 memastikan bobot prevalensi.
+- GDoc Daftar Referensi, Daftar Periksa, dan Verifikasi Sitasi Bab II disinkron.
+
+**Catatan versi:** Basiji = naskah penulis NIH; Meijering = versi penulis; Smal = *early access*.
+**Berikutnya:** mahasiswa mengunduh dechat2008lamins (PMC), otsu1979threshold, dan cohen1960kappa (Lichtman tidak perlu bila dihapus). Keputusan C/G dan D masih ditunggu.
+
+## 2026-12-08 (lanjutan 11) — PDF Bab II di Drive, daftar unduh, GDoc pustaka diperbarui
+**Oleh:** Claude Code (laptop), atas permintaan pengguna
+**Dikerjakan:**
+- 15 PDF Bab I yang juga dipakai di Bab II disalin di Drive (server-side) ke `papers/pdf-bab2/`, sehingga folder itu berisi 18 PDF. Tidak ada PDF lokal yang belum ada di Drive.
+- Daftar unduh Bab II: 36 artikel tanpa PDF, 15 di antaranya gratis di PMC (tautan langsung), plus 8 buku.
+- `DAFTAR-REFERENSI.md` diperbarui: header status, ceklis Bab I (20) dan Bab II (66) dengan kolom PDF/verifikasi/lolos, dan daftar unduh.
+- GDoc *Daftar Referensi Kandidat*, *Daftar Periksa Pustaka*, dan *Verifikasi Sitasi Bab II* (baru) disinkron. `refs-kandidat.bib` diunggah ulang.
+
+**Ralat:** di laporan sebelumnya tertulis 35 artikel tanpa PDF; jumlah yang benar 36.
+**Berikutnya:** pengguna mengunduh PDF ke `papers/pdf-bab2/`, lalu Kai menyeragamkan namanya dan memperkuat bukti 📘/📖. Keputusan C.1–C.5 dan D masih ditunggu.
+
+## 2026-12-08 (lanjutan 10) — Verifikasi sitasi Bab II
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** 66 kunci Bab II diperiksa (18 sudah lolos di Bab I, 48 baru).
+- **Metadata:** semua sesuai Crossref atau web. Halaman Brodersen ditambahkan ke bib.
+- **Isi:** dicek lewat 18 PDF lokal, abstrak Europe PMC/Semantic Scholar/Crossref, dan halaman resmi Cytek. Hasil: 40 ✅, 18 📘 (makalah asal metode/buku ajar), 5 📖, 3 ⚠️:
+  - Tabel II.1 untuk Elfimov;
+  - Pincus tidak membahas soliditas;
+  - Fawcett memakai AUC multikelas berbobot prevalensi, bukan rata-rata tanpa bobot.
+- 15 kunci lewat 20 tahun; 10 di antaranya makalah asal metode.
+- 7 CEK Bab II terjawab. CEK 60× di Bab III terjawab (Shetab hlm 10, web Cytek).
+
+**File:** `docs/literatur/VERIFIKASI-SITASI-BAB2.md` (baru), `thesis/refs-kandidat.bib` (halaman Brodersen).
+**Berikutnya:** pengguna memutuskan usulan C.1–C.5 dan pustaka yang dihapus/dipertahankan (bagian D). Setelah itu kunci yang lolos dipindah ke `refs.bib` dan semuanya disinkron ke Drive dan GitHub.
+
 ## 2026-12-08 (lanjutan 9) — Sinkron Drive dan GitHub; nama PDF pustaka diseragamkan
 **Oleh:** Claude Code (laptop), atas permintaan pengguna
 **Dikerjakan:**
