@@ -3,7 +3,7 @@
 > **Status per 8 Des 2026.** Pustaka yang **lolos verifikasi** (isi dicocokkan ke PDF/abstrak/web, bukti per halaman di `docs/literatur/VERIFIKASI-SITASI-BAB<n>.md`) sudah dipindah dari `thesis/refs-kandidat.bib` ke `thesis/refs.bib`.
 > PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`) dan di Drive `Project-Skripsi/papers/pdf-bab<n>/`. Satu folder per bab berisi semua PDF yang dipakai bab itu.
 > - **Bab I:** 20 sitasi, 20 lolos.
-> - **Bab II:** 61 sitasi, 61 lolos. PDF: 47/61; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960), isinya sudah terverifikasi.
+> - **Bab II:** 61 sitasi, 61 lolos. PDF lengkap: 50/50 artikel; sisanya 3 dataset, 1 web, 7 buku.
 > - **Bab III-V + lampiran:** 18 sitasi, 18 lolos (2 baru: pedregosa2011sklearn, hamamatsu2026flash4). Bukti di `VERIFIKASI-SITASI-BAB3-5.md`.
 > - **Seluruh naskah: 65 pustaka** (sama dengan jumlah entri daftar pustaka di PDF), **65 lolos**, **0 komentar `% CEK`**. Chandrasekaran 2021 dan Cox 1958 dihapus 8 Des karena mubazir.
 > 
@@ -68,7 +68,7 @@ Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifi
 | 24 | `cummins2010apoptosis` | Cummins & Badley (2010) | artikel | [10.1038/cddis.2010.77](https://doi.org/10.1038/cddis.2010.77) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 25 | `elmore2007apoptosis` | Elmore (2007) | artikel | [10.1080/01926230701320337](https://doi.org/10.1080/01926230701320337) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 26 | `kroemer2009classification` | Kroemer dkk. (2009) | artikel | [10.1038/cdd.2008.150](https://doi.org/10.1038/cdd.2008.150) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 27 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | Belum | ✅ | ✅ |
+| 27 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 28 | `murphy2012microscopy` | Murphy & Davidson (2012) | buku | [10.1002/9781118382905](https://doi.org/10.1002/9781118382905) | Buku | 📘 | ✅ |
 | 29 | `pawley2006handbook` | Pawley (ed.) (2006) | buku | [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2) | Buku | 📘 | ✅ |
 | 30 | `waters2009accuracy` | Waters (2009) | artikel | [10.1083/jcb.200903097](https://doi.org/10.1083/jcb.200903097) | ✅ `pdf-bab2/` | ✅ | ✅ |
@@ -77,7 +77,7 @@ Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifi
 | 33 | `doan2018ifc` | Doan dkk. (2018) | artikel | [10.1016/j.tibtech.2017.12.008](https://doi.org/10.1016/j.tibtech.2017.12.008) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 34 | `cytek2026imagestream` | Cytek Biosciences (2026) | web | https://www.cytekbio.com/pages/imagestream | Web | ✅ | ✅ |
 | 35 | `meijering2012segmentation` | Meijering (2012) | artikel | [10.1109/msp.2012.2204190](https://doi.org/10.1109/msp.2012.2204190) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
-| 36 | `otsu1979threshold` | Otsu (1979) | artikel | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | Belum | 📘 | ✅ |
+| 36 | `otsu1979threshold` | Otsu (1979) | artikel | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 37 | `vincent1991watershed` | Vincent & Soille (1991) | artikel | [10.1109/34.87344](https://doi.org/10.1109/34.87344) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 38 | `lindeberg1998scale` | Lindeberg (1998) | artikel | [10.1023/a:1008045108935](https://doi.org/10.1023/a:1008045108935) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 39 | `smal2010spot` | Smal dkk. (2010) | artikel | [10.1109/tmi.2009.2025127](https://doi.org/10.1109/tmi.2009.2025127) | ✅ `pdf-bab2/` | ✅ | ✅ |
@@ -101,18 +101,15 @@ Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifi
 | 57 | `gorodkin2004mcc` | Gorodkin (2004) | artikel | [10.1016/j.compbiolchem.2004.09.006](https://doi.org/10.1016/j.compbiolchem.2004.09.006) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 58 | `fawcett2006roc` | Fawcett (2006) | artikel | [10.1016/j.patrec.2005.10.010](https://doi.org/10.1016/j.patrec.2005.10.010) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
 | 59 | `saito2015prc` | Saito & Rehmsmeier (2015) | artikel | [10.1371/journal.pone.0118432](https://doi.org/10.1371/journal.pone.0118432) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 60 | `cohen1960kappa` | Cohen (1960) | artikel | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | Belum | 📘 | ✅ |
+| 60 | `cohen1960kappa` | Cohen (1960) | artikel | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 61 | `cohen2013power` | Cohen (2013) | buku | [10.4324/9780203771587](https://doi.org/10.4324/9780203771587) | Buku | 📘 | ✅ |
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**3 artikel.** Dechat gratis di PMC; Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai** dan isinya sudah terverifikasi; PDF hanya untuk arsip. Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
+**Tidak ada lagi.** Seluruh 50 artikel Bab II sudah punya PDF di laptop dan di Drive `papers/pdf-bab2/` dengan nama `<kunci>.pdf` (per 8 Des 2026). Sisanya 3 dataset, 1 web, dan 7 buku yang memang tidak perlu PDF.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|
-| 1 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) | Dipakai di II.2.1 (lamina inti) |
-| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV |
-| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV |
 
 **Buku (cukup bab yang dirujuk, tidak wajib PDF utuh):** `murphy2012microscopy` Murphy & Davidson (2012) [10.1002/9781118382905](https://doi.org/10.1002/9781118382905); `pawley2006handbook`  (2006) [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2); `alon2019systems` Alon (2019) [10.1201/9780429283321](https://doi.org/10.1201/9780429283321); `hastie2009elements` Hastie dkk. (2009) [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7); `james2013islr` James dkk. (2013) [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7); `efron1993bootstrap` Efron & Tibshirani (1993) [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9); `cohen2013power` Cohen (2013) [10.4324/9780203771587](https://doi.org/10.4324/9780203771587).
 

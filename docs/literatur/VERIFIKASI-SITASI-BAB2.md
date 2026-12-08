@@ -24,7 +24,7 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
   - Pincus **naik ke ✅**, sehingga usulan C.2 ditarik.
 - **PDF:** 50 dari 66 kunci punya PDF. Sisanya 3 dataset, 1 web, 8 buku, dan **4 artikel yang belum diunduh**: dechat2008lamins, otsu1979threshold, cohen1960kappa, lichtman2005fluorescence.
 
-> **Status terkini (setelah bagian H dan I, 8 Des):** 61 kunci (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015; Chandrasekaran dan Cox dihapus karena mubazir, lihat bagian L). Kelima ⚠️ sudah diperbaiki di naskah, jadi **0 ⚠️**, dan Murphy turun dari 📖 ke 📘. **61 lolos**, seluruh kunci Bab II sudah di `refs.bib`. PDF 47/61; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960), tetapi isi ketiganya sudah terverifikasi dan ketiganya tetap dipakai (lihat bagian I).
+> **Status terkini (setelah bagian H dan I, 8 Des):** 61 kunci (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015; Chandrasekaran dan Cox dihapus karena mubazir, lihat bagian L). Kelima ⚠️ sudah diperbaiki di naskah, jadi **0 ⚠️**, dan Murphy turun dari 📖 ke 📘. **61 lolos**, seluruh kunci Bab II sudah di `refs.bib`. **PDF lengkap**: ketiga artikel terakhir (Dechat, Otsu, Cohen 1960) diunggah pengguna 8 Des dan sudah diverifikasi per halaman (lihat bagian M), sehingga 50 dari 50 artikel punya PDF.
 
 ## A. Kunci yang sudah lolos di Bab I: klaim baru di Bab II
 
@@ -64,7 +64,7 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
 | 9 | cummins2010apoptosis | 2010 | Mekanisme kematian lain: apoptosis | PDF hlm 1: penurunan sel T CD4 "due in large part to apoptosis" | ✅ |
 | 10 | elmore2007apoptosis | 2007 | Morfologi apoptosis: sel mengecil, kromatin memadat, inti terfragmentasi, membran menggelembung, badan apoptotik | Abstrak menyebut tinjauan morfologi; rincian ada di bagian *Morphology of Apoptosis* | 📘 |
 | 11 | kroemer2009classification | 2009 | Kriteria NCCD: hilangnya keutuhan membran plasma, fragmentasi sel | Abstrak: NCCD "proposes unified criteria for the definition of cell death". Tahun: daring 2008, vol. 16 tahun 2009, jadi bib benar | 📘 |
-| 12 | dechat2008lamins | 2008 | Lamina inti = jaring lamin yang menopang bentuk dan sifat mekanis inti | Abstrak: lamin "provide a structural framework for the nucleus" | ✅ |
+| 12 | dechat2008lamins | 2008 | Lamina inti = jaring lamin yang menopang bentuk dan sifat mekanis inti | PDF hlm 4: "it is now well established that the lamins provide shape and mechanical stability to the nucleus"; hlm 1: "provide a structural framework for the nucleus" | ✅ |
 | 13 | lichtman2005fluorescence | 2005 | Fluorofor diikat spesifik (antibodi/GFP) → letak molekul, kontras tinggi | Abstrak: ulasan prinsip eksitasi/emisi dan cara kerja mikroskop fluoresensi | 📘 |
 | 14 | pawley2006handbook | 2006 | Pinhole konfokal, Nyquist Δ ≤ d/2, *spinning disk*, SNR | Buku rujukan baku mikroskopi konfokal | 📘 |
 | 15 | born1999principles | 1999 | Batas Rayleigh | Buku optik baku | 📘 |
@@ -74,7 +74,7 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
 | 19 | doan2018ifc | 2018 | IFC menghasilkan citra ribuan sel → cocok untuk analisis otomatis | Abstrak: "multichannel images of hundreds of thousands of single cells within minutes … deep learning" | ✅ |
 | 20 | cytek2026imagestream | 2026 (web) | CCD mode TDI; muatan digeser mengikuti bayangan sel | Web Cytek: "uses a charge coupled device (CCD) operated in time delay integration (TDI) mode … the photon charge is transferred down each pi[xel]"; 60x NA 0,9, piksel 0,3 µm | ✅ |
 | 21 | meijering2012segmentation | 2012 | Segmentasi berkembang dari pengambangan ke metode berbasis model dan ML | Judul "Cell segmentation: 50 years down the road"; tidak ada abstrak | 📘 |
-| 22 | otsu1979threshold | 1979 | Ambang Otsu memaksimumkan varians antarkelas | Makalah asal metode | 📘 |
+| 22 | otsu1979threshold | 1979 | Ambang Otsu memaksimumkan varians antarkelas | PDF hlm 3: "the within-class variance, the between-class variance, and the total variance of levels... our problem is reduced to an optimization problem to search for a threshold k that maximizes one of the..." | ✅ |
 | 23 | vincent1991watershed | 1991 | *Watershed* sebagai permukaan topografi | Makalah asal metode (Vincent & Soille) | 📘 |
 | 24 | lindeberg1998scale | 1998 | LoG ternormalisasi skala (× σ²) | Makalah asal normalisasi skala | 📘 |
 | 25 | smal2010spot | 2010 | Kinerja detektor titik bergantung SNR | Abstrak: SNR rendah membuat deteksi titik "very challenging"; evaluasi pada SNR ≈ 2 | ✅ |
@@ -99,8 +99,23 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
 | 44 | gorodkin2004mcc | 2004 | MCC umum K × K | Abstrak: "extended correlation coefficient that applies to K-categories" | ✅ |
 | 45 | fawcett2006roc | 2006 | (a) ROC dan arti AUC; (b) AUC multikelas OvR **dirata-ratakan tanpa bobot** | (a) baku. (b) Fawcett menyajikan AUC per kelas yang **dibobot prevalensi kelas** (Provost & Domingos), bukan rata-rata tanpa bobot | (a) 📘 · (b) ⚠️ (C.3) |
 | 46 | saito2015prc | 2015 | PRC lebih informatif pada kelas jarang; garis dasar = proporsi positif | Abstrak: ROC dapat menyesatkan pada data timpang. Garis dasar tidak ada di abstrak | ✅ / 📖 |
-| 47 | cohen1960kappa | 1960 | Kappa mengoreksi kesesuaian kebetulan | Makalah asal kappa | 📘 |
+| 47 | cohen1960kappa | 1960 | Kappa mengoreksi kesesuaian kebetulan | PDF hlm 3: "A certain amount of agreement is to be expected by chance, which is readily determined by finding the joint probabilities of the marginals"; hlm 4: definisi po dan pc, "the 1 - pc of the units... will serve as the denominator" | ✅ |
 | 48 | cohen2013power | 2013 | Cohen's d | Buku asal ukuran efek | 📘 |
+
+## M. Tiga PDF terakhir masuk (8 Des 2026)
+
+Pengguna mengunggah tiga PDF terakhir ke Drive `papers/pdf-bab2/`. Ketiganya diperiksa, diberi nama `<kunci>.pdf`, dan disalin ke laptop. **Semua artikel Bab II kini punya PDF: 50 dari 50.**
+
+| Nama unggahan | Dikenali sebagai | Bukti isi (naik dari 📘/abstrak ke ✅ per halaman) |
+|---|---|---|
+| `001316446002000104.pdf` | `cohen1960kappa` — Jacob Cohen, "A Coefficient of Agreement for Nominal Scales", *Educational and Psychological Measurement* 20(1):37, DOI cocok | hlm 3: "A certain amount of agreement is to be expected by chance, which is readily determined by finding the joint probabilities of the marginals"; hlm 4: definisi $p_o$ dan $p_c$ serta "the $1 - p_c$ of the units… will serve as the denominator" |
+| `832.pdf` | `dechat2008lamins` — Dechat dkk., "Nuclear lamins: major factors in the structural organization and function of the nucleus and chromatin" | hlm 4: "it is now well established that the lamins provide shape and mechanical stability to the nucleus" — persis klaim di II.2.1 |
+| `document-download.pdf` | `otsu1979threshold` — Otsu, "A Threshold Selection Method from Gray-Level Histograms" | hlm 3: "…the within-class variance, the between-class variance, and the total variance of levels… our problem is reduced to an optimization problem to search for a threshold $k$ that maximizes one of the…" |
+
+**Dua catatan tentang salinan Otsu:**
+
+1. **Asal salinan.** Berkasnya bukan dari IEEE, melainkan unggahan ulang di Studocu/Studeersnel (halaman 1 memuat tulisan "Studocu is not sponsored or endorsed by any college or university"). Isinya cocok dengan makalah aslinya, jadi cukup untuk verifikasi, tetapi untuk arsip sebaiknya diganti versi resmi IEEE lewat akses perpustakaan UGM. Sitasi di naskah tetap menunjuk DOI resmi 10.1109/TSMC.1979.4310076, bukan Studocu.
+2. **Data pribadi.** Setiap halaman salinan itu dicap "Downloaded by … (alamat surel pengguna)". Berkas ini hanya ada di Drive pribadi dan di folder lokal yang **tidak ikut di-commit** (`docs/literatur/pdf/` ada di `.gitignore`), jadi tidak bocor ke repo publik. Jangan melampirkannya ke SIMASTER atau membagikannya apa adanya.
 
 ## L. Pemangkasan sitasi mubazir (8 Des 2026)
 
@@ -217,17 +232,14 @@ Lewat batas ada **15 kunci**: cox1958, cohen1960, haralick1973, otsu1979, vincen
 
 ## E. Ketersediaan PDF
 
-Diperbarui 8 Des malam: **47 PDF** ada di laptop dan di Drive `papers/pdf-bab2/` (nama `<kunci>.pdf`). Tiga dataset dan satu web (Cytek) tidak perlu PDF. Ada 7 buku; cukup bab yang dirujuk. **Tinggal 3 artikel yang belum punya PDF.**
+Diperbarui 8 Des malam: **50 PDF** ada di laptop dan di Drive `papers/pdf-bab2/` (nama `<kunci>.pdf`). Tiga dataset dan satu web (Cytek) tidak perlu PDF. Ada 7 buku; cukup bab yang dirujuk. **Seluruh artikel Bab II kini punya PDF.**
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**3 artikel.** Dechat gratis di PMC; Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai** dan isinya sudah terverifikasi; PDF hanya untuk arsip. Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
+**Tidak ada lagi.** Seluruh 50 artikel Bab II sudah punya PDF di laptop dan di Drive `papers/pdf-bab2/` dengan nama `<kunci>.pdf` (per 8 Des 2026). Sisanya 3 dataset, 1 web, dan 7 buku yang memang tidak perlu PDF.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|
-| 1 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) | Dipakai di II.2.1 (lamina inti) |
-| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV |
-| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV |
 
 **Buku (cukup bab yang dirujuk, tidak wajib PDF utuh):** `murphy2012microscopy` Murphy & Davidson (2012) [10.1002/9781118382905](https://doi.org/10.1002/9781118382905); `pawley2006handbook`  (2006) [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2); `alon2019systems` Alon (2019) [10.1201/9780429283321](https://doi.org/10.1201/9780429283321); `hastie2009elements` Hastie dkk. (2009) [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7); `james2013islr` James dkk. (2013) [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7); `efron1993bootstrap` Efron & Tibshirani (1993) [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9); `cohen2013power` Cohen (2013) [10.4324/9780203771587](https://doi.org/10.4324/9780203771587).
 

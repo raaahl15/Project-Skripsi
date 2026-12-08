@@ -15,6 +15,16 @@
 
 ---
 
+## 2026-12-08 (lanjutan 22) — Tiga PDF terakhir masuk; PDF artikel lengkap 50/50
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Unggahan pengguna di Drive pdf-bab2 (`001316446002000104.pdf`, `832.pdf`, `document-download.pdf`) diidentifikasi, diganti nama jadi `cohen1960kappa/dechat2008lamins/otsu1979threshold.pdf`, disalin ke laptop. Status naik dari 📘/abstrak ke ✅ per halaman: Cohen hlm 3–4 (koreksi kebetulan, penyebut 1−pc), Dechat hlm 4 ("lamins provide shape and mechanical stability to the nucleus"), Otsu hlm 3 (maksimum varians antarkelas). Dicatat di VERIFIKASI-SITASI-BAB2.md bagian M.
+**Catatan:** salinan Otsu berasal dari unggahan ulang Studocu, bukan IEEE, dan tiap halamannya dicap alamat surel pengguna. Cukup untuk verifikasi; untuk arsip sebaiknya diganti versi IEEE lewat akses UGM, dan jangan dilampirkan ke SIMASTER. Folder `docs/literatur/pdf/` sudah di-gitignore sehingga tidak masuk repo publik.
+**Status:** 65 pustaka, 65 lolos, 0 `% CEK`. PDF artikel 50/50 (lokal 51 termasuk pedregosa untuk Bab III); sisanya 3 dataset, 1 web, 7 buku yang tidak perlu PDF.
+**File/Drive berubah:** docs/literatur/pdf/ (3 berkas), Drive papers/pdf-bab2/ (3 ganti nama), docs/literatur/{VERIFIKASI-SITASI-BAB2,DAFTAR-REFERENSI,DAFTAR-PERIKSA-PUSTAKA}.md.
+**Berikutnya:** tutup refs-kandidat.bib sebelum penyerahan; tugas pengguna (judul SIMASTER, prakata, unggah draf 9 Des).
+
+---
+
 ## 2026-12-08 (lanjutan 21) — Pangkas 2 sitasi mubazir: 67 → 65
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** Analisis pemakaian 67 kunci (jumlah sitasi, bab, co-sitasi). Dihapus `chandrasekaran2021profiling` (klaim alur analisis citra tetap ditopang caicedo2017profiling) dan `cox1958logistic` (rumus regresi logistik tetap ditopang hastie2009elements) — keduanya dipakai sekali dan selalu berdampingan, jadi tidak ada kalimat yang diubah. PDF dipindah ke pdf/dihapus/ dan dihapus dari Drive. Kompilasi 110 hlm, 65 bibitem.
