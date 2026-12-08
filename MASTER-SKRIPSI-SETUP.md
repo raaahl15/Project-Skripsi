@@ -309,7 +309,7 @@ Drive/Project-Skripsi/
 ├── naskah/        (Google Docs: Bab 1 … Bab 5 — draf naskah; dibagikan ke dosen pembimbing sebagai Commenter)
 ├── data/raw/  data/processed/
 ├── models/
-├── papers/
+├── papers/       (refs.bib, 4 Google Doc pustaka, arsip/, pdf/ — semua PDF pustaka, nama `NN - <kunci>.pdf` menurut nomor daftar pustaka)
 ├── backup/
 └── bimbingan/
 ```
@@ -405,6 +405,7 @@ Ritme: awal sesi baca STATUS; akhir sesi update STATUS + commit + push; H-1 bimb
 | 2026-12-08 | **`refs-kandidat.bib` ditutup**: `main.tex` memakai `\bibliography{refs}` saja; berkas lama diarsipkan ke `docs/literatur/arsip/refs-kandidat-arsip.bib` (Drive: `papers/arsip/`). Pustaka baru langsung masuk `refs.bib` setelah metadata **dan** isinya diverifikasi. `scripts/pustaka_checklist.py` tidak lagi mewajibkan berkas kandidat; GDoc "Daftar Referensi Kandidat" diganti nama jadi "Daftar Referensi" (ID tetap) | Verifikasi selesai, siap penyerahan |
 | 2026-12-08 | Verifikasi sitasi selesai untuk seluruh naskah: `docs/literatur/VERIFIKASI-SITASI-BAB1.md`, `-BAB2.md`, `-BAB3-5.md` (ketiganya tersinkron sebagai GDoc di `papers/`). Seluruh pustaka yang lolos ada di `thesis/refs.bib`; `refs-kandidat.bib` tinggal 2 entri tak terpakai dan ditutup sebelum penyerahan. Folder Drive `papers/pdf-bab3/` dibuat | Syarat daftar pustaka sebelum unggah draf 9 Des |
 | 2026-12-08 | `docs/RIWAYAT-PENGERJAAN.md` ikut disinkron ke Drive sebagai GDoc "Riwayat Pengerjaan" (`bimbingan/`, ID di `docs/DRIVE-DOCS.md`) | Permintaan pengguna: log sesi bisa dibaca dari luar laptop |
+| 2026-12-08 | **PDF pustaka di Drive ditata ulang menurut nomor daftar pustaka**: folder per bab (`papers/pdf-bab1/`, `pdf-bab2/`, `pdf-bab3/`) dihapus, diganti **satu** folder `papers/pdf/` dengan nama `NN - <kunci>.pdf` (NN = urutan `\bibitem` di `thesis/main.bbl`, yaitu nomor dalam kurung siku di naskah). 51 berkas dipindah sisi-server, 15 salinan ganda dibuang ke Trash. Nama lokal tetap `<kunci>.pdf`. Skrip baru `scripts/daftar_pdf_pustaka.py` membuat ulang tabel "Daftar PDF menurut Nomor Daftar Pustaka" di `docs/literatur/DAFTAR-REFERENSI.md` | Permintaan pengguna: pencarian PDF langsung dari nomor sitasi, tanpa menebak bab dan tanpa salinan ganda |
 | 2026-12-01 | ML final: **algoritma dipilih per lipatan di lapisan validasi** (`select_by_validation`, hasil `pilih`, config `algorithm_selection`), bukan dari data uji; run `20261201-0836-a147350` | Arahan B8: validasi = memilih model |
 | 2026-12-02 | Gambar hasil ML dari `src/final/figures.py` (label bahasa naskah; bisa digambar ulang tanpa melatih ulang); slide bimbingan disusun lokal dengan `scripts/build_slides.py` (deck.json → HTML + PDF Edge headless) | Konsistensi gambar naskah; slide B9–B12 tanpa claude.ai |
 | 2026-11-30 | Folder bimbingan **B8–B12** (`docs/bimbingan/B<n>_belum-dijadwalkan/` + Drive `bimbingan/B<n> - belum dijadwalkan/`, tersinkron `scripts/sync_gdocs.py`); ganti nama ke tanggal pasti saat dijadwalkan | Syarat 12 catatan SIMASTER |

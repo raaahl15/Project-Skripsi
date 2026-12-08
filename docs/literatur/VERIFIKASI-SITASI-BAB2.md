@@ -232,11 +232,11 @@ Lewat batas ada **15 kunci**: cox1958, cohen1960, haralick1973, otsu1979, vincen
 
 ## E. Ketersediaan PDF
 
-Diperbarui 8 Des malam: **50 PDF** ada di laptop dan di Drive `papers/pdf-bab2/` (nama `<kunci>.pdf`). Tiga dataset dan satu web (Cytek) tidak perlu PDF. Ada 7 buku; cukup bab yang dirujuk. **Seluruh artikel Bab II kini punya PDF.**
+Diperbarui 8 Des malam: **50 PDF** ada di laptop (`docs/literatur/pdf/<kunci>.pdf`) dan di Drive `papers/pdf/` (nama `NN - <kunci>.pdf` menurut nomor daftar pustaka; folder per bab dihapus 8 Des, lihat `DAFTAR-REFERENSI.md`). Tiga dataset dan satu web (Cytek) tidak perlu PDF. Ada 7 buku; cukup bab yang dirujuk. **Seluruh artikel Bab II kini punya PDF.**
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**Tidak ada lagi.** Seluruh 50 artikel Bab II sudah punya PDF di laptop dan di Drive `papers/pdf-bab2/` dengan nama `<kunci>.pdf` (per 8 Des 2026). Sisanya 3 dataset, 1 web, dan 7 buku yang memang tidak perlu PDF.
+**Tidak ada lagi.** Seluruh 50 artikel Bab II sudah punya PDF di laptop (`<kunci>.pdf`) dan di Drive `papers/pdf/` (`NN - <kunci>.pdf`) per 8 Des 2026. Sisanya 3 dataset, 1 web, dan 7 buku yang memang tidak perlu PDF.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|

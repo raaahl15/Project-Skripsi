@@ -1,13 +1,94 @@
 # Daftar Referensi
 
 > **Status per 8 Des 2026.** Pustaka yang **lolos verifikasi** (isi dicocokkan ke PDF/abstrak/web, bukti per halaman di `docs/literatur/VERIFIKASI-SITASI-BAB<n>.md`) ada di `thesis/refs.bib`. `refs-kandidat.bib` sudah ditutup (arsip: `docs/literatur/arsip/`).
-> PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`) dan di Drive `Project-Skripsi/papers/pdf-bab<n>/`. Satu folder per bab berisi semua PDF yang dipakai bab itu.
+> PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`). Di Drive, sejak 8 Des 2026 semuanya ada dalam **satu** folder `Project-Skripsi/papers/pdf/` dengan nama `NN - <kunci>.pdf`, dengan NN = nomor daftar pustaka naskah; folder per bab (`pdf-bab1/`, `pdf-bab2/`, `pdf-bab3/`) sudah dihapus. Daftar lengkapnya ada di bagian berikut; kolom "PDF di Drive" pada tabel per bab di bawahnya hanya menandai bab mana yang memakai pustaka itu.
 > - **Bab I:** 20 sitasi, 20 lolos.
 > - **Bab II:** 61 sitasi, 61 lolos. PDF lengkap: 50/50 artikel; sisanya 3 dataset, 1 web, 7 buku.
 > - **Bab III-V + lampiran:** 18 sitasi, 18 lolos (2 baru: pedregosa2011sklearn, hamamatsu2026flash4). Bukti di `VERIFIKASI-SITASI-BAB3-5.md`.
 > - **Seluruh naskah: 65 pustaka** (sama dengan jumlah entri daftar pustaka di PDF), **65 lolos**, **0 komentar `% CEK`**. Chandrasekaran 2021 dan Cox 1958 dihapus 8 Des karena mubazir.
 > 
 > Bagian "Kelompok 1–5" di bawah adalah daftar kandidat awal (28 Nov). Kolom "Dibaca" di sana tidak lagi dipakai; status terkini ada di ceklis per bab.
+
+<!-- MASTER-PDF:MULAI -->
+## Daftar PDF menurut Nomor Daftar Pustaka
+
+Nomor mengikuti urutan `\bibitem` pada daftar pustaka naskah (`thesis/main.bbl`), yaitu nomor
+yang tampil dalam kurung siku di teks. Di Drive semua PDF ada dalam **satu** folder
+`Project-Skripsi/papers/pdf/` dengan nama `NN - <kunci>.pdf`. Di laptop namanya tetap
+`<kunci>.pdf` (`docs/literatur/pdf/`) karena dipakai `scripts/pustaka_checklist.py`.
+Nomor tanpa berkas adalah pustaka tanpa PDF (web, dataset, buku).
+
+Tabel ini dibuat ulang dengan `scripts/daftar_pdf_pustaka.py` (jalankan setelah naskah
+dikompilasi ulang, karena nomor dapat bergeser).
+
+| No. dafpus | Kunci | Penulis (tahun) | Jenis | DOI / URL | Berkas di `papers/pdf/` |
+|---|---|---|---|---|---|
+| 01 | `unaids2026factsheet` | UNAIDS (2026) | web | [www.unaids.org/en/resources/fact-sheet](https://www.unaids.org/en/resources/fact-sheet) | — |
+| 02 | `kemenkes2025hiv` | Kementerian Kesehatan Republik Indonesia (2025) | web | [kemkes.go.id/id/berani-tes-berani-lindungi-diri-](https://kemkes.go.id/id/berani-tes-berani-lindungi-diri-kemenkes-targetkan-eliminasi-hiv-dan-ims-tahun-2030) | — |
+| 03 | `deeks2015hiv` | Deeks dkk. (2015) | artikel | [10.1038/nrdp.2015.35](https://doi.org/10.1038/nrdp.2015.35) | `03 - deeks2015hiv.pdf` |
+| 04 | `engelman2012structural` | Engelman & Cherepanov (2012) | artikel | [10.1038/nrmicro2747](https://doi.org/10.1038/nrmicro2747) | `04 - engelman2012structural.pdf` |
+| 05 | `siliciano2011latency` | Siliciano & Greene (2011) | artikel | [10.1101/cshperspect.a007096](https://doi.org/10.1101/cshperspect.a007096) | `05 - siliciano2011latency.pdf` |
+| 06 | `doitsh2014pyroptosis` | Doitsh dkk. (2014) | artikel | [10.1038/nature12940](https://doi.org/10.1038/nature12940) | `06 - doitsh2014pyroptosis.pdf` |
+| 07 | `elfimov2025ifchiv` | Elfimov dkk. (2025) | artikel | [10.3390/mps8010014](https://doi.org/10.3390/mps8010014) | `07 - elfimov2025ifchiv.pdf` |
+| 08 | `barteneva2012ifc` | Barteneva dkk. (2012) | artikel | [10.1369/0022155412453052](https://doi.org/10.1369/0022155412453052) | `08 - barteneva2012ifc.pdf` |
+| 09 | `ananth2024spatial` | Ananth dkk. (2024) | artikel | [10.1016/j.celrep.2024.113941](https://doi.org/10.1016/j.celrep.2024.113941) | `09 - ananth2024spatial.pdf` |
+| 10 | `caicedo2017profiling` | Caicedo dkk. (2017) | artikel | [10.1038/nmeth.4397](https://doi.org/10.1038/nmeth.4397) | `10 - caicedo2017profiling.pdf` |
+| 11 | `hennig2017ifcml` | Hennig dkk. (2017) | artikel | [10.1016/j.ymeth.2016.08.018](https://doi.org/10.1016/j.ymeth.2016.08.018) | `11 - hennig2017ifcml.pdf` |
+| 12 | `kapoor2023leakage` | Kapoor & Narayanan (2023) | artikel | [10.1016/j.patter.2023.100804](https://doi.org/10.1016/j.patter.2023.100804) | `12 - kapoor2023leakage.pdf` |
+| 13 | `blasi2016labelfree` | Blasi dkk. (2016) | artikel | [10.1038/ncomms10256](https://doi.org/10.1038/ncomms10256) | `13 - blasi2016labelfree.pdf` |
+| 14 | `lippeveld2020wbc` | Lippeveld dkk. (2020) | artikel | [10.1002/cyto.a.23920](https://doi.org/10.1002/cyto.a.23920) | `14 - lippeveld2020wbc.pdf` |
+| 15 | `shetab2023scifai` | Shetab Boushehri dkk. (2023) | artikel | [10.1038/s41467-023-43429-2](https://doi.org/10.1038/s41467-023-43429-2) | `15 - shetab2023scifai.pdf` |
+| 16 | `rey2021temnet` | Rey dkk. (2021) | artikel | [10.1016/j.csbj.2021.10.001](https://doi.org/10.1016/j.csbj.2021.10.001) | `16 - rey2021temnet.pdf` |
+| 17 | `shao2024hivtarget` | Shao dkk. (2024) | artikel | [10.1038/s41598-024-52613-3](https://doi.org/10.1038/s41598-024-52613-3) | `17 - shao2024hivtarget.pdf` |
+| 18 | `ananth2024dataset` | Ananth (2024) | dataset | [10.11588/DATA/MUXYRY](https://doi.org/10.11588/DATA/MUXYRY) | — |
+| 19 | `lu2022dataset` | Lu dkk. (2022) | dataset | [10.13012/B2IDB-8103861_V1](https://doi.org/10.13012/B2IDB-8103861_V1) | — |
+| 20 | `essig2022dataset` | Essig dkk. (2022) | dataset | [10.5061/dryad.ht76hdrk7](https://doi.org/10.5061/dryad.ht76hdrk7) | — |
+| 21 | `eulenberg2017deep` | Eulenberg dkk. (2017) | artikel | [10.1038/s41467-017-00623-3](https://doi.org/10.1038/s41467-017-00623-3) | `21 - eulenberg2017deep.pdf` |
+| 22 | `doan2020leukemia` | Doan dkk. (2020) | artikel | [10.1002/cyto.a.23987](https://doi.org/10.1002/cyto.a.23987) | `22 - doan2020leukemia.pdf` |
+| 23 | `lu2021latency` | Lu dkk. (2021) | artikel | [10.1073/pnas.2012191118](https://doi.org/10.1073/pnas.2012191118) | `23 - lu2021latency.pdf` |
+| 24 | `roberts2017cv` | Roberts dkk. (2017) | artikel | [10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881) | `24 - roberts2017cv.pdf` |
+| 25 | `briggs2006core` | Briggs dkk. (2006) | artikel | [10.1016/j.str.2005.09.010](https://doi.org/10.1016/j.str.2005.09.010) | `25 - briggs2006core.pdf` |
+| 26 | `razooky2015latency` | Razooky dkk. (2015) | artikel | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | `26 - razooky2015latency.pdf` |
+| 27 | `cummins2010apoptosis` | Cummins & Badley (2010) | artikel | [10.1038/cddis.2010.77](https://doi.org/10.1038/cddis.2010.77) | `27 - cummins2010apoptosis.pdf` |
+| 28 | `elmore2007apoptosis` | Elmore (2007) | artikel | [10.1080/01926230701320337](https://doi.org/10.1080/01926230701320337) | `28 - elmore2007apoptosis.pdf` |
+| 29 | `kroemer2009classification` | Kroemer dkk. (2009) | artikel | [10.1038/cdd.2008.150](https://doi.org/10.1038/cdd.2008.150) | `29 - kroemer2009classification.pdf` |
+| 30 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | `30 - dechat2008lamins.pdf` |
+| 31 | `murphy2012microscopy` | Murphy & Davidson (2012) | buku | [10.1002/9781118382905](https://doi.org/10.1002/9781118382905) | — |
+| 32 | `pawley2006handbook` | (2006) | buku | [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2) | — |
+| 33 | `waters2009accuracy` | Waters (2009) | artikel | [10.1083/jcb.200903097](https://doi.org/10.1083/jcb.200903097) | `33 - waters2009accuracy.pdf` |
+| 34 | `basiji2007ifc` | Basiji dkk. (2007) | artikel | [10.1016/j.cll.2007.05.008](https://doi.org/10.1016/j.cll.2007.05.008) | `34 - basiji2007ifc.pdf` |
+| 35 | `doan2018ifc` | Doan dkk. (2018) | artikel | [10.1016/j.tibtech.2017.12.008](https://doi.org/10.1016/j.tibtech.2017.12.008) | `35 - doan2018ifc.pdf` |
+| 36 | `cytek2026imagestream` | Cytek Biosciences (2026) | web | [www.cytekbio.com/pages/imagestream](https://www.cytekbio.com/pages/imagestream) | — |
+| 37 | `meijering2012segmentation` | Meijering (2012) | artikel | [10.1109/msp.2012.2204190](https://doi.org/10.1109/msp.2012.2204190) | `37 - meijering2012segmentation.pdf` |
+| 38 | `otsu1979threshold` | Otsu (1979) | artikel | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | `38 - otsu1979threshold.pdf` |
+| 39 | `vincent1991watershed` | Vincent & Soille (1991) | artikel | [10.1109/34.87344](https://doi.org/10.1109/34.87344) | `39 - vincent1991watershed.pdf` |
+| 40 | `lindeberg1998scale` | Lindeberg (1998) | artikel | [10.1023/a:1008045108935](https://doi.org/10.1023/a:1008045108935) | `40 - lindeberg1998scale.pdf` |
+| 41 | `smal2010spot` | Smal dkk. (2010) | artikel | [10.1109/tmi.2009.2025127](https://doi.org/10.1109/tmi.2009.2025127) | `41 - smal2010spot.pdf` |
+| 42 | `jaqaman2008tracking` | Jaqaman dkk. (2008) | artikel | [10.1038/nmeth.1237](https://doi.org/10.1038/nmeth.1237) | `42 - jaqaman2008tracking.pdf` |
+| 43 | `carpenter2006cellprofiler` | Carpenter dkk. (2006) | artikel | [10.1186/gb-2006-7-10-r100](https://doi.org/10.1186/gb-2006-7-10-r100) | `43 - carpenter2006cellprofiler.pdf` |
+| 44 | `vanderwalt2014skimage` | van der Walt dkk. (2014) | artikel | [10.7717/peerj.453](https://doi.org/10.7717/peerj.453) | `44 - vanderwalt2014skimage.pdf` |
+| 45 | `pincus2007shape` | Pincus & Theriot (2007) | artikel | [10.1111/j.1365-2818.2007.01799.x](https://doi.org/10.1111/j.1365-2818.2007.01799.x) | `45 - pincus2007shape.pdf` |
+| 46 | `haralick1973textural` | Haralick dkk. (1973) | artikel | [10.1109/tsmc.1973.4309314](https://doi.org/10.1109/tsmc.1973.4309314) | `46 - haralick1973textural.pdf` |
+| 47 | `alon2019systems` | Alon (2019) | buku | [10.1201/9780429283321](https://doi.org/10.1201/9780429283321) | — |
+| 48 | `hastie2009elements` | Hastie dkk. (2009) | buku | [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7) | — |
+| 49 | `james2013islr` | James dkk. (2013) | buku | [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7) | — |
+| 50 | `breiman2001rf` | Breiman (2001) | artikel | [10.1023/a:1010933404324](https://doi.org/10.1023/a:1010933404324) | `50 - breiman2001rf.pdf` |
+| 51 | `cortes1995svm` | Cortes & Vapnik (1995) | artikel | [10.1007/bf00994018](https://doi.org/10.1007/bf00994018) | `51 - cortes1995svm.pdf` |
+| 52 | `altmann2010permutation` | Altmann dkk. (2010) | artikel | [10.1093/bioinformatics/btq134](https://doi.org/10.1093/bioinformatics/btq134) | `52 - altmann2010permutation.pdf` |
+| 53 | `varma2006bias` | Varma & Simon (2006) | artikel | [10.1186/1471-2105-7-91](https://doi.org/10.1186/1471-2105-7-91) | `53 - varma2006bias.pdf` |
+| 54 | `leek2010batch` | Leek dkk. (2010) | artikel | [10.1038/nrg2825](https://doi.org/10.1038/nrg2825) | `54 - leek2010batch.pdf` |
+| 55 | `efron1993bootstrap` | Efron & Tibshirani (1993) | buku | [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9) | — |
+| 56 | `altman1994sensitivity` | Altman & Bland (1994) | artikel | [10.1136/bmj.308.6943.1552](https://doi.org/10.1136/bmj.308.6943.1552) | `56 - altman1994sensitivity.pdf` |
+| 57 | `brodersen2010balanced` | Brodersen dkk. (2010) | dataset | [10.1109/icpr.2010.764](https://doi.org/10.1109/icpr.2010.764) | `57 - brodersen2010balanced.pdf` |
+| 58 | `chicco2020mcc` | Chicco & Jurman (2020) | artikel | [10.1186/s12864-019-6413-7](https://doi.org/10.1186/s12864-019-6413-7) | `58 - chicco2020mcc.pdf` |
+| 59 | `gorodkin2004mcc` | Gorodkin (2004) | artikel | [10.1016/j.compbiolchem.2004.09.006](https://doi.org/10.1016/j.compbiolchem.2004.09.006) | `59 - gorodkin2004mcc.pdf` |
+| 60 | `fawcett2006roc` | Fawcett (2006) | artikel | [10.1016/j.patrec.2005.10.010](https://doi.org/10.1016/j.patrec.2005.10.010) | `60 - fawcett2006roc.pdf` |
+| 61 | `saito2015prc` | Saito & Rehmsmeier (2015) | artikel | [10.1371/journal.pone.0118432](https://doi.org/10.1371/journal.pone.0118432) | `61 - saito2015prc.pdf` |
+| 62 | `cohen1960kappa` | Cohen (1960) | artikel | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | `62 - cohen1960kappa.pdf` |
+| 63 | `cohen2013power` | Cohen (2013) | buku | [10.4324/9780203771587](https://doi.org/10.4324/9780203771587) | — |
+| 64 | `pedregosa2011sklearn` | Pedregosa dkk. (2011) | artikel | [jmlr.org/papers/v12/pedregosa11a.html](https://jmlr.org/papers/v12/pedregosa11a.html) | `64 - pedregosa2011sklearn.pdf` |
+| 65 | `hamamatsu2026flash4` | Hamamatsu Photonics (2026) | web | [www.hamamatsu.com/eu/en/product/cameras/cmos-cam](https://www.hamamatsu.com/eu/en/product/cameras/cmos-cameras/C13440-20CU.html) | — |
+<!-- MASTER-PDF:SELESAI -->
 
 ## Ceklis Cepat Referensi Bab I (20 sitasi)
 

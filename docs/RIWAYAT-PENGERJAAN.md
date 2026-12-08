@@ -15,6 +15,16 @@
 
 ---
 
+## 2026-12-08 (lanjutan 25) — PDF pustaka di Drive ditata menurut nomor daftar pustaka
+**Oleh:** Claude Code (laptop), atas permintaan pengguna
+**Dikerjakan:** folder Drive per bab (`papers/pdf-bab1/`, `pdf-bab2/`, `pdf-bab3/`) diganti **satu** folder `papers/pdf/` berisi `NN - <kunci>.pdf`, NN = urutan `\bibitem` di `thesis/main.bbl` (= nomor dalam kurung siku di naskah). **51 berkas** dipindah sisi-server dengan `rclone moveto` (ID berkas tetap), **15 salinan ganda** antarbab dibuang ke Trash, 3 folder bab kosong dihapus. Nama lokal tetap `<kunci>.pdf` supaya `scripts/pustaka_checklist.py` tidak terganggu.
+**Baru:** `scripts/daftar_pdf_pustaka.py` — membuat ulang bagian "Daftar PDF menurut Nomor Daftar Pustaka" di `DAFTAR-REFERENSI.md` (65 baris: nomor, kunci, penulis, jenis, DOI, nama berkas) dari `main.bbl` + `refs.bib` + isi `docs/literatur/pdf/`, di antara penanda `<!-- MASTER-PDF:MULAI/SELESAI -->`. Jalankan ulang setiap nomor bergeser.
+**Verifikasi:** isi `papers/pdf/` dibandingkan dengan daftar yang seharusnya → **cocok persis 51/51**, tidak ada berkas yatim, 14 pustaka tanpa PDF semuanya web/dataset/buku.
+**File berubah:** scripts/daftar_pdf_pustaka.py (baru), docs/literatur/DAFTAR-REFERENSI.md, docs/literatur/VERIFIKASI-SITASI-BAB2.md, AGENTS.md butir 7, MASTER-SKRIPSI-SETUP.md (pohon Drive + bagian 10).
+**Catatan:** riwayat dan VERIFIKASI-SITASI-BAB1 masih menyebut `pdf-bab<n>/` sebagai catatan peristiwa lampau — dibiarkan apa adanya.
+
+---
+
 ## 2026-12-08 (lanjutan 24) — Lampiran SIMASTER disegarkan dari naskah terbaru
 **Oleh:** Claude Code (laptop)
 **Temuan:** ketiga lampiran di `docs/bimbingan/_lampiran-simaster/` masih dari naskah 13.24 (109 hlm), jadi tertinggal dari naskah 110 hlm hasil perbaikan sitasi hari ini — masih memuat Lichtman & Finzi, belum Razooky, nomor halaman dan nomor sitasi bergeser (mis. "stokastik [9]" seharusnya "[26]").

@@ -31,6 +31,10 @@
 5. Setiap eksperimen: config disimpan di configs/, hasil di results/.
 6. Angka di naskah HARUS berasal dari file di results/. Jangan mengetik angka dari ingatan.
 7. Jangan mengarang sitasi. Sejak 8 Des 2026 `refs-kandidat.bib` **ditutup** (arsip: `docs/literatur/arsip/refs-kandidat-arsip.bib`) dan `main.tex` hanya memakai `\bibliography{refs}`. Pustaka baru langsung masuk `thesis/refs.bib` setelah metadata diverifikasi (Crossref/DataCite/laman resmi) **dan** isinya dicocokkan ke sumber; catat buktinya di `docs/literatur/VERIFIKASI-SITASI-BAB*.md`.
+    PDF pustaka: di laptop `docs/literatur/pdf/<kunci>.pdf` (nama polos, dipakai `scripts/pustaka_checklist.py`; folder di-*gitignore*);
+    di Drive **satu** folder `Project-Skripsi/papers/pdf/` dengan nama `NN - <kunci>.pdf`, NN = nomor daftar pustaka naskah (folder
+    per bab dihapus 8 Des 2026). Sesudah nomor bergeser (kompilasi ulang dengan pustaka baru/dihapus), jalankan
+    `scripts/daftar_pdf_pustaka.py` untuk menyegarkan tabelnya di `docs/literatur/DAFTAR-REFERENSI.md`, lalu ganti nama berkas di Drive.
 8. Jangan commit data besar, checkpoint, atau rahasia.
 9. Jika tidak yakin, tanya pengguna; jangan berasumsi.
 10. Pengguna harus bisa memahami dan membela semua isi: jelaskan alasan di balik setiap keputusan teknis penting.
