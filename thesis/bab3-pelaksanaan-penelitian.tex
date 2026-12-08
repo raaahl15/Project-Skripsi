@@ -144,13 +144,17 @@ Ketahanan hasil terhadap pilihan praproses diperiksa melalui 28 variasi pengatur
 
 Setiap pilihan metode dalam penelitian ini merupakan keputusan rekayasa yang menimbang ketelitian hasil, waktu komputasi, biaya, dan kemudahan tafsiran. Keputusan utama beserta alternatif dan alasannya dirangkum pada Tabel~\ref{tab:III-rekayasa}. Waktu yang disebut adalah waktu eksekusi validasi bersarang lengkap di Google Colab dengan \textit{runtime} CPU, termasuk selang kepercayaan dan kepentingan fitur, yang tercatat pada log setiap eksekusi.
 
-\begin{table}[!htbp]
-\centering
-\caption{Keputusan rekayasa dan pertimbangannya}\label{tab:III-rekayasa}
-\footnotesize\setstretch{1.0}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{2.6cm}|}
+% Tabel ini lebih tinggi dari satu halaman, jadi memakai xltabular (seperti Lampiran A/B)
+% supaya baris terakhir tidak terpotong di tepi bawah halaman.
+{\footnotesize\setstretch{1.0}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{2.6cm}|}
+\caption{Keputusan rekayasa dan pertimbangannya}\label{tab:III-rekayasa}\\
 \hline
 \textbf{Keputusan} & \textbf{Alternatif} & \textbf{Pertimbangan (ketelitian, waktu, biaya)} & \textbf{Pilihan} \\ \hline
+\endfirsthead
+\hline
+\textbf{Keputusan} & \textbf{Alternatif} & \textbf{Pertimbangan (ketelitian, waktu, biaya)} & \textbf{Pilihan} \\ \hline
+\endhead
 Sumber citra & Akuisisi citra sendiri & Akuisisi sendiri memerlukan biakan sel terinfeksi HIV, reagen, dan mikroskop, sehingga tidak terjangkau dalam waktu dan biaya skripsi; konsekuensinya, alat dan label tidak dapat dikendalikan & Data sekunder dari tiga repositori publik \\ \hline
 Representasi data & Piksel mentah dengan \textit{deep learning} & Data berlabel sedikit (Model B hanya 100 sel), tidak tersedia GPU, dan keputusan model perlu dapat ditafsirkan secara fisis; konsekuensinya, informasi yang tidak tertangkap oleh fitur dapat hilang & Fitur fisis eksplisit dengan \textit{machine learning} klasik \\ \hline
 Susunan model & Satu model gabungan untuk semua kelas & Model gabungan mengenali asal dataset (akurasi 0,99--1,00), bukan kondisi sel, sehingga ketelitiannya semu & Tiga model bertingkat, masing-masing dalam datasetnya \\ \hline
@@ -161,8 +165,7 @@ SVM Model C & SVM pada seluruh data latih & Waktu pelatihan SVM kernel basis rad
 Uji permutasi Model C & \textit{Random forest} atau SVM, 100 kali & Satu kali validasi \textit{random forest} sudah memerlukan sekitar 23--25 menit, sehingga 100 pengulangan pada lebih dari 30 ribu sel memerlukan waktu yang terlalu lama & Regresi logistik dengan hiperparameter tetap \\ \hline
 Lintasan Illinois & Ekstraksi sendiri dari seluruh citra mentah & Citra mentah berukuran ratusan gigabita per \textit{plate}; lintasan penulis telah diperiksa pada sumur demo ($r = 0{,}985$) dan empat sumur kontrol & Lintasan dari penulis dataset \\ \hline
 Tempat komputasi & Komputer jinjing & Data Essig berukuran puluhan gigabita per percobaan, melebihi kapasitas penyimpanan dan memori komputer jinjing & Google Colab dan Google Drive tanpa biaya perangkat keras tambahan \\ \hline
-\end{tabularx}
-\end{table}
+\end{xltabular}}
 
 \section{Rencana Analisis Hasil}\label{rencana-analisis-hasil}
 

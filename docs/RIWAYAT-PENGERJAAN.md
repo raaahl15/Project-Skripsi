@@ -15,6 +15,17 @@
 
 ---
 
+## 2026-12-08 (lanjutan 26) — Audit naskah sebelum unggah: Tabel 3.4 terpotong & halaman pengesahan
+**Oleh:** Claude Code (laptop)
+**Temuan 1 (serius):** `main.log` memuat `Float too large for page by 111.3393pt`. Baris terakhir Tabel 3.4 ("Tempat komputasi") **terpotong di tepi bawah halaman 44** karena tabel float lebih tinggi dari satu halaman. **Perbaikan:** Tabel 3.4 diubah dari `table` + `tabularx` menjadi `xltabular` dengan `\endfirsthead`/`\endhead` (gaya yang sama dengan Lampiran A dan B), sehingga tabel pindah halaman dengan baris kepala diulang. Naskah jadi 111 halaman.
+**Temuan 2:** halaman pengesahan mencetak **`[ISI NANTI]` enam kali** (tanggal ujian, tanggal kelulusan, nama dan NIP kedua penguji). **Perbaikan:** diganti `\dotfill` di `data_skripsi.tex`, jadi tercetak sebagai garis titik-titik seperti formulir. Nilai sebenarnya tetap harus diisi sebelum naskah final ditandatangani (ujian 21–23 Des, penguji belum ditetapkan).
+**Lain-lain:** komentar usang tentang `refs-kandidat.bib` di `main.tex` diperbarui.
+**Verifikasi:** kompilasi penuh ulang → 111 hlm, 65 bibitem, **0 `Float too large`**, 0 sitasi tak terdefinisi, 0 `[ISI NANTI]`; halaman 44–45 dan halaman pengesahan diperiksa sebagai gambar.
+**Ikutan:** ketiga lampiran SIMASTER dibuat ulang (lengkap 111 hlm 1,82 MB; Bab IV hlm PDF 69–92; Bab V + Intisari hlm PDF 18–21 + 93–96) — teks diverifikasi identik dengan halaman asalnya — dan diunggah ke Drive bersama `draf-pdf/Draf Skripsi - 2026-12-08.pdf`. Jumlah halaman di `ISIAN-SIMASTER-B4-B10-B11-B12.md` disesuaikan.
+**Belum dikerjakan (perlu pengguna):** isi prakata/persembahan/motto masih draf 30 Nov yang harus disesuaikan sendiri.
+
+---
+
 ## 2026-12-08 (lanjutan 25) — PDF pustaka di Drive ditata menurut nomor daftar pustaka
 **Oleh:** Claude Code (laptop), atas permintaan pengguna
 **Dikerjakan:** folder Drive per bab (`papers/pdf-bab1/`, `pdf-bab2/`, `pdf-bab3/`) diganti **satu** folder `papers/pdf/` berisi `NN - <kunci>.pdf`, NN = urutan `\bibitem` di `thesis/main.bbl` (= nomor dalam kurung siku di naskah). **51 berkas** dipindah sisi-server dengan `rclone moveto` (ID berkas tetap), **15 salinan ganda** antarbab dibuang ke Trash, 3 folder bab kosong dihapus. Nama lokal tetap `<kunci>.pdf` supaya `scripts/pustaka_checklist.py` tidak terganggu.
