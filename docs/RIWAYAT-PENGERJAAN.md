@@ -15,6 +15,51 @@
 
 ---
 
+## 2026-12-09 (lanjutan 2) — Deck sidang dipadatkan jadi tepat 20 slide + foto pembimbing
+**Oleh:** Claude Code (laptop)
+**Diminta:** tepat 20 slide: sampul, agenda, ringkasan, kesimpulan & saran, terima kasih, dan 15 slide isi yang memadatkan 18 slide utama + lampiran. Foto Pak Nopriadi ditambahkan di sebelah namanya, sama seperti foto pengguna.
+**Dikerjakan:**
+- Sampul: foto bulat 112 px bercincin emas untuk pembimbing di sebelah kiri nama beliau. Foto pengguna diganti dengan potongan wajah persegi (`Foto\foto_rahul_bulat.jpg`, `foto_nopriadi_bulat.jpg`; foto tidak masuk repo).
+- 9 slide gabungan baru (`docs/sidang/figcraft/gen20.py`):
+  - Agenda.
+  - Rumusan, Tujuan & Batasan.
+  - Praproses & 41 fitur.
+  - Model, validasi & metrik.
+  - Model A (KPI + per percobaan + importance + kelompok fitur).
+  - Model C (KPI + per plate + fitur GFP).
+  - Validasi & algoritma (skema, permutasi, LR/RF/SVM, ketahanan).
+  - Keputusan rekayasa & keterbatasan.
+  - Kesimpulan & saran.
+- Urutan 20 slide:
+  1. Sampul
+  2. Agenda
+  3. Ringkasan
+  4. Latar Belakang
+  5. Rumusan/Tujuan/Batasan
+  6. Kerangka
+  7. Rantai Citra
+  8. Contoh Citra
+  9. Praproses & Fitur
+  10. Model/Validasi/Metrik
+  11. Data Hasil
+  12. Model A
+  13. Model B
+  14. Model C
+  15. Matriks Konfusi
+  16. Validasi & Algoritma
+  17. Tafsiran Fisis
+  18. Keputusan & Keterbatasan
+  19. Kesimpulan & Saran
+  20. Terima Kasih
+- Slide yang tidak dipakai (24) dipindah ke halaman `07 · Arsip (tidak dipresentasikan)`, termasuk Daftar Pustaka dan Cadangan 1–4.
+**Hasil:**
+- `Deck_Sidang_Rahul_OneRoof.pdf`: 20 hlm, 5,5 MB.
+- `Slide_Sidang_Rahul_SIMASTER.pdf`: raster 20 hlm, 1,21 MB.
+- Keduanya sudah diunggah ke Drive `Project-Skripsi/sidang/`. `Deck_Sidang_Rahul_Lampiran.pdf` sudah tidak relevan.
+**Berikutnya:** pengguna mengecek deck, berlatih 15 menit (±45 detik per slide), lalu mengunggah ke SIMASTER.
+
+---
+
 ## 2026-12-09 (lanjutan) — Deck sidang dipangkas jadi 18 slide (presentasi 15 menit)
 **Oleh:** Claude Code (laptop)
 **Diminta:** waktu presentasi 15 menit, deck utama 18 slide. Foto di sampul dibuat seperti cover Uniqlo: kecil dan bulat di sebelah nama, ukurannya disesuaikan dengan teks nama.
