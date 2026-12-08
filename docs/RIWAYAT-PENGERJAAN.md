@@ -15,6 +15,123 @@
 
 ---
 
+## 2026-12-08 (lanjutan 9) — Sinkron Drive dan GitHub; nama PDF pustaka diseragamkan
+**Oleh:** Claude Code (laptop), atas permintaan pengguna
+**Dikerjakan:**
+- Drive `papers/pdf-bab1/`: 9 PDF diganti nama menjadi `<kunci>.pdf` (ID file tetap), sehingga isinya kini tepat 15 PDF artikel Bab I.
+- Finzi, Weinberger, dan Cummins (hanya dipakai Bab II) dipindah ke folder baru `papers/pdf-bab2/`.
+- `refs.bib` dan `refs-kandidat.bib` diunggah ke `papers/`.
+- `scripts/sync_gdocs.py` dijalankan (semua GDoc diperbarui). GDoc baru: "Verifikasi Sitasi Bab I" (ID di DRIVE-DOCS).
+- `Draf Skripsi - 2026-12-08.pdf` di `draf-pdf/` diperbarui di tempat.
+- Lampiran B12 `Draf_Skripsi_Lengkap_Rahul.pdf` dibuat ulang (1,48 MB) dan diunggah.
+- Commit dan push ke GitHub.
+**Catatan:** venv proyek tidak memiliki pymupdf; kompresi PDF memakai Python sistem.
+
+## 2026-12-08 (lanjutan 8) — Perbaikan sitasi Bab I diterapkan; 20/20 lolos
+**Oleh:** Claude Code (laptop), atas persetujuan pengguna
+**Dikerjakan:** di `thesis/bab1-pendahuluan.tex`:
+- Kalimat Caicedo diubah menjadi "objek di dalam sel … misalnya titik kapsid virus \cite{ananth2024spatial}" (Caicedo hlm 3).
+- `\cite{hennig2017ifcml}` ditambahkan pada kalimat "lambat … bergantung pada pengamat".
+- Kalimat pertama paragraf *flow cytometry* disitasi Elfimov 2025 (hlm 4–5, FC dalam riset HIV dan keterbatasannya tanpa citra), dan kalimat penutupnya menjadi `barteneva2012ifc,elfimov2025ifchiv`.
+
+caicedo2017profiling dipindah ke `refs.bib`. Jumlah kunci Bab I tetap 20, semuanya di `refs.bib`. Naskah dikompilasi: 110 hlm, tanpa sitasi tak terdefinisi.
+**Berikutnya:** verifikasi sitasi Bab II, termasuk keputusan tentang Finzi, Weinberger, Basiji, Lichtman, dan Cummins yang masih dipakai di sana.
+
+## 2026-12-08 (lanjutan 7) — Verifikasi akhir 20 sitasi Bab I; 19 lolos ke refs.bib
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** setiap kalimat bersitasi di Bab I dicocokkan ke teks lengkap PDF (dengan halaman), DataCite/README dataset, dan web resmi. Hasilnya 19 kunci lolos dan 1 belum (caicedo2017profiling, karena "sinyal virus" tidak ada di sumbernya). Atas keputusan pengguna ("lolos verifikasi Kai = lolos verifikasi saya"), 19 entri dipindah dari `refs-kandidat.bib` ke `refs.bib` dengan skrip pemindah per kunci; cadangan kedua bib disimpan di scratchpad. Naskah dikompilasi ulang: 110 hlm, tanpa error.
+**File berubah:**
+- `thesis/refs.bib` (19 entri);
+- `thesis/refs-kandidat.bib` (sisa 52 entri);
+- `docs/literatur/VERIFIKASI-SITASI-BAB1.md` (bagian H);
+- `DAFTAR-PERIKSA-PUSTAKA.md` (19 di refs.bib).
+**Berikutnya:** perbaiki kalimat Caicedo (usulan B.1) agar lolos; usulan B.2 (Hennig) dan B.3 (Barteneva) masih menunggu; lalu verifikasi Bab II.
+
+## 2026-12-08 (lanjutan 6) — Bab I diringkas menjadi 15 artikel
+**Oleh:** Claude Code (laptop), atas permintaan pengguna
+**Dikerjakan:**
+- Finzi 1997, Weinberger 2005, Basiji 2007, Lichtman 2005, dan Cummins 2010 (pilihan Kai) dihapus dari `thesis/bab1-pendahuluan.tex`.
+- Kalimat fluktuasi stokastik dihapus.
+- Kalimat mikroskopi fluoresensi kini merujuk Ananth 2024 (kapsid dan lamina inti).
+- Naskah dikompilasi ulang: 110 hlm, tanpa sitasi yang tak terdefinisi.
+
+**Keputusan:** sitasi Bab I = 2 web, 3 dataset, dan 15 artikel; semuanya punya PDF lokal dan semuanya ≤ 20 tahun.
+**Berikutnya:** kelima kunci tersebut masih dipakai di Bab II (dan Weinberger di Bab IV); keputusannya diambil saat verifikasi Bab II. 3 usulan teks lama (Caicedo, Hennig, Barteneva) masih menunggu persetujuan.
+
+## 2026-12-08 (lanjutan 5) — Cek PDF referensi Bab I dari Drive
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** 11 PDF di Drive `papers/pdf-bab1/` diunduh dan dicocokkan judul/DOI-nya: semua sesuai. Finzi 1997 berupa hasil pindai, jadi dicek lewat gambar halaman (Science 278:1295). Weinberger 2005 berupa naskah penulis (arXiv q-bio/0608002), bukan versi terbit Cell. Teks lengkap menaikkan Engelman, Lippeveld, dan Rey dari 📖 ke ✅, sehingga isi Bab I menjadi 24 ✅ dan 1 ⚠️ (Caicedo). Elfimov hlm 4 hanya mengutip contoh ML dari bidang lain, sehingga klaim di Tabel II.1 bisa dipertahankan dengan rumusan yang lebih tepat.
+**Keputusan:** nama file di Drive tidak diubah. Salinan lokal diberi nama kunci bib.
+**File/Drive berubah:**
+- 11 PDF baru di `docs/literatur/pdf/` (total 18 file);
+- `docs/literatur/VERIFIKASI-SITASI-BAB1.md` (bagian E baru);
+- `DAFTAR-PERIKSA-PUSTAKA.md` (dibuat ulang).
+**Berikutnya:** mahasiswa mengunduh PDF Basiji 2007 (10.1016/j.cll.2007.05.008) dan Lichtman 2005 (10.1038/nmeth817), lalu menyetujui 3 usulan teks Bab I. Setelah itu verifikasi sitasi Bab II.
+
+## 2026-12-08 (lanjutan 4) — Verifikasi sitasi Bab I
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** 25 sitasi Bab I diperiksa:
+- metadata ke Crossref/DataCite;
+- isi ke 7 PDF lokal, abstrak Europe PMC, serta halaman UNAIDS dan Kemenkes.
+
+Hasil: 25/25 metadata benar; isi 21 ✅, 3 📖 (Engelman, Lippeveld, Rey), 1 ⚠️ (Caicedo tidak membahas "sinyal virus"). Laporan → `docs/literatur/VERIFIKASI-SITASI-BAB1.md`.
+Sumber Essig/Shetab mengonfirmasi "nine healthy human donors" dan "memory CD4+ T cells". Bug `pustaka_checklist.py` (`\%`) diperbaiki; daftar periksa kini 69 pustaka.
+**Berikutnya:** mahasiswa menyetujui 3 usulan perbaikan kalimat Bab I, membaca Lippeveld, Rey, dan Engelman, lalu konfirmasi per kunci → pindahkan ke `refs.bib`; lanjut verifikasi Bab II.
+
+## 2026-12-08 (lanjutan 3) — Penilaian naskah dan deck, lalu perbaikan
+**Oleh:** Claude Code (laptop)
+**Dikerjakan (naskah):**
+- IV.1.5: dijelaskan bahwa angka uji permutasi 0,787 dan 0,736 berasal dari algoritma tetap (regresi logistik), bukan dari model utama.
+- IV.2.5 dan V.1: klaim target ROC AUC ≥ 0,80 dilunakkan untuk Model B, karena CI 0,75–0,90 dari 100 sel.
+- Batasan Masalah butir 4 (baru): Essig berasal dari donor sehat, dan Model A berperan sebagai penyaring viabilitas. "Donor sehat" juga disebut di Latar Belakang, Intisari, dan Abstract; kedua abstrak dipangkas agar tetap ≤ 200 kata.
+- Persamaan (2.18) dipecah menjadi dua baris (sebelumnya melewati margin 54 pt).
+- Hasil compile ulang: 110 halaman, diunggah ke Drive `draf-pdf/Draf Skripsi - 2026-12-08.pdf`.
+- Lampiran SIMASTER B4, B11, dan B12 dibuat ulang (Bab V sekarang hlm. 91–94) dan diunggah ke Drive.
+
+**Dikerjakan (deck):** deck OneRoof menjadi 24 slide.
+- 7 slide baru: contoh citra tiga dataset, diagram rantai pembentukan citra, matriks konfusi A/B/C, dan cadangan 1–4 (rumus fitur, aturan ≥ 1 kapsid, Essig, skema validasi).
+- Klaim "ROC AUC ≥ 0,80" di Ringkasan dan Kesimpulan diganti menjadi "0,83–0,96".
+- Diekspor ke `Deck_Sidang_Rahul_OneRoof.pdf` (4,4 MB) dan `Slide_Sidang_Rahul_SIMASTER.pdf` (raster, 1,998 MB). Keduanya ada di Drive `sidang/`.
+
+**Koreksi Kai:** peringatan bahwa penanda bagian di kaki slide keliru ternyata salah. Penandanya sudah benar; teks PDF hanya terbaca dari label pertama.
+**Berikutnya:** mahasiswa mengerjakan judul vs SIMASTER, 13 penanda CEK, 3 paper yang belum dibaca, dan halaman depan; setelah itu compile ulang sebelum 9 Des.
+
+## 2026-12-08 (lanjutan 2) — Deck sidang desain UGM OneRoof di FigCraft → PDF
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** File FigCraft guideline disimpan sebagai salinan baru `D:\rahul\Design Deck PPT UGM\UGM OneRoof - Design Guideline PPT (2026-12-08).figcraft` (file 5 Des tidak ditimpa). Di halaman baru "05 · Deck Sidang Rahul" dibuat 17 slide dari template OneRoof: isi mengikuti deck sidang 15 menit (`docs/sidang/slides/build_deck.js`) + Bab 5. Ditambah Daftar Pustaka (8 rujukan dari `thesis/refs-kandidat.bib`, semua dengan DOI terverifikasi) dan slide Penutup/Tanya Jawab. Diekspor ke `D:\rahul\Design Deck PPT UGM\Deck_Sidang_Rahul_OneRoof.pdf` (17 halaman, 2,47 MB), urutan halaman sudah dicek. Diunggah ke Drive `Project-Skripsi/sidang/` untuk dibuka di iPad.
+**Keputusan:** Isi deck = slide ujian skripsi (asumsi Kai). Deck .pptx lama di `docs/sidang/slides/` tetap ada.
+**Berikutnya:** Mahasiswa meninjau PDF di iPad dan mengirim koreksi. Bila deck ini dipakai untuk lampiran SIMASTER B10, kompres dulu ke ukuran ≤ 2 MB.
+
+## 2026-12-08 (lanjutan) — Catatan SIMASTER B4, B10, B11, B12
+**Oleh:** Claude Code (laptop)
+- **Koreksi pembacaan Kai:** maksud mahasiswa sejak awal **B4 = pembuatan draf Bab 4** (bukan salah ketik), B11 = draf Bab 5, B12 = fiksasi
+  (rencana sesi sebelumnya Bab IV di B11 dan Bab V di B12 diganti). Isian B4 lama (judul, DL → ML, dataset) diarsipkan di HASIL B4.
+- **Dibuat:** `docs/bimbingan/ISIAN-SIMASTER-B4-B10-B11-B12.md` (topik, tanggal, lampiran, catatan siap salin; tanpa tanggapan pembimbing
+  karangan, tambah kalimat tanggapan bila ada balasan WA); `_lampiran-simaster/Draf_Skripsi_Lengkap_Rahul.pdf` (109 hlm, 1,48 MB,
+  gambar 150 dpi; dicek visual hlm 49). B11/B12 BAHAN ditulis ulang (pesan WA 2a Bab IV untuk B4, 2b Bab V untuk B11; B12 naskah utuh).
+- **Drive:** Google Doc baru "Isian SIMASTER B4 B10 B11 B12" (ID di DRIVE-DOCS.md; ditambahkan ke `sync_gdocs.py` bersama Hasil
+  Bimbingan 4); disinkron WO, Hasil B4, Hasil B10, Bahan B11, Bahan B12; PDF ditata: Bab IV → B4, Bab V → B11, lengkap → B12.
+
+---
+
+## 2026-12-08 — Rencana B10–B12 lewat WhatsApp + isian SIMASTER
+**Oleh:** Claude Code (laptop)
+- **Keputusan mahasiswa:** B10 (7 Des) berlangsung lewat WA (slide ujian + naskah); B11 = tinjauan Bab IV (8 Des, WA); B12 = tinjauan
+  Bab V + Intisari/Abstract + fiksasi siap ujian (9 Des pagi, WA). Topik ditulis "tinjauan", bukan "draft pembuatan", karena Bab IV–V
+  sudah selesai; tanggapan pembimbing diisi dari balasan WA yang sebenarnya.
+- **Dibuat:** `B10_2026-12-07/HASIL.md` (isian SIMASTER B10, tanggapan `[ISI]`); `B11_…/BAHAN.md` dan `B12_…/BAHAN.md` (pesan WA siap salin +
+  isian SIMASTER); PDF lampiran ≤ 2 MB di `docs/bimbingan/_lampiran-simaster/`: `Draf_Bab_IV_Rahul.pdf` (24 hlm, 1,14 MB),
+  `Draf_Bab_V_Intisari_Rahul.pdf` (7 hlm, 0,12 MB), dipotong dari `thesis/main.pdf` 5 Des. PDF utuh 2,29 MB > batas SIMASTER 2 MB.
+- **Diperbarui:** WORK-ORDER (WO-22 kirim ✅, WO-23 🔄, ringkasan posisi), JADWAL-UJIAN-2026 (tabel B8–B12 terbaru).
+- **Sinkron Drive:** `sync_gdocs.py --only` (venv scratchpad + markdown; Python sistem tidak punya modul `markdown`): 00 Daftar Work
+  Order, Hasil Bimbingan 10, Bahan Bimbingan 11, Bahan Bimbingan 12 diperbarui di tempat (ID tetap); PDF Bab IV → Drive `B11 - belum
+  dijadwalkan/`, PDF Bab V + Intisari → `B12 - belum dijadwalkan/`. Catatan: client_id bersama rclone akan dihentikan 2026.
+- **Belum:** folder B11/B12 di repo dan Drive belum diganti nama (menunggu bimbingan berlangsung).
+- **Berikutnya:** isi tanggapan B10; kirim pesan B11 hari ini; revisi bila ada masukan → compile ulang → kirim B12 + unggah 9 Des;
+  cek jumlah catatan SIMASTER yang sudah dinilai.
+
+---
+
 ## 2026-12-05 (lanjutan) — Slide sidang (WO-22)
 **Oleh:** Claude Code (laptop)
 - **Referensi** (Drive root: 3 video TikTok + deck UNIQLO TI UI) dianalisis lewat bingkai OpenCV: struktur konsultan (BLUF, satu slide

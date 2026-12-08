@@ -21,7 +21,12 @@ Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **N
 ## Arahan berikutnya & jadwal
 - Bimbingan berikutnya: [ISI NANTI] — bimbingan 5 direncanakan awal November 2026.
 
-## Isian SIMASTER (dicatat 26 Nov 2026, isi asli B4) — salin ke form
+## Isian SIMASTER yang DIPAKAI (keputusan mahasiswa 8 Des 2026): pembuatan draf Bab 4
+> Isian lengkap → `docs/bimbingan/ISIAN-SIMASTER-B4-B10-B11-B12.md` §B4 (topik "Pembuatan draf Bab 4 (Hasil dan Pembahasan)",
+> tanggal 8 Des 2026, lampiran `_lampiran-simaster/Draf_Bab_IV_Rahul.pdf`). Pola sama dengan B1 → draf Bab 1, B2 → draf Bab 2.
+> Pesan WA pengantar Bab IV: `B11_belum-dijadwalkan/BAHAN.md` §2a.
+
+## Arsip: isian SIMASTER lama (26 Nov 2026, isi asli B4) — TIDAK dipakai
 > B4 terjadi sebelum persetujuan judul sehingga belum tercatat. Dicatat untuk memenuhi syarat ≥ 12 catatan (`docs/JADWAL-UJIAN-2026.md`).
 
 | Kolom form | Isi |

@@ -24,6 +24,7 @@ SYNC = [  # (repo markdown, Drive folder, Google Doc title)
     ("docs/materi/SKENARIO-DATASET-B7.md", "", "Skenario Dataset untuk Bimbingan 7"),
     ("docs/literatur/DAFTAR-REFERENSI.md", "/papers", "Daftar Referensi Kandidat"),
     ("docs/literatur/DAFTAR-PERIKSA-PUSTAKA.md", "/papers", "Daftar Periksa Pustaka"),
+    ("docs/literatur/VERIFIKASI-SITASI-BAB1.md", "/papers", "Verifikasi Sitasi Bab I"),
     ("docs/bimbingan/B1_2026-09-02/HASIL.md", "B1 - 2026-09-02", "Hasil Bimbingan 1"),
     ("docs/WORK-ORDER.md", "Work Order", "00 Daftar Work Order"),
     ("docs/work-order/WO-09.md", "Work Order", "WO-09 Fiksasi dataset"),
@@ -50,6 +51,8 @@ SYNC = [  # (repo markdown, Drive folder, Google Doc title)
       for n, d in ((9, "2026-12-04"), (10, "2026-12-07"), (11, "belum-dijadwalkan"), (12, "belum-dijadwalkan"))
       for f, t in (("BAHAN", "Bahan"), ("HASIL", "Hasil"))],
     ("docs/bimbingan/B9_2026-12-04/LATIHAN.md", "B9 - 2026-12-04", "Latihan Tanya-Jawab B9"),
+    ("docs/bimbingan/B4_2026-09-23/HASIL.md", "B4 - 2026-09-23", "Hasil Bimbingan 4"),
+    ("docs/bimbingan/ISIAN-SIMASTER-B4-B10-B11-B12.md", "", "Isian SIMASTER B4 B10 B11 B12"),
 ]
 CSS = ("body{font-family:Arial,sans-serif;font-size:11pt;line-height:1.4}table{border-collapse:collapse}"
        "th,td{border:1px solid #9FB3CF;padding:4px 6px;vertical-align:top}th{background:#E6F0FA}"

@@ -2,7 +2,7 @@
 Mahasiswa: **Rahul Ghulam Hidayatulloh** (23/519760/TK/57266) · Pembimbing: **Nopriadi, S.T., M.Sc.**
 Judul (Simaster, ditetapkan bimbingan 4): *Klasifikasi Kondisi Sel CD4 pada Infeksi HIV Berdasarkan Citra Imaging Flow Cytometry
 Menggunakan Machine Learning*
-Terakhir diperbarui: **2026-12-01**
+Terakhir diperbarui: **2026-12-08**
 
 > Dokumen ini ditunjukkan saat bimbingan: (1) arahan dari setiap bimbingan, (2) status eksekusinya, (3) bukti/keluaran.
 > Diperbarui setiap selesai bimbingan (tambah WO baru) dan setiap ada progres (ubah status & bukti).
@@ -15,8 +15,8 @@ Terakhir diperbarui: **2026-12-01**
 | Indikator | Nilai |
 |---|---|
 | Minggu semester (asumsi mulai 1 Sep 2026) | **Minggu ke-11 dari 16** (panduan: minggu 7–10 = pengambilan data tahap akhir) |
-| Bimbingan formal tercatat | **9** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov, 1 Des, 4 Des) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
-| Jeda sejak bimbingan terakhir | B9 Jumat 4 Des 2026; bimbingan berikutnya: **B10 Senin 7 Des** |
+| Bimbingan formal tercatat | **10** (2 Sep, 4 Sep, 9 Sep, 23 Sep, 6 Nov, 9 Nov, 26 Nov, 1 Des, 4 Des, 7 Des WA) · target rubrik CPMK 2 "Sangat Baik": **> 8** |
+| Jeda sejak bimbingan terakhir | B10 Senin 7 Des 2026 (WhatsApp: slide + naskah); berikutnya: **B11 Selasa 8 Des (draf Bab 5)**, **B12 Rabu 9 Des pagi (fiksasi naskah)**, keduanya lewat WA; B4 dicatat ulang sebagai draf Bab 4 |
 | Ujian (RESMI) | Draf PDF **9 Des** · hardcopy **11 Des** · ujian **21–23 Des 2026** · syarat **≥ 12 catatan SIMASTER dinilai pembimbing** → `docs/JADWAL-UJIAN-2026.md` |
 | Status WO | ✅ 6 · 🔄 13 · ⏳ 0 · ➖ 1 (total 20) |
 
@@ -45,8 +45,8 @@ Terakhir diperbarui: **2026-12-01**
 | WO-19 | B8 · 1 Des | **Rantai pembentukan citra** (objek → optik → sensor → sinyal → rekonstruksi → citra → fitur → ML) per dataset, di naskah & lisan = pembeda Teknik Fisika | ✅ | Naskah II.2.2 (sensor, SNR, Nyquist, TDI) + Tabel 3.2 rantai per dataset (terverifikasi paper + metadata ND2/TIFF) | Kamera & NA heiDATA tidak dilaporkan sumber |
 | WO-20 | B8 · 1 Des | **Alasan keputusan rekayasa** (akurasi, waktu, biaya) ditulis eksplisit di naskah | ✅ | Naskah III.2.7 + Tabel 3.4 (9 keputusan) | Pemilihan algoritma pada data uji diakui di III.2.6 & IV.2.6; perbaikan = keputusan B9 |
 | WO-21 | B9 · 4 Des | **Metrik utama dari rumus yang memuat FN** (FN lebih berbahaya di bidang kesehatan) | ✅ naskah | Sensitivitas = TP/(TP+FN) jadi metrik utama (5 Des): II.2.7 (Pers. metrik baku + perbandingan rumus), III.3, Tujuan 3, IV.1.2/IV.1.4, V.1, Intisari/Abstract; PDF 109 hlm | Mahasiswa wajib bisa menjelaskan dari rumus; konfirmasi di B10 | *Balanced accuracy* + "nilainya paling tinggi" belum diterima |
-| WO-22 | B9 · 4 Des | **Slide presentasi ujian**, dikirim ke pembimbing | ✅ slide (5 Des) · ⏳ kirim | `docs/sidang/slides/` · Google Slides `sidang/Slide Sidang Rahul` | Dibawa di B10 (Senin 7 Des) |
-| WO-23 | B9 · 4 Des | **Kirim draf naskah** ke pembimbing lewat pesan untuk ditinjau isinya | ⏳ | — | — |
+| WO-22 | B9 · 4 Des | **Slide presentasi ujian**, dikirim ke pembimbing | ✅ slide (5 Des) · ✅ kirim (B10 WA, 7 Des) | `docs/sidang/slides/` · Google Slides `sidang/Slide Sidang Rahul` | Tanggapan pembimbing → `B10_2026-12-07/HASIL.md` [ISI] |
+| WO-23 | B9 · 4 Des | **Kirim draf naskah** ke pembimbing lewat pesan untuk ditinjau isinya | 🔄 | B10 (WA 7 Des): slide + draf utuh; B4 (dicatat 8 Des): draf Bab 4; B11: draf Bab 5 + Intisari/Abstract; B12: fiksasi naskah. Isian → `docs/bimbingan/ISIAN-SIMASTER-B4-B10-B11-B12.md`. PDF per bab → `docs/bimbingan/_lampiran-simaster/` | B11 8 Des, B12 9 Des pagi (usulan) |
 
 ## Hasil Bimbingan 8 (1 Des 2026) — rincian: `docs/bimbingan/B8_2026-12-01/HASIL.md`
 1. Setiap **keputusan rekayasa** (akurasi, waktu, biaya) harus dijelaskan alasannya di laporan → WO-20.

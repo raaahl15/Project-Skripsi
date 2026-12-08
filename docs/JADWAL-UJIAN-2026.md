@@ -33,3 +33,19 @@ Waktu ujian: presentasi **15 menit**, tanya jawab **40 menit**, penilaian 5 meni
 | B12 | (usulan Selasa 8 Des) | Pemeriksaan akhir + rencana PPT ujian | belum terjadwal |
 | B4 | 23 Sep | Judul, DL → ML, dataset | isian siap (B4.../HASIL.md), belum dimasukkan |
 Tercatat 5 → setelah 30 Nov **7**, +B4 = **8** → perlu **4 pertemuan baru** (B9–B12) sebelum 9 Des, semuanya harus **disetujui/dinilai pembimbing**.
+
+**Pembaruan 8 Des 2026** (rencana mahasiswa; tabel di atas = usulan lama 28 Nov):
+| Internal | Tanggal | Bentuk | Topik SIMASTER | Status |
+|---|---|---|---|---|
+| B8 | 1 Des | tatap muka | Rantai pembentukan citra, keputusan rekayasa, latih/validasi/uji | berlangsung |
+| B9 | 4 Des | tatap muka | Validasi silang, FP/FN, metrik, persiapan draf & slide | berlangsung |
+| B10 | 7 Des | WhatsApp | Slide ujian + draf naskah lengkap | berlangsung; tanggapan & isian → `B10_2026-12-07/HASIL.md` |
+| B4 | 8 Des (tgl isi) | formalitas | Pembuatan draf Bab 4 (isian lama judul/DL→ML diarsipkan) | isian siap |
+| B11 | 8 Des | WhatsApp | Pembuatan draf Bab 5 + Intisari/Abstract | pesan & isian siap |
+| B12 | 9 Des pagi | WhatsApp | Fiksasi naskah siap ujian | pesan & isian siap |
+
+Isian final B4, B10, B11, B12 → `docs/bimbingan/ISIAN-SIMASTER-B4-B10-B11-B12.md` (Google Doc "Isian SIMASTER B4 B10 B11 B12").
+
+**Perlu dicek mahasiswa di SIMASTER:** jumlah catatan yang sudah tercatat dan sudah dinilai (termasuk B3 dan B4). Jika B10–B12
+menjadikannya < 12, kurangnya harus ditutup sebelum unggah 9 Des. Lampiran SIMASTER ≤ 2 MB: PDF naskah utuh 2,29 MB terlalu besar → pakai
+PDF per bab di `docs/bimbingan/_lampiran-simaster/`.

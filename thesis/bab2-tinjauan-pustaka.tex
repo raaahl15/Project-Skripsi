@@ -254,7 +254,10 @@ Pemilihan metrik ditentukan oleh jenis kesalahan yang paling merugikan pada suat
 
 Metrik baku lain yang sering dilaporkan adalah akurasi, presisi, dan skor F1:
 \begin{equation}\label{eq:metrik-baku}
-\mathrm{Akurasi} = \frac{TP + TN}{TP + TN + FP + FN}, \qquad \mathrm{Presisi} = \frac{TP}{TP + FP}, \qquad F_1 = \frac{2\,TP}{2\,TP + FP + FN}
+\begin{gathered}
+\mathrm{Akurasi} = \frac{TP + TN}{TP + TN + FP + FN}, \\[4pt]
+\mathrm{Presisi} = \frac{TP}{TP + FP}, \qquad F_1 = \frac{2\,TP}{2\,TP + FP + FN}
+\end{gathered}
 \end{equation}
 \noindent Perbandingan rumus ini menunjukkan metrik mana yang langsung mewakili FN. Presisi tidak memuat FN sama sekali, sehingga nilainya tidak berubah walaupun banyak sel positif terlewat. Akurasi memuat FN tetapi bercampur dengan TN, sehingga pada kelas yang timpang FN dapat tertutupi oleh banyaknya TN. Skor F1 memuat FN dan FP dengan bobot yang sama, sehingga kenaikan F1 tidak dapat dipastikan berasal dari berkurangnya FN. Sensitivitas adalah satu-satunya metrik baku yang penyebutnya hanya terdiri atas sel yang benar-benar positif (TP + FN), sehingga setiap tambahan FN pasti menurunkan nilainya dan FP tidak memengaruhinya. Oleh karena itu, bila FN merupakan kesalahan yang paling merugikan, sensitivitas kelas positif adalah metrik yang paling mewakili kebutuhan tersebut, dengan spesifisitas sebagai pendamping agar model yang menyatakan semua sel positif tidak tampak baik.
 

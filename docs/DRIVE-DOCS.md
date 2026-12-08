@@ -6,8 +6,10 @@ Sumber utama = file repo. Google Docs diperbarui **di dokumen yang sama** (ID di
 |---|---|---|---|
 | (bimbingan/) | Dokumentasi Pemrosesan Data dan Fitur | 18Xrslc9hT7uQ3t3o11CWW-eDyty79t8vxuikyFelQuo | docs/PEMROSESAN-DATA.md |
 | (bimbingan/) | Skenario Dataset untuk Bimbingan 7 | 1xE4UPUR7oJqY5tPc3uVql-3meBwaLZ45HPYMVoZe4lE | docs/materi/SKENARIO-DATASET-B7.md |
+| (bimbingan/) | Isian SIMASTER B4 B10 B11 B12 | 1m8P62ilBAEnQFCkI1xDjqqRT4oR4v_0eVRSQ-ar-JKU | docs/bimbingan/ISIAN-SIMASTER-B4-B10-B11-B12.md |
 | (papers/) | Daftar Referensi Kandidat | 1fP4CMgxb40UrSHBbz04Xx9fM9cqt634F7mGsW4HhWgk | docs/literatur/DAFTAR-REFERENSI.md (+ salinan `refs-kandidat.bib`) |
 | (papers/) | Daftar Periksa Pustaka | 1a4pBC2ygc6iF9W5ZIUs4jpG2Qp5SqtFmCCrthgKsCiI | docs/literatur/DAFTAR-PERIKSA-PUSTAKA.md (dibuat `scripts/pustaka_checklist.py`) |
+| (papers/) | Verifikasi Sitasi Bab I | 1KBMExxI8mYfh4zEArmIYUA6IdcPpBmAfM0XXaZnqFOw | docs/literatur/VERIFIKASI-SITASI-BAB1.md |
 | 00 Template | Template Bahan Bimbingan | 1l-DeETcolVgHYj-Ruk-RkTuFK2nKG3G4ZPKYPC0LfUU | docs/bimbingan/TEMPLATE-BAHAN.md |
 | 00 Template | Template Hasil Bimbingan | 1M9pjUolcbrzZhXXCPJq9G-A-rFfR6mvkGi24NtbFUs8 | docs/bimbingan/TEMPLATE-HASIL.md |
 | 00 Template | Template Work Order | 1Q1N4HI7LU4--JmdgKOsKufvOA98RN9AktYBu6ctgTUw | docs/work-order/TEMPLATE-WO.md |

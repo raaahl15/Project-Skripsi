@@ -74,7 +74,9 @@ def main():
             else:
                 b = ROMAN[int(fn[3]) - 1]
                 loc = b + (f".{sec}" if sec else "") + (f".{sub}" if sub else "")
-            code, _, comment = line.partition("%")
+            # A comment starts at the first % that is not escaped as \% (e.g. "63\%" is text, not a comment).
+            cm = re.search(r"(?<!\\)%", line)
+            code, comment = (line[:cm.start()], line[cm.start() + 1:]) if cm else (line, "")
             if "CEK" in comment:
                 note = re.sub(r"^\s*\(mahasiswa[^)]*\)\s*:?\s*", "", comment.split("CEK", 1)[1])
                 ceks.append((loc, f"{fn}:{n}", clean(note)))
