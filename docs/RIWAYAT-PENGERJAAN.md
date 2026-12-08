@@ -15,6 +15,37 @@
 
 ---
 
+## 2026-12-09 — Revisi deck sidang FigCraft: lebih lengkap dan padat, foto di sampul
+**Oleh:** Claude Code (laptop)
+**Diminta:** pengguna mengirim foto. Menurut pengguna deck kurang lengkap dan isi tiap slide masih sedikit; acuannya deck Uniqlo di Drive `Design Deck PPT UGM`, isinya mengikuti draf naskah final.
+**Dikerjakan (file kerja `UGM OneRoof - Design Guideline PPT (2026-12-09).figcraft`; salinan 12-08 tidak diubah):**
+- Sampul: foto pengguna dalam bingkai emas di kanan, nama di bawahnya; panel identitas dipersempit. Foto disimpan di dalam file deck, **tidak** masuk repo.
+- 12 slide baru, semua angka dari naskah:
+  - Latar Belakang (KPI UNAIDS/Kemenkes, praktik saat ini, celah).
+  - Rumusan Masalah + 8 Batasan.
+  - Praproses per dataset (termasuk temuan 8.325/480 titik palsu).
+  - Model & hiperparameter (prosedur 6 langkah, versi pustaka, seed).
+  - Data hasil ekstraksi (Tabel IV.1 dan IV.2).
+  - Model A rinci (Tabel IV.4 dan kelompok fitur).
+  - Model B rinci (Tabel IV.5 dan IV.6, median kapsid).
+  - Model C rinci (Tabel IV.8 dan IV.9).
+  - Perbandingan algoritma (Tabel IV.3 dan IV.7).
+  - Validasi & ketahanan (Tabel IV.10 dan IV.11).
+  - Keterbatasan (8).
+  - Saran (7).
+  - Setiap slide punya Key Takeaway dan baris sumber.
+- Daftar Pustaka: dari 8 rujukan menjadi 29 rujukan yang dipakai di deck, dengan nomor yang sama seperti naskah (dibuat dari `main.bbl`).
+- Perbaikan lain: label bar di slide Tafsiran terpotong; urutan, nama, dan nomor halaman ke-36 slide disusun ulang.
+- Cara kerja: perintah dibuat oleh `docs/sidang/figcraft/gen_deck.py` dan dijalankan headless dengan `figcraft-cli run`, lalu file dimuat ulang di aplikasi.
+**Hasil:**
+- `Deck_Sidang_Rahul_OneRoof.pdf`: 36 slide, 5,7 MB. Versi lama disimpan sebagai `... (v1, 24 slide).pdf`.
+- `Slide_Sidang_Rahul_SIMASTER.pdf`: raster, 1,90 MB.
+- Keduanya diunggah ke Drive `Project-Skripsi/sidang/` dengan menimpa versi lama.
+**Belum:** slide Cadangan 2–4 masih berupa teks biasa (sengaja, karena hanya slide cadangan). Slide Penutup belum diberi foto.
+**Berikutnya:** pengguna memeriksa deck; unggah slide ke SIMASTER sebelum 9 Des.
+
+---
+
 ## 2026-12-09 — Merapikan tata letak draf PDF (permintaan pengguna)
 **Oleh:** Claude Code (laptop)
 **Diminta:** (1) nama di tanda tangan pernyataan bebas plagiasi terpotong ("HIDAYATU-/LLOH"), blok ttd digeser ke kiri; (2) Intisari dan Abstract masing-masing satu halaman; (3) rapikan bagian lain.
