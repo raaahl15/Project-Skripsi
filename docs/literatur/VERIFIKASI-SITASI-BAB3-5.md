@@ -61,4 +61,5 @@ Catatan: makalah Lu dkk. tidak menyebut merek kamera, jadi identitas kamera Flas
 ## E. Catatan lain
 
 - `refs-kandidat.bib` tinggal 2 entri: `ljosa2012bbbc` dan `boland2001patterns`. Keduanya **tidak disitasi di bab mana pun**, jadi tidak muncul di daftar pustaka. Keduanya dapat dihapus saat `refs-kandidat.bib` ditutup sebelum penyerahan akhir.
+- Jumlah pustaka seluruh naskah turun dari 67 ke **65** pada 8 Des (Chandrasekaran 2021 dan Cox 1958 dihapus karena mubazir; lihat `VERIFIKASI-SITASI-BAB2.md` bagian L). Bab III–V tidak terpengaruh.
 - Bab V dan Lampiran A tidak memuat sitasi; keduanya merangkum hasil dan definisi fitur yang rumusnya sudah disitasi di Bab II.

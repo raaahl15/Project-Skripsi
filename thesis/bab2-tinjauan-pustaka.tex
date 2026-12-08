@@ -18,7 +18,7 @@ Galat prediksinya enam kali lebih kecil daripada pendekatan \textit{boosting} ya
 
 Shetab Boushehri dkk. \cite{shetab2023scifai} mengembangkan scifAI, kerangka terbuka untuk praproses, rekayasa fitur, dan \textit{machine learning} yang dapat dijelaskan (\textit{explainable}) pada data IFC. Kerangka tersebut diuji pada dataset sinaps imunologis sel T berisi lebih dari 2,8 juta citra, yaitu dataset Essig yang juga dipakai dalam skripsi ini \cite{essig2022dataset}. Sasaran penelitian tersebut adalah sinaps imunologis dan respons terhadap antibodi, bukan kondisi sel pada infeksi HIV.
 
-Pendekatan serupa juga dipakai untuk mengklasifikasi jenis sel darah putih tanpa pewarna \cite{lippeveld2020wbc}. Secara umum, alur analisis sel berbasis citra terdiri atas segmentasi, ekstraksi fitur, normalisasi, dan penanganan efek \textit{batch} sebelum klasifikasi \cite{caicedo2017profiling,chandrasekaran2021profiling}. Seluruh penelitian dalam kelompok ini menunjukkan bahwa fitur citra yang terukur dapat membedakan keadaan sel, tetapi belum ada yang menerapkannya pada kondisi sel T CD4 dalam infeksi HIV.
+Pendekatan serupa juga dipakai untuk mengklasifikasi jenis sel darah putih tanpa pewarna \cite{lippeveld2020wbc}. Secara umum, alur analisis sel berbasis citra terdiri atas segmentasi, ekstraksi fitur, normalisasi, dan penanganan efek \textit{batch} sebelum klasifikasi \cite{caicedo2017profiling}. Seluruh penelitian dalam kelompok ini menunjukkan bahwa fitur citra yang terukur dapat membedakan keadaan sel, tetapi belum ada yang menerapkannya pada kondisi sel T CD4 dalam infeksi HIV.
 
 \subsection{Analisis Citra dalam Riset HIV}\label{analisis-citra-dalam-riset-hiv}
 
@@ -194,7 +194,7 @@ Kemiringan dan rasio intensitas akhir terhadap awal dapat ditafsirkan dengan mod
 
 Klasifikasi terawasi adalah proses mempelajari fungsi $f$ yang memetakan vektor fitur $\mathbf{x}$ ke label kelas $y$ dari sekumpulan contoh berlabel. Sebelum dipakai, setiap fitur distandardisasi menjadi $z = (x - \mu)/\sigma$, dengan $\mu$ dan $\sigma$ dihitung hanya dari data latih. Model yang terlalu sederhana memiliki bias tinggi, sedangkan model yang terlalu rumit memiliki varians tinggi dan cenderung menghafal data latih \cite{hastie2009elements,james2013islr}. Penelitian ini memakai \textit{machine learning} klasik atas fitur yang dirumuskan secara eksplisit, bukan \textit{deep learning}, agar setiap keputusan model dapat dikaitkan dengan besaran fisis citra dan karena jumlah sel berlabel terbatas.
 
-Regresi logistik memodelkan peluang sebuah sel termasuk kelas positif sebagai fungsi sigmoid dari kombinasi linear fitur \cite{cox1958logistic,hastie2009elements}:
+Regresi logistik memodelkan peluang sebuah sel termasuk kelas positif sebagai fungsi sigmoid dari kombinasi linear fitur \cite{hastie2009elements}:
 
 \begin{equation}\label{eq:II-10}
 p(y=1 \mid \mathbf{x}) = \frac{1}{1 + \exp\left[-(\beta_0 + \boldsymbol{\beta}^{\mathsf{T}}\mathbf{x})\right]}

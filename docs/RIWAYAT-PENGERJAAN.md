@@ -15,6 +15,16 @@
 
 ---
 
+## 2026-12-08 (lanjutan 21) — Pangkas 2 sitasi mubazir: 67 → 65
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Analisis pemakaian 67 kunci (jumlah sitasi, bab, co-sitasi). Dihapus `chandrasekaran2021profiling` (klaim alur analisis citra tetap ditopang caicedo2017profiling) dan `cox1958logistic` (rumus regresi logistik tetap ditopang hastie2009elements) — keduanya dipakai sekali dan selalu berdampingan, jadi tidak ada kalimat yang diubah. PDF dipindah ke pdf/dihapus/ dan dihapus dari Drive. Kompilasi 110 hlm, 65 bibitem.
+**Keputusan:** pengguna memilih target 65. Tidak diambil: basiji (makalah asal ImageStream) dan 4 kandidat Tingkat 2 (carpenter, cummins, doan2018, jaqaman) yang butuh sunting kalimat. Target 50 tidak disarankan karena harus memotong tabel penelitian terdahulu (argumen kebaruan) atau atribusi metode.
+**Status:** **65 pustaka, 65 lolos, 0 `% CEK`.** Pustaka >20 th turun 11 → 10. PDF 48 lokal.
+**File/Drive berubah:** thesis/bab2-tinjauan-pustaka.tex, refs.bib, main.pdf, docs/literatur/{VERIFIKASI-SITASI-BAB2 (bagian L),VERIFIKASI-SITASI-BAB3-5,DAFTAR-REFERENSI,DAFTAR-PERIKSA-PUSTAKA}.md, Drive papers/ + draf-pdf/.
+**Berikutnya:** push GitHub (2 commit menunggu); tutup refs-kandidat.bib sebelum penyerahan.
+
+---
+
 ## 2026-12-08 (lanjutan 20) — Verifikasi sitasi Bab III–V selesai; naskah 67/67 lolos, 0 CEK
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** Verifikasi 18 kunci Bab III–V + lampiran. Baru: `pedregosa2011sklearn` (PDF JMLR diunduh, metadata cocok) dan `hamamatsu2026flash4` (laman resmi: sel sensor 6,5 µm, 2048², 13,312 mm — konsisten aritmetika). Klaim baru pada kunci lama dicek ke PDF: Shetab hlm 10 (memori CD4 + Mark II + 60×), Ananth hlm 5 (EFV blok transkripsi balik tanpa mengubah impor inti; Figures 3B/S3B), Lu hlm 3 (TNF-α kontrol positif, alsterpaullone/CDK2 kontrol negatif), Roberts hlm 2–3 (non-independensi hold-out), Varma hlm 1 (nested CV), Breiman hlm 19 + Altmann hlm 1 (kepentingan permutasi). 4 CEK terakhir ditutup: angka Cohen's d dicocokkan ke `results/b6/B_effect_size_bf.csv` dan Gambar IV-3 diperiksa; pembanding AUC Lu dibatalkan karena Lu tidak melaporkan AUC. Dokumen baru `docs/literatur/VERIFIKASI-SITASI-BAB3-5.md` + masuk sync_gdocs.

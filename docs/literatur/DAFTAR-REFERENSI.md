@@ -3,9 +3,9 @@
 > **Status per 8 Des 2026.** Pustaka yang **lolos verifikasi** (isi dicocokkan ke PDF/abstrak/web, bukti per halaman di `docs/literatur/VERIFIKASI-SITASI-BAB<n>.md`) sudah dipindah dari `thesis/refs-kandidat.bib` ke `thesis/refs.bib`.
 > PDF disimpan dengan nama `<kunci>.pdf` di laptop (`docs/literatur/pdf/`) dan di Drive `Project-Skripsi/papers/pdf-bab<n>/`. Satu folder per bab berisi semua PDF yang dipakai bab itu.
 > - **Bab I:** 20 sitasi, 20 lolos.
-> - **Bab II:** 63 sitasi (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015), **63 lolos** (seluruhnya). PDF: 49/63; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960) tetapi isinya sudah terverifikasi dan ketiganya tetap dipakai.
-> - **Bab III–V + lampiran:** 18 sitasi, 18 lolos. Hanya 2 yang baru (`pedregosa2011sklearn`, `hamamatsu2026flash4`); sisanya sudah dipakai di Bab I/II tetapi klaim barunya diperiksa ulang. Bukti di `VERIFIKASI-SITASI-BAB3-5.md`.
-> - **Seluruh naskah: 67 pustaka** (sama dengan jumlah entri daftar pustaka di PDF), **67 lolos**, dan **0 komentar `% CEK`** tersisa.
+> - **Bab II:** 61 sitasi, 61 lolos. PDF: 47/61; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960), isinya sudah terverifikasi.
+> - **Bab III-V + lampiran:** 18 sitasi, 18 lolos (2 baru: pedregosa2011sklearn, hamamatsu2026flash4). Bukti di `VERIFIKASI-SITASI-BAB3-5.md`.
+> - **Seluruh naskah: 65 pustaka** (sama dengan jumlah entri daftar pustaka di PDF), **65 lolos**, **0 komentar `% CEK`**. Chandrasekaran 2021 dan Cox 1958 dihapus 8 Des karena mubazir.
 > 
 > Bagian "Kelompok 1–5" di bawah adalah daftar kandidat awal (28 Nov). Kolom "Dibaca" di sana tidak lagi dipakai; status terkini ada di ceklis per bab.
 
@@ -36,7 +36,7 @@ Urutan mengikuti kemunculan di `thesis/bab1-pendahuluan.tex`. Status verifikasi:
 | 19 | `lu2022dataset` | Lu dkk. (2022) | dataset | [10.13012/B2IDB-8103861_V1](https://doi.org/10.13012/B2IDB-8103861_V1) | Dataset | ✅ | ✅ |
 | 20 | `essig2022dataset` | Essig dkk. (2022) | dataset | [10.5061/dryad.ht76hdrk7](https://doi.org/10.5061/dryad.ht76hdrk7) | Dataset | ✅ | ✅ |
 
-## Ceklis Cepat Referensi Bab II (63 sitasi)
+## Ceklis Cepat Referensi Bab II (61 sitasi)
 
 Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifikasi: lihat `docs/literatur/VERIFIKASI-SITASI-BAB2.md` (✅ didukung sumber · 📘 makalah asal metode/buku ajar · 📖 perlu dibaca · ⚠️ perlu diubah). Kolom "Lolos" = sudah dipindah ke `refs.bib`.
 
@@ -50,71 +50,69 @@ Urutan mengikuti kemunculan di `thesis/bab2-tinjauan-pustaka.tex`. Status verifi
 | 6 | `essig2022dataset` | Essig dkk. (2022) | dataset | [10.5061/dryad.ht76hdrk7](https://doi.org/10.5061/dryad.ht76hdrk7) | Dataset | ✅ | ✅ |
 | 7 | `lippeveld2020wbc` | Lippeveld dkk. (2020) | artikel | [10.1002/cyto.a.23920](https://doi.org/10.1002/cyto.a.23920) | ✅ `pdf-bab2/` | ✅ | ✅ |
 | 8 | `caicedo2017profiling` | Caicedo dkk. (2017) | artikel | [10.1038/nmeth.4397](https://doi.org/10.1038/nmeth.4397) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 9 | `chandrasekaran2021profiling` | Chandrasekaran dkk. (2021) | artikel | [10.1038/s41573-020-00117-w](https://doi.org/10.1038/s41573-020-00117-w) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 10 | `elfimov2025ifchiv` | Elfimov dkk. (2025) | artikel | [10.3390/mps8010014](https://doi.org/10.3390/mps8010014) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
-| 11 | `shao2024hivtarget` | Shao dkk. (2024) | artikel | [10.1038/s41598-024-52613-3](https://doi.org/10.1038/s41598-024-52613-3) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 12 | `rey2021temnet` | Rey dkk. (2021) | artikel | [10.1016/j.csbj.2021.10.001](https://doi.org/10.1016/j.csbj.2021.10.001) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 13 | `ananth2024spatial` | Ananth dkk. (2024) | artikel | [10.1016/j.celrep.2024.113941](https://doi.org/10.1016/j.celrep.2024.113941) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 14 | `ananth2024dataset` | Ananth (2024) | dataset | [10.11588/DATA/MUXYRY](https://doi.org/10.11588/DATA/MUXYRY) | Dataset | ✅ | ✅ |
-| 15 | `lu2021latency` | Lu dkk. (2021) | artikel | [10.1073/pnas.2012191118](https://doi.org/10.1073/pnas.2012191118) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 16 | `lu2022dataset` | Lu dkk. (2022) | dataset | [10.13012/B2IDB-8103861_V1](https://doi.org/10.13012/B2IDB-8103861_V1) | Dataset | ✅ | ✅ |
-| 17 | `kapoor2023leakage` | Kapoor & Narayanan (2023) | artikel | [10.1016/j.patter.2023.100804](https://doi.org/10.1016/j.patter.2023.100804) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 18 | `roberts2017cv` | Roberts dkk. (2017) | artikel | [10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 19 | `deeks2015hiv` | Deeks dkk. (2015) | artikel | [10.1038/nrdp.2015.35](https://doi.org/10.1038/nrdp.2015.35) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 20 | `engelman2012structural` | Engelman & Cherepanov (2012) | artikel | [10.1038/nrmicro2747](https://doi.org/10.1038/nrmicro2747) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 21 | `briggs2006core` | Briggs dkk. (2006) | artikel | [10.1016/j.str.2005.09.010](https://doi.org/10.1016/j.str.2005.09.010) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 22 | `siliciano2011latency` | Siliciano & Greene (2011) | artikel | [10.1101/cshperspect.a007096](https://doi.org/10.1101/cshperspect.a007096) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 23 | `razooky2015latency` | Razooky dkk. (2015) | artikel | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 24 | `doitsh2014pyroptosis` | Doitsh dkk. (2014) | artikel | [10.1038/nature12940](https://doi.org/10.1038/nature12940) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 25 | `cummins2010apoptosis` | Cummins & Badley (2010) | artikel | [10.1038/cddis.2010.77](https://doi.org/10.1038/cddis.2010.77) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 26 | `elmore2007apoptosis` | Elmore (2007) | artikel | [10.1080/01926230701320337](https://doi.org/10.1080/01926230701320337) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 27 | `kroemer2009classification` | Kroemer dkk. (2009) | artikel | [10.1038/cdd.2008.150](https://doi.org/10.1038/cdd.2008.150) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 28 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | Belum | ✅ | ✅ |
-| 29 | `murphy2012microscopy` | Murphy & Davidson (2012) | buku | [10.1002/9781118382905](https://doi.org/10.1002/9781118382905) | Buku | 📘 | ✅ |
-| 30 | `pawley2006handbook` | Pawley (ed.) (2006) | buku | [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2) | Buku | 📘 | ✅ |
-| 31 | `waters2009accuracy` | Waters (2009) | artikel | [10.1083/jcb.200903097](https://doi.org/10.1083/jcb.200903097) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 32 | `basiji2007ifc` | Basiji dkk. (2007) | artikel | [10.1016/j.cll.2007.05.008](https://doi.org/10.1016/j.cll.2007.05.008) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 33 | `barteneva2012ifc` | Barteneva dkk. (2012) | artikel | [10.1369/0022155412453052](https://doi.org/10.1369/0022155412453052) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 34 | `doan2018ifc` | Doan dkk. (2018) | artikel | [10.1016/j.tibtech.2017.12.008](https://doi.org/10.1016/j.tibtech.2017.12.008) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 35 | `cytek2026imagestream` | Cytek Biosciences (2026) | web | https://www.cytekbio.com/pages/imagestream | Web | ✅ | ✅ |
-| 36 | `meijering2012segmentation` | Meijering (2012) | artikel | [10.1109/msp.2012.2204190](https://doi.org/10.1109/msp.2012.2204190) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
-| 37 | `otsu1979threshold` | Otsu (1979) | artikel | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | Belum | 📘 | ✅ |
-| 38 | `vincent1991watershed` | Vincent & Soille (1991) | artikel | [10.1109/34.87344](https://doi.org/10.1109/34.87344) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 39 | `lindeberg1998scale` | Lindeberg (1998) | artikel | [10.1023/a:1008045108935](https://doi.org/10.1023/a:1008045108935) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 40 | `smal2010spot` | Smal dkk. (2010) | artikel | [10.1109/tmi.2009.2025127](https://doi.org/10.1109/tmi.2009.2025127) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 41 | `jaqaman2008tracking` | Jaqaman dkk. (2008) | artikel | [10.1038/nmeth.1237](https://doi.org/10.1038/nmeth.1237) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 42 | `carpenter2006cellprofiler` | Carpenter dkk. (2006) | artikel | [10.1186/gb-2006-7-10-r100](https://doi.org/10.1186/gb-2006-7-10-r100) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 43 | `vanderwalt2014skimage` | van der Walt dkk. (2014) | artikel | [10.7717/peerj.453](https://doi.org/10.7717/peerj.453) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 44 | `pincus2007shape` | Pincus & Theriot (2007) | artikel | [10.1111/j.1365-2818.2007.01799.x](https://doi.org/10.1111/j.1365-2818.2007.01799.x) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 45 | `haralick1973textural` | Haralick dkk. (1973) | artikel | [10.1109/tsmc.1973.4309314](https://doi.org/10.1109/tsmc.1973.4309314) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 46 | `alon2019systems` | Alon (2019) | buku | [10.1201/9780429283321](https://doi.org/10.1201/9780429283321) | Buku | 📘 | ✅ |
-| 47 | `hastie2009elements` | Hastie dkk. (2009) | buku | [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7) | Buku | 📘 | ✅ |
-| 48 | `james2013islr` | James dkk. (2013) | buku | [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7) | Buku | 📘 | ✅ |
-| 49 | `cox1958logistic` | Cox (1958) | artikel | [10.1111/j.2517-6161.1958.tb00292.x](https://doi.org/10.1111/j.2517-6161.1958.tb00292.x) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 50 | `breiman2001rf` | Breiman (2001) | artikel | [10.1023/a:1010933404324](https://doi.org/10.1023/a:1010933404324) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 51 | `cortes1995svm` | Cortes & Vapnik (1995) | artikel | [10.1007/bf00994018](https://doi.org/10.1007/bf00994018) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 52 | `altmann2010permutation` | Altmann dkk. (2010) | artikel | [10.1093/bioinformatics/btq134](https://doi.org/10.1093/bioinformatics/btq134) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 53 | `varma2006bias` | Varma & Simon (2006) | artikel | [10.1186/1471-2105-7-91](https://doi.org/10.1186/1471-2105-7-91) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 54 | `leek2010batch` | Leek dkk. (2010) | artikel | [10.1038/nrg2825](https://doi.org/10.1038/nrg2825) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 55 | `efron1993bootstrap` | Efron & Tibshirani (1993) | buku | [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9) | Buku | 📘 | ✅ |
-| 56 | `altman1994sensitivity` | Altman & Bland (1994) | artikel | [10.1136/bmj.308.6943.1552](https://doi.org/10.1136/bmj.308.6943.1552) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
-| 57 | `brodersen2010balanced` | Brodersen dkk. (2010) | artikel | [10.1109/icpr.2010.764](https://doi.org/10.1109/icpr.2010.764) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
-| 58 | `chicco2020mcc` | Chicco & Jurman (2020) | artikel | [10.1186/s12864-019-6413-7](https://doi.org/10.1186/s12864-019-6413-7) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 59 | `gorodkin2004mcc` | Gorodkin (2004) | artikel | [10.1016/j.compbiolchem.2004.09.006](https://doi.org/10.1016/j.compbiolchem.2004.09.006) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 60 | `fawcett2006roc` | Fawcett (2006) | artikel | [10.1016/j.patrec.2005.10.010](https://doi.org/10.1016/j.patrec.2005.10.010) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
-| 61 | `saito2015prc` | Saito & Rehmsmeier (2015) | artikel | [10.1371/journal.pone.0118432](https://doi.org/10.1371/journal.pone.0118432) | ✅ `pdf-bab2/` | ✅ | ✅ |
-| 62 | `cohen1960kappa` | Cohen (1960) | artikel | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | Belum | 📘 | ✅ |
-| 63 | `cohen2013power` | Cohen (2013) | buku | [10.4324/9780203771587](https://doi.org/10.4324/9780203771587) | Buku | 📘 | ✅ |
+| 9 | `elfimov2025ifchiv` | Elfimov dkk. (2025) | artikel | [10.3390/mps8010014](https://doi.org/10.3390/mps8010014) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
+| 10 | `shao2024hivtarget` | Shao dkk. (2024) | artikel | [10.1038/s41598-024-52613-3](https://doi.org/10.1038/s41598-024-52613-3) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 11 | `rey2021temnet` | Rey dkk. (2021) | artikel | [10.1016/j.csbj.2021.10.001](https://doi.org/10.1016/j.csbj.2021.10.001) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 12 | `ananth2024spatial` | Ananth dkk. (2024) | artikel | [10.1016/j.celrep.2024.113941](https://doi.org/10.1016/j.celrep.2024.113941) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 13 | `ananth2024dataset` | Ananth (2024) | dataset | [10.11588/DATA/MUXYRY](https://doi.org/10.11588/DATA/MUXYRY) | Dataset | ✅ | ✅ |
+| 14 | `lu2021latency` | Lu dkk. (2021) | artikel | [10.1073/pnas.2012191118](https://doi.org/10.1073/pnas.2012191118) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 15 | `lu2022dataset` | Lu dkk. (2022) | dataset | [10.13012/B2IDB-8103861_V1](https://doi.org/10.13012/B2IDB-8103861_V1) | Dataset | ✅ | ✅ |
+| 16 | `kapoor2023leakage` | Kapoor & Narayanan (2023) | artikel | [10.1016/j.patter.2023.100804](https://doi.org/10.1016/j.patter.2023.100804) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 17 | `roberts2017cv` | Roberts dkk. (2017) | artikel | [10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 18 | `deeks2015hiv` | Deeks dkk. (2015) | artikel | [10.1038/nrdp.2015.35](https://doi.org/10.1038/nrdp.2015.35) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 19 | `engelman2012structural` | Engelman & Cherepanov (2012) | artikel | [10.1038/nrmicro2747](https://doi.org/10.1038/nrmicro2747) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 20 | `briggs2006core` | Briggs dkk. (2006) | artikel | [10.1016/j.str.2005.09.010](https://doi.org/10.1016/j.str.2005.09.010) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 21 | `siliciano2011latency` | Siliciano & Greene (2011) | artikel | [10.1101/cshperspect.a007096](https://doi.org/10.1101/cshperspect.a007096) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 22 | `razooky2015latency` | Razooky dkk. (2015) | artikel | [10.1016/j.cell.2015.02.009](https://doi.org/10.1016/j.cell.2015.02.009) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 23 | `doitsh2014pyroptosis` | Doitsh dkk. (2014) | artikel | [10.1038/nature12940](https://doi.org/10.1038/nature12940) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 24 | `cummins2010apoptosis` | Cummins & Badley (2010) | artikel | [10.1038/cddis.2010.77](https://doi.org/10.1038/cddis.2010.77) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 25 | `elmore2007apoptosis` | Elmore (2007) | artikel | [10.1080/01926230701320337](https://doi.org/10.1080/01926230701320337) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 26 | `kroemer2009classification` | Kroemer dkk. (2009) | artikel | [10.1038/cdd.2008.150](https://doi.org/10.1038/cdd.2008.150) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 27 | `dechat2008lamins` | Dechat dkk. (2008) | artikel | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | Belum | ✅ | ✅ |
+| 28 | `murphy2012microscopy` | Murphy & Davidson (2012) | buku | [10.1002/9781118382905](https://doi.org/10.1002/9781118382905) | Buku | 📘 | ✅ |
+| 29 | `pawley2006handbook` | Pawley (ed.) (2006) | buku | [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2) | Buku | 📘 | ✅ |
+| 30 | `waters2009accuracy` | Waters (2009) | artikel | [10.1083/jcb.200903097](https://doi.org/10.1083/jcb.200903097) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 31 | `basiji2007ifc` | Basiji dkk. (2007) | artikel | [10.1016/j.cll.2007.05.008](https://doi.org/10.1016/j.cll.2007.05.008) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 32 | `barteneva2012ifc` | Barteneva dkk. (2012) | artikel | [10.1369/0022155412453052](https://doi.org/10.1369/0022155412453052) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 33 | `doan2018ifc` | Doan dkk. (2018) | artikel | [10.1016/j.tibtech.2017.12.008](https://doi.org/10.1016/j.tibtech.2017.12.008) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 34 | `cytek2026imagestream` | Cytek Biosciences (2026) | web | https://www.cytekbio.com/pages/imagestream | Web | ✅ | ✅ |
+| 35 | `meijering2012segmentation` | Meijering (2012) | artikel | [10.1109/msp.2012.2204190](https://doi.org/10.1109/msp.2012.2204190) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
+| 36 | `otsu1979threshold` | Otsu (1979) | artikel | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | Belum | 📘 | ✅ |
+| 37 | `vincent1991watershed` | Vincent & Soille (1991) | artikel | [10.1109/34.87344](https://doi.org/10.1109/34.87344) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 38 | `lindeberg1998scale` | Lindeberg (1998) | artikel | [10.1023/a:1008045108935](https://doi.org/10.1023/a:1008045108935) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 39 | `smal2010spot` | Smal dkk. (2010) | artikel | [10.1109/tmi.2009.2025127](https://doi.org/10.1109/tmi.2009.2025127) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 40 | `jaqaman2008tracking` | Jaqaman dkk. (2008) | artikel | [10.1038/nmeth.1237](https://doi.org/10.1038/nmeth.1237) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 41 | `carpenter2006cellprofiler` | Carpenter dkk. (2006) | artikel | [10.1186/gb-2006-7-10-r100](https://doi.org/10.1186/gb-2006-7-10-r100) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 42 | `vanderwalt2014skimage` | van der Walt dkk. (2014) | artikel | [10.7717/peerj.453](https://doi.org/10.7717/peerj.453) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 43 | `pincus2007shape` | Pincus & Theriot (2007) | artikel | [10.1111/j.1365-2818.2007.01799.x](https://doi.org/10.1111/j.1365-2818.2007.01799.x) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 44 | `haralick1973textural` | Haralick dkk. (1973) | artikel | [10.1109/tsmc.1973.4309314](https://doi.org/10.1109/tsmc.1973.4309314) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 45 | `alon2019systems` | Alon (2019) | buku | [10.1201/9780429283321](https://doi.org/10.1201/9780429283321) | Buku | 📘 | ✅ |
+| 46 | `hastie2009elements` | Hastie dkk. (2009) | buku | [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7) | Buku | 📘 | ✅ |
+| 47 | `james2013islr` | James dkk. (2013) | buku | [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7) | Buku | 📘 | ✅ |
+| 48 | `breiman2001rf` | Breiman (2001) | artikel | [10.1023/a:1010933404324](https://doi.org/10.1023/a:1010933404324) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 49 | `cortes1995svm` | Cortes & Vapnik (1995) | artikel | [10.1007/bf00994018](https://doi.org/10.1007/bf00994018) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 50 | `altmann2010permutation` | Altmann dkk. (2010) | artikel | [10.1093/bioinformatics/btq134](https://doi.org/10.1093/bioinformatics/btq134) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 51 | `varma2006bias` | Varma & Simon (2006) | artikel | [10.1186/1471-2105-7-91](https://doi.org/10.1186/1471-2105-7-91) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 52 | `leek2010batch` | Leek dkk. (2010) | artikel | [10.1038/nrg2825](https://doi.org/10.1038/nrg2825) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 53 | `efron1993bootstrap` | Efron & Tibshirani (1993) | buku | [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9) | Buku | 📘 | ✅ |
+| 54 | `altman1994sensitivity` | Altman & Bland (1994) | artikel | [10.1136/bmj.308.6943.1552](https://doi.org/10.1136/bmj.308.6943.1552) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
+| 55 | `brodersen2010balanced` | Brodersen dkk. (2010) | artikel | [10.1109/icpr.2010.764](https://doi.org/10.1109/icpr.2010.764) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
+| 56 | `chicco2020mcc` | Chicco & Jurman (2020) | artikel | [10.1186/s12864-019-6413-7](https://doi.org/10.1186/s12864-019-6413-7) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 57 | `gorodkin2004mcc` | Gorodkin (2004) | artikel | [10.1016/j.compbiolchem.2004.09.006](https://doi.org/10.1016/j.compbiolchem.2004.09.006) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 58 | `fawcett2006roc` | Fawcett (2006) | artikel | [10.1016/j.patrec.2005.10.010](https://doi.org/10.1016/j.patrec.2005.10.010) | ✅ `pdf-bab2/` | ✅ (diperbaiki 8 Des) | ✅ |
+| 59 | `saito2015prc` | Saito & Rehmsmeier (2015) | artikel | [10.1371/journal.pone.0118432](https://doi.org/10.1371/journal.pone.0118432) | ✅ `pdf-bab2/` | ✅ | ✅ |
+| 60 | `cohen1960kappa` | Cohen (1960) | artikel | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | Belum | 📘 | ✅ |
+| 61 | `cohen2013power` | Cohen (2013) | buku | [10.4324/9780203771587](https://doi.org/10.4324/9780203771587) | Buku | 📘 | ✅ |
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**3 artikel.** Dechat gratis di PMC (kolom "Gratis"); Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai**: Otsu dan kappa Cohen dilaporkan sebagai hasil di Bab IV, dan Dechat menopang arti fisis fitur lamina. PDF hanya untuk arsip; isi ketiganya sudah terverifikasi (Dechat dari abstrak, Otsu dan Cohen sebagai makalah asal metode). Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
+**3 artikel.** Dechat gratis di PMC; Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai** dan isinya sudah terverifikasi; PDF hanya untuk arsip. Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|
 | 1 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) | Dipakai di II.2.1 (lamina inti) |
-| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV (ambang Live-Dead, mask) |
-| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV (0,92-1,00) |
+| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV |
+| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV |
 
 **Buku (cukup bab yang dirujuk, tidak wajib PDF utuh):** `murphy2012microscopy` Murphy & Davidson (2012) [10.1002/9781118382905](https://doi.org/10.1002/9781118382905); `pawley2006handbook`  (2006) [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2); `alon2019systems` Alon (2019) [10.1201/9780429283321](https://doi.org/10.1201/9780429283321); `hastie2009elements` Hastie dkk. (2009) [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7); `james2013islr` James dkk. (2013) [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7); `efron1993bootstrap` Efron & Tibshirani (1993) [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9); `cohen2013power` Cohen (2013) [10.4324/9780203771587](https://doi.org/10.4324/9780203771587).
 

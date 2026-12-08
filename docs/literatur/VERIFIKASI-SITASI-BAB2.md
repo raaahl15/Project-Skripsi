@@ -24,7 +24,7 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
   - Pincus **naik ke ✅**, sehingga usulan C.2 ditarik.
 - **PDF:** 50 dari 66 kunci punya PDF. Sisanya 3 dataset, 1 web, 8 buku, dan **4 artikel yang belum diunduh**: dechat2008lamins, otsu1979threshold, cohen1960kappa, lichtman2005fluorescence.
 
-> **Status terkini (setelah bagian H dan I, 8 Des):** 63 kunci (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015). Kelima ⚠️ sudah diperbaiki di naskah, jadi **0 ⚠️**, dan Murphy turun dari 📖 ke 📘. **63 lolos**, seluruh kunci Bab II sudah di `refs.bib`. PDF 49/63; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960), tetapi isi ketiganya sudah terverifikasi dan ketiganya tetap dipakai (lihat bagian I).
+> **Status terkini (setelah bagian H dan I, 8 Des):** 61 kunci (Finzi, Born, Lichtman dihapus; Weinberger 2005 diganti Razooky dkk. 2015; Chandrasekaran dan Cox dihapus karena mubazir, lihat bagian L). Kelima ⚠️ sudah diperbaiki di naskah, jadi **0 ⚠️**, dan Murphy turun dari 📖 ke 📘. **61 lolos**, seluruh kunci Bab II sudah di `refs.bib`. PDF 47/61; 3 artikel belum diunduh (Dechat, Otsu, Cohen 1960), tetapi isi ketiganya sudah terverifikasi dan ketiganya tetap dipakai (lihat bagian I).
 
 ## A. Kunci yang sudah lolos di Bab I: klaim baru di Bab II
 
@@ -101,6 +101,21 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
 | 46 | saito2015prc | 2015 | PRC lebih informatif pada kelas jarang; garis dasar = proporsi positif | Abstrak: ROC dapat menyesatkan pada data timpang. Garis dasar tidak ada di abstrak | ✅ / 📖 |
 | 47 | cohen1960kappa | 1960 | Kappa mengoreksi kesesuaian kebetulan | Makalah asal kappa | 📘 |
 | 48 | cohen2013power | 2013 | Cohen's d | Buku asal ukuran efek | 📘 |
+
+## L. Pemangkasan sitasi mubazir (8 Des 2026)
+
+Atas permintaan pengguna, jumlah pustaka seluruh naskah diturunkan dari 67 ke **65** dengan membuang dua sitasi yang **selalu berdampingan dengan sumber lain untuk klaim yang sama**, sehingga tidak ada kalimat yang perlu diubah:
+
+| Dihapus | Klaim | Sumber yang tetap menopang |
+|---|---|---|
+| `chandrasekaran2021profiling` | Alur analisis sel berbasis citra: segmentasi → ekstraksi fitur → normalisasi → penanganan efek *batch* (II.1.1) | `caicedo2017profiling` |
+| `cox1958logistic` | Regresi logistik sebagai fungsi sigmoid dari kombinasi linear fitur (II.4.1, Persamaan II-13) | `hastie2009elements` |
+
+Efek sampingan yang menguntungkan: pustaka terbitan lebih dari 20 tahun turun dari 11 ke **10** (Cox 1958 adalah yang tertua).
+
+Dipertimbangkan tetapi **tidak** dihapus: `basiji2007ifc` (makalah asal instrumen ImageStream, yaitu alat perekam dataset Essig), serta `carpenter2006cellprofiler`, `cummins2010apoptosis`, `doan2018ifc`, dan `jaqaman2008tracking` yang masing-masing butuh penyuntingan kalimat. Delapan penelitian terdahulu di II.1 dan seluruh makalah asal metode dipertahankan karena menopang argumen kebaruan dan atribusi metode.
+
+PDF keduanya dipindah ke `docs/literatur/pdf/dihapus/` dan dihapus dari Drive `papers/pdf-bab2/`.
 
 ## K. Pembersihan komentar `% CEK` di Bab II (8 Des 2026)
 
@@ -202,17 +217,17 @@ Lewat batas ada **15 kunci**: cox1958, cohen1960, haralick1973, otsu1979, vincen
 
 ## E. Ketersediaan PDF
 
-Diperbarui 8 Des malam (Finzi, Born, Lichtman dihapus; Weinberger diganti Razooky 2015): **48 PDF** ada di laptop dan di Drive `papers/pdf-bab2/` (nama `<kunci>.pdf`). Tiga dataset dan satu web (Cytek) tidak perlu PDF. Ada 7 buku; cukup bab yang dirujuk. **Tinggal 4 artikel yang belum punya PDF**, termasuk Razooky yang baru masuk.
+Diperbarui 8 Des malam: **47 PDF** ada di laptop dan di Drive `papers/pdf-bab2/` (nama `<kunci>.pdf`). Tiga dataset dan satu web (Cytek) tidak perlu PDF. Ada 7 buku; cukup bab yang dirujuk. **Tinggal 3 artikel yang belum punya PDF.**
 
 ### Daftar unduh: artikel Bab II yang PDF-nya belum ada
 
-**3 artikel.** Dechat gratis di PMC (kolom "Gratis"); Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai**: Otsu dan kappa Cohen dilaporkan sebagai hasil di Bab IV, dan Dechat menopang arti fisis fitur lamina. PDF hanya untuk arsip; isi ketiganya sudah terverifikasi (Dechat dari abstrak, Otsu dan Cohen sebagai makalah asal metode). Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
+**3 artikel.** Dechat gratis di PMC; Otsu dan Cohen 1960 lewat tautan DOI, gunakan akses perpustakaan UGM bila diminta login. **Ketiganya tetap dipakai** dan isinya sudah terverifikasi; PDF hanya untuk arsip. Unggah ke Drive `papers/pdf-bab2/` dengan nama apa saja; Kai yang akan menyeragamkan namanya menjadi `<kunci>.pdf`.
 
 | # | Kunci | Penulis (tahun) | Judul | DOI | Gratis | Catatan |
 |---|---|---|---|---|---|---|
 | 1 | `dechat2008lamins` | Dechat dkk. (2008) | Nuclear lamins: major factors in the structural organization and function of the | [10.1101/gad.1652708](https://doi.org/10.1101/gad.1652708) | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2732390/) | Dipakai di II.2.1 (lamina inti) |
-| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV (ambang Live-Dead, mask) |
-| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV (0,92-1,00) |
+| 2 | `otsu1979threshold` | Otsu (1979) | A Threshold Selection Method from Gray-Level Histograms | [10.1109/tsmc.1979.4310076](https://doi.org/10.1109/tsmc.1979.4310076) | – | Metode dipakai di Bab IV |
+| 3 | `cohen1960kappa` | Cohen (1960) | A Coefficient of Agreement for Nominal Scales | [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104) | – | Kappa dilaporkan di Bab IV |
 
 **Buku (cukup bab yang dirujuk, tidak wajib PDF utuh):** `murphy2012microscopy` Murphy & Davidson (2012) [10.1002/9781118382905](https://doi.org/10.1002/9781118382905); `pawley2006handbook`  (2006) [10.1007/978-0-387-45524-2](https://doi.org/10.1007/978-0-387-45524-2); `alon2019systems` Alon (2019) [10.1201/9780429283321](https://doi.org/10.1201/9780429283321); `hastie2009elements` Hastie dkk. (2009) [10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7); `james2013islr` James dkk. (2013) [10.1007/978-1-4614-7138-7](https://doi.org/10.1007/978-1-4614-7138-7); `efron1993bootstrap` Efron & Tibshirani (1993) [10.1007/978-1-4899-4541-9](https://doi.org/10.1007/978-1-4899-4541-9); `cohen2013power` Cohen (2013) [10.4324/9780203771587](https://doi.org/10.4324/9780203771587).
 
