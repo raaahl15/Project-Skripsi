@@ -15,6 +15,16 @@
 
 ---
 
+## 2026-12-08 (lanjutan 19) — Bersihkan 9 komentar % CEK di Bab II
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Semua `% CEK` di bab2 dihapus (9 → 0) setelah tiap klaim dicek: Eulenberg "sixfold" (hlm 1,3), Doan 2020 ">88%" (hlm 1), Lippeveld kata kunci label-free (hlm 1), Chandrasekaran segmentasi/fitur (hlm 9) dan efek batch (hlm 6), Rey kelas virion eccentric/mature/immature (hlm 7), Ananth "arbitrary threshold of 35" (hlm 16) + Fiji (hlm 14), Lu "1,806 drugs" (hlm 1–2), suku derau SNR di Waters (hlm 2,5,6–7). Dua tetap 📘: bentuk gabungan SNR (bab detektor Pawley) dan ODE produksi–degradasi (Alon). Bukti dicatat di VERIFIKASI-SITASI-BAB2.md bagian K.
+**Keputusan:** empat komentar diganti `%` telanjang agar kalimat/persamaan tetap menyambung; satu spasi hilang di kalimat Lu ditemukan saat memeriksa PDF hasil dan sudah diperbaiki.
+**Status:** CEK naskah: Bab I–II 0, Bab III 2, Bab IV 2 (DAFTAR-PERIKSA-PUSTAKA: 4 CEK). Kompilasi 110 hlm.
+**File/Drive berubah:** thesis/bab2-tinjauan-pustaka.tex, main.pdf, docs/literatur/{VERIFIKASI-SITASI-BAB2,DAFTAR-PERIKSA-PUSTAKA}.md, Drive papers/ + draf-pdf/.
+**Berikutnya:** verifikasi sitasi Bab III–V (termasuk 4 CEK sisa).
+
+---
+
 ## 2026-12-08 (lanjutan 18) — Dechat/Otsu/Cohen dipertahankan; hitung sitasi Bab I+II
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** Hitung gabungan sitasi Bab I+II: 20 + 63 − 18 irisan = **65 pustaka unik** (52 artikel/prosiding, 7 buku, 3 dataset, 3 web), 65/65 lolos. Dicatat di VERIFIKASI-SITASI-BAB2.md bagian J. Entri brodersen2010balanced: `howpublished` ditambah nomor halaman (percobaan `@inproceedings` dibatalkan karena gaya bibliografi membuang nama konferensi).
