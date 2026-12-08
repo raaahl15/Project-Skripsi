@@ -102,9 +102,23 @@ Diperiksa Kai, 8 Des 2026, terhadap `thesis/bab2-tinjauan-pustaka.tex` (versi 8 
 | 47 | cohen1960kappa | 1960 | Kappa mengoreksi kesesuaian kebetulan | Makalah asal kappa | 📘 |
 | 48 | cohen2013power | 2013 | Cohen's d | Buku asal ukuran efek | 📘 |
 
+## J. Jumlah sitasi Bab I + Bab II (8 Des 2026)
+
+Bab I memakai 20 sitasi dan Bab II memakai 63; 18 di antaranya dipakai di kedua bab. Jadi **gabungan uniknya 65 pustaka**, dan seluruhnya sudah lolos verifikasi (ada di `refs.bib`).
+
+| Jenis | Jumlah | Catatan |
+|---|---|---|
+| Artikel jurnal dan prosiding | 52 | 49 punya PDF; 3 tanpa PDF (Dechat, Otsu, Cohen 1960) tetapi isinya sudah terverifikasi |
+| Buku | 7 | Murphy, Pawley, Alon, Hastie, James, Efron, Cohen 2013 |
+| Dataset | 3 | Ananth (heiDATA), Lu, Essig |
+| Sumber web | 3 | UNAIDS, Kemenkes, Cytek |
+| **Total unik** | **65** | Bab I saja: 2 (UNAIDS, Kemenkes). Bab II saja: 45. Dipakai di keduanya: 18 |
+
+Pustaka yang terbit lebih dari 20 tahun lalu ada 11: 10 makalah asal metode (Cox, Cohen 1960, Haralick, Otsu, Vincent, Efron, Cortes, Lindeberg, Breiman, Gorodkin) ditambah Altman 1994.
+
 ## I. Cek Murphy & Davidson dan tiga PDF yang belum ada (8 Des 2026)
 
-**Tiga pustaka yang semula akan dihapus ternyata menopang hasil penelitian, jadi ketiganya dipertahankan:**
+**Keputusan pengguna 8 Des: ketiganya dipertahankan.** Alasannya di bawah.
 
 | Kunci | Dipakai di | Kenapa tidak bisa dihapus |
 |---|---|---|

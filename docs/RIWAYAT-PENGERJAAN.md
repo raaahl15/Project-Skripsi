@@ -15,6 +15,15 @@
 
 ---
 
+## 2026-12-08 (lanjutan 18) — Dechat/Otsu/Cohen dipertahankan; hitung sitasi Bab I+II
+**Oleh:** Claude Code (laptop)
+**Dikerjakan:** Hitung gabungan sitasi Bab I+II: 20 + 63 − 18 irisan = **65 pustaka unik** (52 artikel/prosiding, 7 buku, 3 dataset, 3 web), 65/65 lolos. Dicatat di VERIFIKASI-SITASI-BAB2.md bagian J. Entri brodersen2010balanced: `howpublished` ditambah nomor halaman (percobaan `@inproceedings` dibatalkan karena gaya bibliografi membuang nama konferensi).
+**Keputusan:** pengguna mempertahankan dechat2008lamins, otsu1979threshold, cohen1960kappa.
+**File/Drive berubah:** thesis/refs.bib, main.pdf, docs/literatur/VERIFIKASI-SITASI-BAB2.md, Drive papers/refs.bib, draf-pdf/.
+**Berikutnya:** bersihkan 8 CEK sisa di Bab II; verifikasi Bab III–V; push GitHub menunggu izin.
+
+---
+
 ## 2026-12-08 (lanjutan 17) — PDF Razooky masuk; cek Murphy; 3 pustaka dipertahankan
 **Oleh:** Claude Code (laptop)
 **Dikerjakan:** PDF Razooky (unggahan pengguna, `showPdf.pdf`) diidentifikasi 13 hlm = Cell 160:990, bukti hlm 2 & 5; diganti nama `razooky2015latency.pdf` di Drive + lokal. Cek Murphy: batas Rayleigh dipindah ke `waters2009accuracy` (hlm 7, rumus 0,61λ/NA), kontras brightfield sel mati disitasi `elmore2007apoptosis` (hlm 1–2), sisanya tetap Murphy sebagai 📘 → dipindah ke refs.bib; `% CEK` Murphy dihapus. Kompilasi 110 hlm.
