@@ -15,6 +15,17 @@
 
 ---
 
+## 2026-12-09 (lanjutan 9) — Rujukan gambar, Sistematika Penulisan, sinkron Isian SIMASTER
+**Oleh:** Claude Code (laptop), atas permintaan pengguna (poin 1, 6–8 dari audit naskah)
+**Dikerjakan:**
+- Gambar 4.5 (kepentingan fitur Model B) dan Gambar 4.6 (matriks konfusi dan ROC Model C) sebelumnya tidak dirujuk di teks. Sekarang dirujuk di IV.1.3 dan IV.1.4, sehingga semua gambar dan tabel kini dirujuk.
+- Bab I: subbab baru I.6 Sistematika Penulisan (isi tiap bab + Lampiran A/B). Halaman 7 kini penuh.
+- Sekarang semua bab berakhir pada halaman penuh: Bab I hlm 7, Bab II hlm 30, Bab III hlm 49, Bab IV hlm 73. Total 110 halaman, pemetaan pdf tidak berubah (Bab IV pdf 69–92, Bab V pdf 93–95).
+- Lampiran SIMASTER dibuat ulang (lengkap 1,54 MB; Bab IV; Bab V + Intisari), teks diverifikasi identik. Draf dan lampiran diunggah ulang ke Drive.
+- Google Doc "Isian SIMASTER B4 B10 B11 B12" dan "Riwayat Pengerjaan" disinkronkan dari .md (`sync_gdocs.py --only`).
+
+---
+
 ## 2026-12-09 (lanjutan 8) — Gambar contoh citra setiap dataset di Bab III
 **Oleh:** Claude Code (laptop)
 **Diminta:** pengguna bertanya mengapa naskah belum memuat contoh citra setiap dataset. Sebelumnya hanya ada galeri Essig di Bab IV (Gambar 4.3).
