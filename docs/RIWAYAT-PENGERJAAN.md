@@ -15,6 +15,26 @@
 
 ---
 
+## 2026-12-09 (lanjutan 8) — Gambar contoh citra setiap dataset di Bab III
+**Oleh:** Claude Code (laptop)
+**Diminta:** pengguna bertanya mengapa naskah belum memuat contoh citra setiap dataset. Sebelumnya hanya ada galeri Essig di Bab IV (Gambar 4.3).
+**Dikerjakan:**
+- Gambar 3.1 baru di III.1.2 Bahan: (a) Essig brightfield hidup/mati dengan mask dataset, (b) heiDATA 1G kanal kapsid +Vpx/−Vpx/Mock pada skala intensitas sama, (c) Illinois K16 bingkai 0/76/191 dengan deteksi sendiri. Dirujuk dari paragraf pembuka III.1.2, sumber data dikutip di keterangan gambar.
+  - Panel (b) dan (c) diekspor dari slide "Contoh Citra" deck sidang (`thesis/figures/contoh-heidata.png`, `contoh-illinois.png`).
+  - Panel (a) dari `docs/sidang/slides/assets/sel_{hidup,mati}.png`.
+  - Gambar dirakit dengan `scripts/gambar_contoh_dataset.py`. Disimpan sebagai JPEG agar PDF tetap kecil.
+- `scripts/kecilkan_pdf_simaster.py` (baru): gambar besar dikodekan ulang ke JPEG, dan gambar bertransparansi digabung dengan latar putih (halaman naskah putih), sehingga PDF lengkap < 2 MB tanpa mengubah teks.
+**Hasil:**
+- Gambar menempati halaman float sendiri (hlm 34). Bab III kini hlm 31–49 dengan halaman 49 penuh. Bab IV hlm 50–73 (pdf 69–92), Bab V pdf 93, total 110 halaman.
+- Nomor gambar Bab III bergeser (alur penelitian 3.2, kerangka 3.3); semua rujukan memakai `\ref`.
+- Diunggah ulang ke Drive:
+  - draf `Draf Skripsi - 2026-12-09.pdf` (2,56 MB).
+  - B12 lengkap 110 hlm, 1,54 MB, teks identik.
+  - B4 Bab IV dan B11 Bab V + Intisari, dibuat ulang untuk halaman baru.
+- `ISIAN-SIMASTER-B4-B10-B11-B12.md` disesuaikan (110 hlm).
+
+---
+
 ## 2026-12-09 (lanjutan 7) — Halaman 72 (akhir Bab IV) dipenuhkan
 **Oleh:** Claude Code (laptop)
 **Diminta:** halaman terakhir Bab IV (hlm 72) hanya terisi 5 baris; pengguna minta dibuat penuh seperti Bab II dan III.

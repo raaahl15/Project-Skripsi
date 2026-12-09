@@ -12,7 +12,7 @@ Perangkat lunak yang dipakai adalah bahasa pemrograman Python dengan pustaka Num
 
 \subsection{Bahan}\label{bahan}
 
-Bahan penelitian berupa data citra sekunder dari tiga repositori publik; tidak ada pengambilan citra baru. Ketiga dataset dipilih karena masing-masing memuat label kondisi sel yang berbeda, sehingga bersama-sama mencakup kondisi hidup atau mati, terinfeksi atau tidak terinfeksi, serta aktif, laten, atau ditekan. Ringkasan ketiga dataset disajikan pada Tabel~\ref{tab:III-1}.
+Bahan penelitian berupa data citra sekunder dari tiga repositori publik; tidak ada pengambilan citra baru. Ketiga dataset dipilih karena masing-masing memuat label kondisi sel yang berbeda, sehingga bersama-sama mencakup kondisi hidup atau mati, terinfeksi atau tidak terinfeksi, serta aktif, laten, atau ditekan. Ringkasan ketiga dataset disajikan pada Tabel~\ref{tab:III-1}, dan contoh citranya ditunjukkan pada Gambar~\ref{fig:III-contoh}.
 
 Dataset heiDATA \cite{ananth2024dataset} berasal dari penelitian Ananth dkk. \cite{ananth2024spatial} dan berisi citra mikroskopi fluoresensi konfokal sel T CD4 primer dalam keadaan istirahat yang dipaparkan pada HIV-1. Setiap citra berupa \textit{z-stack} 16 bit berukuran 512 $\times$ 512 piksel dengan ukuran piksel 0,133 \textmu{}m dan memuat kanal Lamin B1, kanal kapsid HIV-1 (CA), serta kanal lain sesuai percobaan. Dataset terdiri atas 14 bidang pandang dari beberapa percobaan dengan kondisi terpapar HIV-1 dengan Vpx (+Vpx), terpapar HIV-1 tanpa Vpx ($-$Vpx), dan kontrol tanpa virus (Mock). Hanya percobaan 1G dan S3B yang memiliki kondisi Mock sekaligus kanal kapsid, sehingga kedua percobaan tersebut yang dipakai untuk Model B. Dataset ini berlisensi CC BY 4.0.
 
@@ -33,6 +33,12 @@ Essig \cite{essig2022dataset} & Sel T CD4 memori donor sehat & \textit{Imaging f
 Illinois \cite{lu2022dataset} & Sel Jurkat dengan sirkuit gen HIV dan reporter GFP & Mikroskopi fluoresensi \textit{widefield} \textit{time-lapse}, 0,646 \textmu{}m/piksel & TNF-$\alpha$, tanpa perlakuan, alsterpaullone & 32.253 (413 sumur kontrol) & 7 \textit{plate} \\ \hline
 \end{tabularx}
 \end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{contoh-dataset.jpg}
+\caption{Contoh citra setiap dataset: (a) Essig, kanal \textit{brightfield} sel berlabel ahli hidup dan mati, dengan garis hijau berupa \textit{mask} dataset; (b) heiDATA percobaan 1G, kanal kapsid HIV-1 pada kondisi +Vpx, $-$Vpx, dan Mock dengan skala intensitas yang sama; (c) Illinois sumur demo K16, kanal GFP pada bingkai 0, 76, dan 191, dengan lingkaran hijau berupa sel hasil deteksi sendiri. Data dari \cite{essig2022dataset,ananth2024dataset,lu2022dataset}.}\label{fig:III-contoh}
+\end{figure}
 
 Karena citra tidak diambil sendiri, rantai pembentukan citra setiap dataset (II.2.2) ditelusuri dari bagian metode paper sumber, metadata berkas citra, dan spesifikasi instrumen. Hasilnya disajikan pada Tabel~\ref{tab:III-akuisisi}. Untuk data Illinois, seluruh spesifikasi dibaca langsung dari metadata berkas ND2 sumur demo K16 yang direkam pada 29 Oktober 2017.
 
