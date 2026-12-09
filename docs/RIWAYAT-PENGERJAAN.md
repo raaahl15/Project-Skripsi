@@ -15,6 +15,22 @@
 
 ---
 
+## 2026-12-09 (lanjutan 6) — Halaman 48 (akhir Bab III) dipenuhkan
+**Oleh:** Claude Code (laptop)
+**Diminta:** halaman terakhir Bab III (hlm 48) baru terisi separuh; pengguna minta dibuat penuh.
+**Dikerjakan:**
+- Satu paragraf ditambahkan di III.3 Rencana Analisis Hasil, sebelum paragraf analisis kesalahan. Isinya kriteria membaca hasil, semuanya sesuai dengan cara Bab IV dan V membahas hasil:
+  - Model memenuhi Tujuan 2 bila ROC AUC ≥ 0,80, dan dinyatakan "belum kuat" bila batas bawah CI-nya < 0,80 (merujuk Pers. 2.18).
+  - Dua algoritma dinyatakan berbeda bila CI balanced accuracy-nya tidak tumpang tindih.
+  - Kinerja lebih baik daripada kebetulan bila BA asli melebihi seluruh BA label acak (merujuk Pers. 2.17).
+  - Metrik per lipatan juga dilaporkan.
+- Tanpa pustaka baru.
+**Hasil:**
+- Bab III tetap di halaman 31–48, halaman 48 penuh. Bab IV/V tetap di pdf 68/92, total 109 halaman.
+- Draf `draf-pdf/Draf Skripsi - 2026-12-09.pdf` dan `B12/Draf_Skripsi_Lengkap_Rahul.pdf` (1,92 MB) diunggah ulang. Lampiran Bab IV dan Bab V tidak berubah (teks diverifikasi identik).
+
+---
+
 ## 2026-12-09 (lanjutan 5) — Draf naskah 109 hlm diunggah ke Drive
 **Oleh:** Claude Code (laptop), atas permintaan pengguna
 **Dikerjakan:**
