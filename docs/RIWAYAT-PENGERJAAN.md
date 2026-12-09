@@ -15,6 +15,19 @@
 
 ---
 
+## 2026-12-09 (lanjutan 4) — Bab II diperpanjang sampai halaman 30 penuh
+**Oleh:** Claude Code (laptop)
+**Diminta:** pengguna tidak keberatan Bab II tembus ke halaman 30, asalkan halaman 30 penuh.
+**Dikerjakan:**
+- Di akhir II.2.7 ditambahkan koefisien korelasi r (Pers. 2.24, rujukan [james2013islr]) beserta batasannya: hanya mengukur hubungan linear dan tidak bergantung pada skala. Ini mendukung r = 0,985 di Bab IV.
+- Ditambahkan juga IoU (Pers. 2.25, definisi tanpa rujukan) untuk IoU median 0,61 di Tabel IV.11. Disertakan alasan mengapa IoU sel kecil peka terhadap batas.
+- Daftar Lambang: ditambah $M_1$, $M_2$, dan singkatan IoU.
+**Hasil:**
+- Bab II di halaman 8–30, halaman 30 penuh.
+- Bab III/IV/V kini mulai di pdf 50/68/92 (nomor halaman mundur satu), total 109 halaman. Daftar isi diperbarui otomatis.
+
+---
+
 ## 2026-12-09 (lanjutan 3) — Halaman 29 Bab II dipenuhkan tanpa pustaka baru
 **Oleh:** Claude Code (laptop)
 **Diminta:** halaman 29 hanya terisi sepertiga. Pengguna memilih mengisinya hingga penuh dengan pustaka yang sudah ada saja.

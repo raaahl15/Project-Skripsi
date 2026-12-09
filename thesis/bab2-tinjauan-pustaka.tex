@@ -291,3 +291,15 @@ Besar perbedaan sebuah fitur antara dua kelas, tanpa melibatkan model, dinyataka
 d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\mathrm{gab}}}, \qquad s_{\mathrm{gab}} = \sqrt{\frac{(n_1 - 1)\,s_1^2 + (n_2 - 1)\,s_2^2}{n_1 + n_2 - 2}}
 \end{equation}
 \noindent dengan $\bar{x}_1$ dan $\bar{x}_2$ adalah rerata fitur pada kedua kelas, $s_1$ dan $s_2$ adalah simpangan bakunya, serta $n_1$ dan $n_2$ adalah jumlah sel pada setiap kelas. Nilai $|d|$ sekitar 0,2, 0,5, dan 0,8 lazim disebut efek kecil, sedang, dan besar.
+
+Kekuatan hubungan linear antara dua pengukuran pada objek yang sama, misalnya intensitas hasil ekstraksi sendiri dan intensitas dari penulis dataset, dinyatakan dengan koefisien korelasi \cite{james2013islr}:
+\begin{equation}\label{eq:korelasi}
+r = \frac{\sum_{i}(x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum_{i}(x_i - \bar{x})^2}\,\sqrt{\sum_{i}(y_i - \bar{y})^2}}
+\end{equation}
+\noindent dengan $x_i$ dan $y_i$ adalah hasil kedua pengukuran pada objek ke-$i$. Nilai $r$ berkisar dari $-1$ sampai $+1$. Nilai $r = \pm 1$ berarti seluruh pasangan data terletak pada satu garis lurus, sedangkan $r = 0$ berarti tidak ada hubungan linear. Karena kedua pengukuran dikurangi reratanya dan dibagi sebarannya, $r$ tidak bergantung pada skala, sehingga korelasi dapat tinggi walaupun intensitas absolut kedua pengukuran berbeda. Sebaliknya, $r$ hanya mengukur hubungan linear, sehingga $r$ yang tinggi menunjukkan kedua pengukuran naik dan turun bersama, bukan bahwa nilainya sama.
+
+Kesesuaian dua hasil segmentasi pada sel yang sama, misalnya \textit{mask} buatan sendiri $M_1$ dan \textit{mask} dataset $M_2$, dinyatakan dengan \textit{intersection over union} (IoU), yaitu luas irisan kedua \textit{mask} dibagi luas gabungannya:
+\begin{equation}\label{eq:iou}
+\mathrm{IoU} = \frac{|M_1 \cap M_2|}{|M_1 \cup M_2|}
+\end{equation}
+\noindent dengan $|\cdot|$ adalah jumlah piksel. Nilai IoU 1 berarti kedua \textit{mask} berimpit sempurna dan nilai 0 berarti keduanya tidak beririsan. Pada sel yang kecil, sebagian besar piksel \textit{mask} terletak di dekat tepi, sehingga pergeseran batas satu atau dua piksel saja sudah menurunkan IoU cukup besar. Oleh karena itu, IoU yang sedang belum tentu berarti fitur yang dihitung dari kedua \textit{mask} berbeda jauh; fitur yang dirata-ratakan atas seluruh sel, seperti intensitas dan tekstur, cenderung lebih tahan terhadap perbedaan batas daripada fitur bentuk seperti keliling dan sirkularitas, yang dihitung langsung dari piksel tepi.
