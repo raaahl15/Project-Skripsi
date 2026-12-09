@@ -15,6 +15,20 @@
 
 ---
 
+## 2026-12-09 (lanjutan 3) — Halaman 29 Bab II dipenuhkan tanpa pustaka baru
+**Oleh:** Claude Code (laptop)
+**Diminta:** halaman 29 hanya terisi sepertiga. Pengguna memilih mengisinya hingga penuh dengan pustaka yang sudah ada saja.
+**Dikerjakan:**
+- II.2.6 Validasi Model: ditambahkan rumus nilai p permutasi p = (1 + b)/(1 + N_p) (Pers. 2.20) dengan alasan p tidak pernah nol (≤ 1/101 dan 1/201). Ditambahkan juga selang kepercayaan bootstrap persentil (Pers. 2.21). Keduanya dirujuk ke [efron1993bootstrap] dan sesuai dengan yang dipakai di III.2.6 dan Tabel IV.10.
+- Draf rumus korelasi r dan IoU sempat dicoba, tetapi Bab II jadi tembus ke halaman 30, sehingga keduanya dikeluarkan lagi.
+- Daftar Lambang: ditambah $B$, $b$, $N_{\mathrm{p}}$.
+**Hasil:**
+- Bab II tetap di halaman 8–29 dan halaman 29 penuh.
+- Bab III/IV/V tetap mulai di halaman yang sama (pdf 49/67/91), total 108 halaman.
+- Nomor persamaan Bab II setelah 2.19 bergeser +2 (kappa 2.22, Cohen's d 2.23). Tidak ada rujukan nomor persamaan yang ditulis manual.
+
+---
+
 ## 2026-12-09 (lanjutan 2) — Deck sidang dipadatkan jadi tepat 20 slide + foto pembimbing
 **Oleh:** Claude Code (laptop)
 **Diminta:** tepat 20 slide: sampul, agenda, ringkasan, kesimpulan & saran, terima kasih, dan 15 slide isi yang memadatkan 18 slide utama + lampiran. Foto Pak Nopriadi ditambahkan di sebelah namanya, sama seperti foto pengguna.

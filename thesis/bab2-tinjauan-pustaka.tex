@@ -237,7 +237,17 @@ Validasi silang (\textit{cross-validation}) adalah metode untuk melakukan pembag
 
 Pada data biologis, sel-sel dari percobaan, donor, atau \textit{plate} yang sama cenderung lebih mirip satu sama lain daripada sel dari kelompok lain, karena dipengaruhi kondisi preparasi dan akuisisi yang sama. Perbedaan sistematis antarkelompok ini disebut efek \textit{batch} \cite{leek2010batch}. Bila sel dari satu kelompok tersebar di data latih dan data uji, model dapat mengenali ciri kelompok dan bukan ciri kondisi sel, sehingga kinerjanya terlalu optimistis \cite{kapoor2023leakage}. Validasi silang berkelompok mengatasi hal ini dengan menempatkan seluruh sel dari satu kelompok pada bagian yang sama, misalnya dengan skema \textit{leave-one-group-out} \cite{roberts2017cv}.
 
-Untuk memeriksa apakah kinerja model lebih baik daripada kebetulan, dapat dilakukan uji permutasi: label kelas diacak, model dilatih dan diuji ulang berkali-kali, lalu kinerja model asli dibandingkan dengan sebaran kinerja dari label acak. Prinsip permutasi label yang sama dipakai Altmann dkk. untuk menguji kepentingan fitur \cite{altmann2010permutation}. Ketidakpastian sebuah metrik dapat dinyatakan dengan selang kepercayaan \textit{bootstrap}, yaitu dengan mengambil sampel ulang data uji dengan pengembalian dan menghitung metrik pada setiap sampel ulang \cite{efron1993bootstrap}.
+Untuk memeriksa apakah kinerja model lebih baik daripada kebetulan, dapat dilakukan uji permutasi: label kelas diacak, model dilatih dan diuji ulang berkali-kali, lalu kinerja model asli dibandingkan dengan sebaran kinerja dari label acak. Prinsip permutasi label yang sama dipakai Altmann dkk. untuk menguji kepentingan fitur \cite{altmann2010permutation}. Efron dan Tibshirani menyatakan hasil uji permutasi sebagai tingkat signifikansi yang dicapai, yaitu proporsi pengacakan yang menghasilkan kinerja paling sedikit sama dengan kinerja model asli \cite{efron1993bootstrap}. Bila model asli ikut dihitung sebagai salah satu anggota sebaran, nilai $p$ permutasi menjadi
+\begin{equation}\label{eq:p-permutasi}
+p = \frac{1 + b}{1 + N_{\mathrm{p}}}
+\end{equation}
+\noindent dengan $N_{\mathrm{p}}$ adalah jumlah pengacakan dan $b$ adalah jumlah pengacakan yang kinerjanya sama dengan atau lebih tinggi daripada kinerja model asli. Bentuk ini tidak pernah bernilai nol. Nilai terkecilnya adalah $1/(1 + N_{\mathrm{p}})$, sehingga 100 pengacakan hanya dapat menunjukkan $p \leq 1/101$ dan 200 pengacakan $p \leq 1/201$.
+
+Ketidakpastian sebuah metrik dapat dinyatakan dengan selang kepercayaan \textit{bootstrap}. Data uji disampel ulang dengan pengembalian sebanyak $B$ kali, metrik $\hat{\theta}^{*}_{j}$ ($j = 1, \ldots, B$) dihitung pada setiap sampel ulang, dan selang kepercayaan persentil 95\% diambil dari persentil ke-2,5 dan ke-97,5 sebaran tersebut \cite{efron1993bootstrap}:
+\begin{equation}\label{eq:ci-bootstrap}
+\mathrm{CI}_{95\%} = \left[\, \hat{\theta}^{*}_{(0{,}025)},\; \hat{\theta}^{*}_{(0{,}975)} \,\right]
+\end{equation}
+\noindent Selang persentil tidak mengandaikan sebaran normal dan tidak pernah keluar dari rentang nilai metrik, sehingga sesuai untuk metrik yang terbatas antara 0 dan 1 seperti \textit{balanced accuracy} dan ROC AUC.
 
 \subsection{Metrik Evaluasi}\label{metrik-evaluasi}
 
