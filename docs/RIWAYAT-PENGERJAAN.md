@@ -19,13 +19,13 @@
 **Oleh:** Claude Code (laptop)
 **Diminta:** halaman 29 hanya terisi sepertiga. Pengguna memilih mengisinya hingga penuh dengan pustaka yang sudah ada saja.
 **Dikerjakan:**
-- II.2.6 Validasi Model: ditambahkan rumus nilai p permutasi p = (1 + b)/(1 + N_p) (Pers. 2.20) dengan alasan p tidak pernah nol (≤ 1/101 dan 1/201). Ditambahkan juga selang kepercayaan bootstrap persentil (Pers. 2.21). Keduanya dirujuk ke [efron1993bootstrap] dan sesuai dengan yang dipakai di III.2.6 dan Tabel IV.10.
+- II.2.6 Validasi Model: ditambahkan rumus nilai p permutasi p = (1 + b)/(1 + N_p) (Pers. 2.17) dengan alasan p tidak pernah nol (≤ 1/101 dan 1/201). Ditambahkan juga selang kepercayaan bootstrap persentil (Pers. 2.18). Keduanya dirujuk ke [efron1993bootstrap] dan sesuai dengan yang dipakai di III.2.6 dan Tabel IV.10.
 - Draf rumus korelasi r dan IoU sempat dicoba, tetapi Bab II jadi tembus ke halaman 30, sehingga keduanya dikeluarkan lagi.
 - Daftar Lambang: ditambah $B$, $b$, $N_{\mathrm{p}}$.
 **Hasil:**
 - Bab II tetap di halaman 8–29 dan halaman 29 penuh.
 - Bab III/IV/V tetap mulai di halaman yang sama (pdf 49/67/91), total 108 halaman.
-- Nomor persamaan Bab II setelah 2.19 bergeser +2 (kappa 2.22, Cohen's d 2.23). Tidak ada rujukan nomor persamaan yang ditulis manual.
+- Nomor persamaan Bab II mulai dari 2.17 bergeser +2 (kappa 2.22, Cohen's d 2.23). Tidak ada rujukan nomor persamaan yang ditulis manual.
 
 ---
 
