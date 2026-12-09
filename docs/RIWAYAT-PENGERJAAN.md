@@ -15,6 +15,20 @@
 
 ---
 
+## 2026-12-09 (lanjutan 5) — Draf naskah 109 hlm diunggah ke Drive
+**Oleh:** Claude Code (laptop), atas permintaan pengguna
+**Dikerjakan:**
+- `thesis/main.pdf` (109 hlm, 2,30 MB) diunggah ke Drive dan menggantikan `draf-pdf/Draf Skripsi - 2026-12-09.pdf`.
+- Ketiga lampiran SIMASTER dibuat ulang lalu diunggah ke Drive:
+  - `Draf_Skripsi_Lengkap_Rahul.pdf`: 109 hlm, 1,92 MB, gambar dikompres ke 150 dpi. Folder `B12 - belum dijadwalkan/`.
+  - `Draf_Bab_IV_Rahul.pdf`: hlm PDF 68–91, 24 hlm, 1,14 MB. Folder `B4 - 2026-09-23/`.
+  - `Draf_Bab_V_Intisari_Rahul.pdf`: hlm PDF 18–19 + 92–94, 5 hlm, 0,13 MB. Folder `B11 - belum dijadwalkan/`.
+- Teks setiap halaman lampiran diverifikasi identik dengan `main.pdf`.
+- `ISIAN-SIMASTER-B4-B10-B11-B12.md`: jumlah halaman naskah 109 dan slide 20 halaman.
+**Belum:** `Isian SIMASTER B4 B10 B11 B12.docx` di Drive belum disegarkan dari .md.
+
+---
+
 ## 2026-12-09 (lanjutan 4) — Bab II diperpanjang sampai halaman 30 penuh
 **Oleh:** Claude Code (laptop)
 **Diminta:** pengguna tidak keberatan Bab II tembus ke halaman 30, asalkan halaman 30 penuh.
