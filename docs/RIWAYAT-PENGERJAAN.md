@@ -15,6 +15,22 @@
 
 ---
 
+## 2026-12-09 (lanjutan 7) — Halaman 72 (akhir Bab IV) dipenuhkan
+**Oleh:** Claude Code (laptop)
+**Diminta:** halaman terakhir Bab IV (hlm 72) hanya terisi 5 baris; pengguna minta dibuat penuh seperti Bab II dan III.
+**Dikerjakan:**
+- IV.2.7 Posisi terhadap Penelitian Terdahulu diperluas dengan dua paragraf, hanya memakai pustaka yang sudah dirujuk:
+  - Model A dikaitkan dengan Blasi dkk. dan Eulenberg dkk. (brightfield tanpa pewarna, sel mati terpisah), dengan pembeda yang dapat ditafsirkan.
+  - Model B dikaitkan dengan Ananth dkk.: kurasi manual dengan ambang sembarang diganti detektor otomatis, ROC AUC 0,86–0,97 pada 28 pengaturan.
+  - Model C dikaitkan dengan Lu dkk.: lintasan yang sama dipakai untuk klasifikasi per sel.
+  - Kebocoran Lamin B1 dikaitkan dengan Kapoor & Narayanan.
+- Kalimat tentang Hennig/Elfimov dan reprodusibilitas sempat ditulis, tetapi dipangkas karena teks tembus ke halaman 73.
+**Hasil:**
+- Bab IV tetap di halaman 49–72, halaman 72 penuh. Bab V tetap di pdf 92, total 109 halaman, nomor pustaka tidak berubah.
+- Draf `draf-pdf/Draf Skripsi - 2026-12-09.pdf`, `B12/Draf_Skripsi_Lengkap_Rahul.pdf` (1,92 MB), dan `B4/Draf_Bab_IV_Rahul.pdf` (1,14 MB) diunggah ulang. Lampiran Bab V tidak berubah (teks diverifikasi identik).
+
+---
+
 ## 2026-12-09 (lanjutan 6) — Halaman 48 (akhir Bab III) dipenuhkan
 **Oleh:** Claude Code (laptop)
 **Diminta:** halaman terakhir Bab III (hlm 48) baru terisi separuh; pengguna minta dibuat penuh.
